@@ -23,7 +23,7 @@ Derrière l'écran, l'appli assemble deux briques :
 [def | `vault`] **Vault**
 Un ensemble de smart contracts qui reçoit les dépôts de nombreux utilisateurs et les place selon des règles écrites à l'avance. Chaque déposant détient une part du vault ; le rendement des placements fait monter la valeur de ces parts. Celui de l'Aave App, le *Stable Vault*, est construit par Aave Labs, la société qui développe l'appli, et suit les paramètres fixés par la DAO d'Aave : taux versés aux déposants, répartition des placements.
 
-[st] **⬡ D'où vient le rendement.**
+[st] **⬡ La promesse, et ce que montre la chaîne.**
 
 [p]
 L'annonce de lancement le dit ainsi : l'appli place tes dépôts « sur les marchés de prêt d'Aave, où des emprunteurs paient des intérêts qui deviennent tes gains ». La chaîne montre autre chose :
@@ -32,70 +32,63 @@ L'annonce de lancement le dit ainsi : l'appli place tes dépôts « sur les marc
 | | Ce que dit l'annonce | Ce que montre la chaîne (au 30/11) |
 |---|---|---|
 | Où va ton argent | Prêté aux emprunteurs d'Aave | • **89 %** en sGHO • **11 %** non placés, en réserve pour les retraits • **0 %** prêté directement en USDC ou USDT |
-| Ce que rapportent les placements | — | **≈ 4 % par an** (89 % × 4,5 % - Taux de rendement actuel du sGHO au 30/11) |
+| Ce que rapportent les placements | — | **≈ 4 % par an** (89 % placés à 4,5 %, le taux de sGHO au 30/11) |
+| Ce que l'appli te verse | « Jusqu'à 7,25 % » | **≈ 5,6 %** en moyenne, **6,25 %** le plus souvent |
 
 [note]
-Comptes du vault lus sur Ethereum et Arbitrum le 30/11 (70,4 M$ déposés). 
+Comptes du vault lus sur Ethereum et Arbitrum le 30/11 (70,4 M$ déposés).
 
 [def | `sgho`] **GHO et sGHO**
-GHO est le stablecoin d'Aave : il est créé quand un utilisateur l'emprunte sur Aave contre une garantie. sGHO, c'est du GHO déposé dans le module d'épargne d'Aave. Son taux, **4,5 % au 30/11**, est fixé par la gouvernance d'Aave et payé par la DAO, qui le finance avec les intérêts des emprunteurs de GHO et le rendement de ses réserves.
-
-A partir de là deux questions :
-
-a) D'ou vient l'écart entre le rendement du vault (4%) et le rendement versé aux utilisateurs de l'App (7,5%) ?
-b) Il y a t'il assez d'emprunteurs de GHO pour payer la totalité des intérêts aux utilisateurs de l'App ?
+GHO est le stablecoin d'Aave : il est créé quand un utilisateur l'emprunte sur Aave contre une garantie. sGHO, c'est du GHO déposé dans le module d'épargne d'Aave. Il rapporte un taux fixé par la gouvernance d'Aave : **4,5 % au 30/11**.
 
 [p]
-Les emprunteurs de GHO ne paient qu'une partie de ce taux. Au 30/11, sur le principal marché d'emprunt de GHO :
+Le vault verse donc plus qu'il ne gagne. Deux questions en découlent :
+
+[liste]
+- **qui paie l'écart** entre les ≈ 4 % encaissés et les ≈ 5,6 % versés ?
+- **les 4 % eux-mêmes** sont-ils payés par des emprunteurs, comme le dit l'annonce ?
+
+[st] **⬡ Première question : qui paie l'écart ?**
+
+[p]
+Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'emprunt. L'appli, elle, affiche un taux stable. D'après la proposition de lancement, chaque déposant reçoit un taux attribué à l'avance (un *yield bucket*, un groupe de déposants rémunérés au même taux), fixé du côté de la DAO d'Aave ; personne ne le garantit. Deux choses font varier ce taux :
+
+[liste]
+- **l'ancienneté** : les premiers inscrits gardent un taux de base plus élevé pendant la période d'incitation ;
+- **les bonus**, limités dans le temps : parrainer un ami, programmer des dépôts automatiques.
+
+[image | drafts/issue-13/captures/cases-de-taux.png | Dépôts du vault de l'Aave App selon le taux attribué, au 30/11. La ligne marque les ≈ 4 % que rapportent les placements : tous les dépôts sont rémunérés au-dessus.]
+
+[p]
+Le taux le plus courant est **6,25 %** (28 % des dépôts), et aucun dépôt n'est sous **4,50 %**. Même le taux le plus bas dépasse donc ce que rapportent les placements : ce n'est pas seulement le bonus, **c'est le taux de base lui-même qui est subventionné**.
+
+[p]
+L'écart est payé par un **budget de lancement de 500 000 $** que la DAO a prévu pour environ 180 jours ; il paie aussi les frais de rééquilibrage du vault. Avec **10 000 $** déposés au taux le plus courant, sur un an :
+
+[liste]
+- **ce que rapportent les placements** : environ **400 $** (10 000 × 4 %) ;
+- **ce que tu touches** : **625 $** (10 000 × 6,25 %) ;
+- **l'écart** : **225 $**, payés par le budget de lancement.
+
+[p]
+Sur tout le vault, le 30/11, les intérêts promis (≈ 3,97 M$ par an) dépassaient ceux encaissés (≈ 2,84 M$) d'environ **1,1 M$ par an, soit environ 3 100 $ par jour**. **Le budget entier couvrirait au mieux 160 jours de ce déficit**, et moins puisqu'il paie aussi le rééquilibrage.
+
+[p]
+Pourquoi la DAO paie-t-elle ? L'écart entre ce que le vault encaisse et ce qu'il verse lui revient : aujourd'hui négatif, elle le comble pour tenter d'attirer des dépôts et de faire grossir GHO ; plus tard, elle compte l'encaisser. La proposition prévoit d'ailleurs la suite : « une fois le budget d'incitation épuisé, le taux de base est abaissé pour rendre le système plus durable, ou de nouvelles incitations sont demandées ». Ce qui baisse alors, c'est ton taux, pas ton capital. Les mentions légales le disent aussi : le taux affiché est « indicatif » et « peut être nul ».
+
+[st] **⬡ Deuxième question : les 4 % sont-ils payés par des emprunteurs ?**
+
+[p]
+En partie seulement. Le taux de sGHO est fixé par la gouvernance d'Aave et payé par la DAO, qui le finance avec les intérêts des emprunteurs de GHO, le rendement de ses réserves et son trésor. Au 30/11, sur le principal marché d'emprunt de GHO :
 
 [liste]
 - **les emprunteurs** (environ 95 M$ de dette à 4,5 %) versaient **≈ 4,3 M$ par an** ;
 - **sGHO** (environ 198 M$ déposés à 4,5 %) coûtait **≈ 8,9 M$ par an**.
 
 [p]
-Le reste vient des autres marchés de GHO, des réserves et du trésor de la DAO. **Ton rendement vient donc presque entièrement du taux de sGHO, que la DAO fixe et paie elle-même : environ 4 % brut une fois la réserve de retrait comptée.**
+Les emprunteurs de ce marché couvrent donc environ la moitié ; le reste vient des autres marchés de GHO, des réserves et du trésor. **Ton rendement dépend ainsi de la DAO à deux niveaux : elle fixe et paie les 4 % de sGHO, et elle comble l'écart jusqu'au taux affiché.**
 
-[st] **⬡ Pourquoi le taux affiché ne bouge pas.**
-
-[p]
-Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'emprunt. L'appli, elle, affiche un taux stable. D'après la proposition de lancement, chaque déposant reçoit un taux attribué à l'avance (un *yield bucket*, un groupe de déposants rémunérés au même taux), fixé du côté de la DAO ; personne ne le garantit. L'appli ne fait que l'afficher.
-
-[p]
-Deux choses font varier le taux attribué à chaque déposant :
-
-[liste]
-- **l'ancienneté** : d'après la proposition, les premiers inscrits gardent un taux de base plus élevé pendant la période d'incitation ;
-- **les bonus**, limités dans le temps : parrainer un ami, programmer des dépôts automatiques.
-
-[p]
-Sur la chaîne, on peut lire combien de dépôts sont rémunérés à chaque taux :
-
-[image | drafts/issue-13/captures/cases-de-taux.png | Dépôts du vault de l'Aave App selon le taux attribué, au 30/11. La ligne marque les ≈ 4 % que rapportent les placements : tous les dépôts sont rémunérés au-dessus.]
-
-[p]
-Au 30 novembre, le taux le plus courant est **6,25 %** (28 % des dépôts), et aucun dépôt n'est sous **4,50 %**.
-
-[p]
-Même le taux le plus bas dépasse ce que rapportent les placements (≈ 4 %) : ce n'est pas seulement le bonus, **c'est le taux de base lui-même qui est subventionné**.
-
-[p]
-L'écart est payé par un **budget de lancement de 500 000 $** prévu par la proposition, pour environ 180 jours ; le même budget paie les frais de rééquilibrage du vault. La DAO dépense ce budget pour tenter d'attirer des dépôts et de faire grossir GHO, en pariant sur l'écart qu'elle encaissera une fois les taux redescendus.
-
-[p]
-Avec **10 000 $** déposés au taux le plus courant, sur un an :
-
-[liste]
-- **ce que rapportent les placements** : environ **400 $** (10 000 × 4 %) ;
-- **ce que tu touches** : **625 $** (10 000 × 6,25 %) ;
-- **l'écart** : **225 $**, payés par le budget de lancement, pas par les emprunteurs.
-
-[p]
-Sur tout le vault, le 30/11, les intérêts promis (≈ 3,97 M$ par an) dépassaient ceux encaissés (≈ 2,84 M$) d'environ **1,1 M$ par an, soit environ 3 100 $ par jour**. **Le budget entier couvrirait au mieux 160 jours de ce déficit** ; il paie aussi le rééquilibrage, donc ce sera moins.
-
-[p]
-La proposition prévoit la suite : « une fois le budget d'incitation épuisé, le taux de base est abaissé pour rendre le système plus durable, ou de nouvelles incitations sont demandées ». Ce qui baisse alors, c'est le taux attribué aux déposants, pas leur capital. Les mentions légales le disent aussi : le taux affiché est « indicatif », il « peut être inférieur à ce qui est affiché » et « peut être nul ».
-
-[st] **⬡ Ce qui protège ton argent, et ce qui ne le protège pas.**
+[st] **⬡ Ce que tu peux retirer, et ce qui est protégé.**
 
 [p]
 Le code du vault sépare ton capital et tes intérêts. Ton capital est toujours réclamable. Tes intérêts, eux, ne sont versés qu'à partir du surplus que le vault a réellement encaissé, un surplus commun à tous les déposants. Par exemple :
@@ -135,7 +128,7 @@ FGDR : fgdr.fr. Aave App : conditions générales, mentions légales et conditio
 - **Un virement bancaire**, via Push by Aave Labs, le service de paiement d'Aave Labs. En Europe, la société qui le fournit, Push Virtual Assets Ireland Limited, est agréée par la Banque centrale d'Irlande comme prestataire de services sur crypto-actifs sous MiCA. Il passe par une vérification d'identité, et l'appli ne prend pas de frais. La France figurait parmi les premiers pays ouverts.
 
 [p]
-Pour déposer, seul le virement bancaire demande une vérification d'identité. Les retraits suivent le chemin inverse, vers une adresse de ta liste blanche ou vers ton compte bancaire.
+Les retraits suivent le chemin inverse, vers une adresse de ta liste blanche ou vers ton compte bancaire.
 
 [avis]
 💡 **Notre avis** : déposer dans l'Aave App, c'est acheter un taux de lancement sur GHO, dont près d'un tiers vient du budget de lancement de la DAO. La vraie question est le taux après la subvention : la DAO garde l'écart entre ce que rapportent les placements et ce qu'elle verse, donc ce taux devrait passer sous les 4 % de sGHO.
