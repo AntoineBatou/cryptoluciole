@@ -48,3 +48,4 @@ vérificateur le 11/11.
 | 12 | DANS LE FAISCEAU (Chainflip, Kalshi) | 8,5 | 8/8 | validé (coupes légères) | non conservé | doublon abstrait/exemple (jetons natifs) ; connecteur « Pour cela » ; « devant les tribunaux » |
 | 12 | LES REPÈRES (bitcoin et Bourse tech) | 8 (après 7) | 8/8 | validé tel quel | non conservé | — (« c'est top ») |
 | 12 | ÇA BRILLE (Strategy) + définitions | 8 (après 6,5 et 7,5) | 8/8 | retouché (clarté) | non conservé | verbe imagé « glisse » sans conséquence ; 353 M$ lu comme une baisse du taux ; « pour tenter de » ; renvoi au dossier DAT plutôt qu'au numéro 10 |
+| 13 | ON ÉCLAIRE (Aave App) | 8 (après 6,5 et 7,5) | 8/8 | restructuré puis validé | non conservé | construction par thèmes et non par questions : Marc a posé a) qui paie l'écart b) les emprunteurs paient-ils les 4 % ; le vérificateur n'a pas vu que l'ordre, bien que logique, ne disait pas quelle question chaque partie résolvait |

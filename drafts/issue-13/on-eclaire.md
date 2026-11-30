@@ -6,7 +6,7 @@
 > **Thèse** : l'appli vend un livret, mais c'est un vault DeFi dont le taux fixe tient grâce à des subventions temporaires ; le rendement vient presque entièrement de sGHO (89 % du vault au 30/11), pas « des emprunteurs d'Aave » en direct.
 > **Ce qui reste dehors** : carte bancaire et change (pas lancés), ponts et retrait en deux temps sur Arbitrum, limite de dépôts de 1 M$ par jour, les neuf audits, la récupération biométrique, le partage du revenu avec la DAO au-delà d'une ligne, tout avis sur le jeton AAVE.
 
-**Titre proposé :** L'Aave App : d'où vient le taux affiché
+**Titre proposé :** L'Aave App : 7,5% de rendement avec protection ! Décryptons le fonctionnement
 
 ---
 
@@ -63,7 +63,7 @@ Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'
 Le taux le plus courant est **6,25 %** (28 % des dépôts), et aucun dépôt n'est sous **4,50 %**. Même le taux le plus bas dépasse donc ce que rapportent les placements : ce n'est pas seulement le bonus, **c'est le taux de base lui-même qui est subventionné**.
 
 [p]
-L'écart est payé par un **budget de lancement de 500 000 $** que la DAO a prévu pour environ 180 jours ; il paie aussi les frais de rééquilibrage du vault. Avec **10 000 $** déposés au taux le plus courant, sur un an :
+L'écart est payé par un **budget de lancement de 500 000 $** que la DAO a prévu pour environ 180 jours. Avec **10 000 $** déposés au taux le plus courant, sur un an :
 
 [liste]
 - **ce que rapportent les placements** : environ **400 $** (10 000 × 4 %) ;
@@ -71,10 +71,10 @@ L'écart est payé par un **budget de lancement de 500 000 $** que la DAO a pré
 - **l'écart** : **225 $**, payés par le budget de lancement.
 
 [p]
-Sur tout le vault, le 30/11, les intérêts promis (≈ 3,97 M$ par an) dépassaient ceux encaissés (≈ 2,84 M$) d'environ **1,1 M$ par an, soit environ 3 100 $ par jour**. **Le budget entier couvrirait au mieux 160 jours de ce déficit**, et moins puisqu'il paie aussi le rééquilibrage.
+Sur tout le vault, le 30/11, les intérêts promis (≈ 3,97 M$ par an) dépassaient ceux encaissés (≈ 2,84 M$) d'environ **1,1 M$ par an, soit environ 3 100 $ par jour**. **Le budget entier couvrirait au mieux 160 jours de ce déficit**.
 
 [p]
-Pourquoi la DAO paie-t-elle ? L'écart entre ce que le vault encaisse et ce qu'il verse lui revient : aujourd'hui négatif, elle le comble pour tenter d'attirer des dépôts et de faire grossir GHO ; plus tard, elle compte l'encaisser. La proposition prévoit d'ailleurs la suite : « une fois le budget d'incitation épuisé, le taux de base est abaissé pour rendre le système plus durable, ou de nouvelles incitations sont demandées ». Ce qui baisse alors, c'est ton taux, pas ton capital. Les mentions légales le disent aussi : le taux affiché est « indicatif » et « peut être nul ».
+Pourquoi la DAO paie-t-elle ? Elle tente d'attirer des dépôts et de faire grossir GHO ; plus tard, elle compte encaisser l'écart entre ce que rapporte le vault et ce qu'il verse, qui lui revient. La proposition prévoit d'ailleurs la suite : « une fois le budget d'incitation épuisé, le taux de base est abaissé pour rendre le système plus durable, ou de nouvelles incitations sont demandées ». Le taux baissera. Les mentions légales le disent aussi : le taux affiché est « indicatif » et « peut être nul ».
 
 [st] **⬡ Deuxième question : les 4 % sont-ils payés par des emprunteurs ?**
 
@@ -103,10 +103,10 @@ Le code du vault sépare ton capital et tes intérêts. Ton capital est toujours
 **Ton solde affiché n'est donc retirable en entier que si le vault a encaissé assez : seul ton capital l'est toujours.** Et ce capital réclamable reste une créance sur ce que détient le vault, pas une garantie de valeur : si GHO perdait de sa valeur, les 89 % placés en sGHO vaudraient moins. GHO a été sous 0,999 $ en août et en septembre, d'après les rapports publiés au forum d'Aave.
 
 [p]
-Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M$ engagés au lancement, qui absorbent les premières pertes, et sur des assureurs au-dessus. Ses conditions la décrivent comme un programme de remboursement **« discrétionnaire »**, qui « ne garantit un remboursement en aucune circonstance ».
+Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M$ engagés au lancement, qui absorbent les premières pertes, et sur des assureurs en complément. Ses conditions la décrivent comme un programme de remboursement **« discrétionnaire »**, qui « ne garantit un remboursement en aucune circonstance ».
 
 [liste]
-- **Ce qu'elle couvre** : une faille de sécurité dans les systèmes exploités par la société de l'appli et dans Aave V3 et V4 ; une défaillance technique ; un retrait impossible pendant plus de 30 jours d'affilée parce que des clés nécessaires pour le signer sont perdues ou inaccessibles. D'après notre lecture des conditions, un piratage du vault ou de sGHO, des contrats gérés par la DAO, n'est pas clairement couvert.
+- **Ce qu'elle couvre** : une faille de sécurité dans les systèmes et dans Aave V3 et V4 ; une défaillance technique ; un retrait impossible pendant plus de 30 jours d'affilée parce que des clés nécessaires pour le signer sont perdues ou inaccessibles. D'après notre lecture des conditions, un piratage du vault ou de sGHO, des contrats gérés par la DAO, n'est pas clairement couvert.
 - **Ce qu'elle exclut** : le vol après compromission de ton téléphone, de tes identifiants ou de tes clés ; un retrait vers une adresse hors de ta liste blanche (les adresses de retrait que tu as autorisées) ; toute baisse de valeur d'un stablecoin, **GHO compris**.
 - **Pour être remboursé**, une vérification d'identité (KYC) est obligatoire.
 
@@ -115,7 +115,7 @@ Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M
 |---|---|---|
 | Garantie des dépôts | FGDR : jusqu'à 100 000 € par déposant et par banque | Aucune ; une protection discrétionnaire, sans remboursement garanti |
 | Qui fixe le taux | La banque, ou l'État pour le livret A | La DAO d'Aave |
-| Qui supervise | L'ACPR, le superviseur bancaire français | • Personne pour l'appli et le vault • La Banque centrale d'Irlande pour le seul virement bancaire (Push) |
+| Qui supervise | L'ACPR, le superviseur bancaire français | Personne pour l'appli et le vault |
 | Contrat et droit applicable | Droit français | Aave Interfaces Ltd, droit des îles Caïmans, arbitrage aux îles Caïmans |
 
 [note]
@@ -124,7 +124,7 @@ FGDR : fgdr.fr. Aave App : conditions générales, mentions légales et conditio
 [st] **⬡ En pratique : deux façons d'alimenter l'appli.**
 
 [liste]
-- **Des stablecoins depuis un autre wallet** : de l'USDC, de l'USDT ou du GHO, envoyés depuis l'un des 8 réseaux acceptés (Ethereum, Arbitrum, Base, BNB Chain, HyperEVM, Monad, Optimism, Tron) vers l'adresse que donne l'appli. Il faut choisir le bon réseau : un envoi sur un réseau non pris en charge peut être perdu.
+- **Des stablecoins depuis un autre wallet** : de l'USDC, de l'USDT ou du GHO, envoyés depuis l'un des 8 réseaux acceptés (Ethereum, Arbitrum, Base, BNB Chain, HyperEVM, Monad, Optimism, Tron) vers l'adresse que donne l'appli. 
 - **Un virement bancaire**, via Push by Aave Labs, le service de paiement d'Aave Labs. En Europe, la société qui le fournit, Push Virtual Assets Ireland Limited, est agréée par la Banque centrale d'Irlande comme prestataire de services sur crypto-actifs sous MiCA. Il passe par une vérification d'identité, et l'appli ne prend pas de frais. La France figurait parmi les premiers pays ouverts.
 
 [p]
