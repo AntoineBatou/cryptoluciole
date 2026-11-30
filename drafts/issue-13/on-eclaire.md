@@ -6,7 +6,7 @@
 > **Thèse** : l'appli vend un livret, mais c'est un vault DeFi dont le taux fixe tient grâce à des subventions temporaires ; le rendement vient presque entièrement de sGHO (89 % du vault au 30/11), pas « des emprunteurs d'Aave » en direct.
 > **Ce qui reste dehors** : carte bancaire et change (pas lancés), ponts et retrait en deux temps sur Arbitrum, limite de dépôts de 1 M$ par jour, les neuf audits, la récupération biométrique, le partage du revenu avec la DAO au-delà d'une ligne, tout avis sur le jeton AAVE.
 
-**Titre proposé :** L'Aave App : 7,5% de rendement avec protection ! Décryptons le fonctionnement
+**Titre proposé :** L'Aave App promet jusqu'à 7,25 % et une protection : décryptons le fonctionnement
 
 ---
 
