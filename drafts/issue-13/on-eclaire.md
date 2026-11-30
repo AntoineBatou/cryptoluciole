@@ -11,7 +11,7 @@
 ---
 
 [p]
-Le 25 novembre, Aave a lancé son application mobile, sur iOS et Android. Tu t'inscris avec un e-mail ou un numéro de téléphone et un mot de passe, sans *seed phrase*, tu déposes des stablecoins et l'appli affiche **« jusqu'à 7,25 % » par an**, versés à la seconde. L'annonce promet des retraits à tout moment et sans frais. Le vocabulaire est celui d'un livret d'épargne.
+Le 25 novembre, Aave a lancé son application mobile, sur iOS et Android. L'inscription se fait via un e-mail ou un numéro de téléphone, pas de *seed phrase*, on peut déposer des euros ou de la crypto. L'appli affiche **« jusqu'à 7,25 % » par an**, versés chaque seconde. L'annonce promet des retraits à tout moment et sans frais. Le vocabulaire est celui d'un livret d'épargne.
 
 [p]
 Derrière l'écran, l'appli assemble deux briques :
@@ -21,7 +21,7 @@ Derrière l'écran, l'appli assemble deux briques :
 - **un *vault***, dans lequel tes stablecoins sont déposés automatiquement, et qui les place pour toi.
 
 [def | `vault`] **Vault**
-Un ensemble de smart contracts qui reçoit les dépôts de nombreux utilisateurs et les place selon des règles écrites à l'avance. Chaque déposant détient une part du vault ; le rendement des placements fait monter la valeur de ces parts. Celui de l'Aave App, le *Stable Vault*, est construit par Aave Labs, la société qui développe l'appli, et suit les paramètres fixés par la DAO d'Aave : taux versés aux déposants, répartition des placements. Tout le revenu net, c'est-à-dire l'écart entre ce que rapportent les placements et ce que l'appli verse, va au trésor de la DAO.
+Un ensemble de smart contracts qui reçoit les dépôts de nombreux utilisateurs et les place selon des règles écrites à l'avance. Chaque déposant détient une part du vault ; le rendement des placements fait monter la valeur de ces parts. Celui de l'Aave App, le *Stable Vault*, est construit par Aave Labs, la société qui développe l'appli, et suit les paramètres fixés par la DAO d'Aave : taux versés aux déposants, répartition des placements.
 
 [st] **⬡ D'où vient le rendement.**
 
@@ -32,16 +32,18 @@ L'annonce de lancement le dit ainsi : l'appli place tes dépôts « sur les marc
 | | Ce que dit l'annonce | Ce que montre la chaîne (au 30/11) |
 |---|---|---|
 | Où va ton argent | Prêté aux emprunteurs d'Aave | • **89 %** en sGHO • **11 %** non placés, en réserve pour les retraits • **0 %** prêté directement en USDC ou USDT |
-| Ce que rapportent les placements | — | **≈ 4 % par an** (89 % × 4,5 %) |
+| Ce que rapportent les placements | — | **≈ 4 % par an** (89 % × 4,5 % - Taux de rendement actuel du sGHO au 30/11) |
 
 [note]
-Comptes du vault lus sur Ethereum et Arbitrum le 30/11 (70,4 M$ dus aux déposants). Taux de sGHO : contrat sGHO et DeFiLlama, au 30/11.
-
-[p]
-Cette répartition est celle de la proposition de lancement publiée au forum d'Aave en juillet : **90 % en sGHO**, le reste en prêts d'USDC et d'USDT sur Aave. Au 30/11, ces prêts rapportaient environ 3 %, contre 4,5 % pour sGHO. Les 11 % non placés, eux, ne rapportent rien : ils servent à payer les retraits tout de suite.
+Comptes du vault lus sur Ethereum et Arbitrum le 30/11 (70,4 M$ déposés). 
 
 [def | `sgho`] **GHO et sGHO**
 GHO est le stablecoin d'Aave : il est créé quand un utilisateur l'emprunte sur Aave contre une garantie. sGHO, c'est du GHO déposé dans le module d'épargne d'Aave. Son taux, **4,5 % au 30/11**, est fixé par la gouvernance d'Aave et payé par la DAO, qui le finance avec les intérêts des emprunteurs de GHO et le rendement de ses réserves.
+
+A partir de là deux questions :
+
+a) D'ou vient l'écart entre le rendement du vault (4%) et le rendement versé aux utilisateurs de l'App (7,5%) ?
+b) Il y a t'il assez d'emprunteurs de GHO pour payer la totalité des intérêts aux utilisateurs de l'App ?
 
 [p]
 Les emprunteurs de GHO ne paient qu'une partie de ce taux. Au 30/11, sur le principal marché d'emprunt de GHO :
