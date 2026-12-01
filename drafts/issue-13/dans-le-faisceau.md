@@ -55,7 +55,7 @@ World Liberty Financial, émetteur du jeton WLFI, emprunte des stablecoins sur D
 [st] **1. Pourquoi un prêt garanti par son propre jeton est-il fragile ?**
 
 [p]
-Parce que la garantie est ici le jeton de l'emprunteur : quand le projet inquiète, elle baisse au moment où le prêt en a besoin (une garantie circulaire).
+Parce que World Liberty a mis en garantie son propre jeton, le WLFI. Or ce jeton chute justement quand le projet va mal : la garantie perd donc sa valeur au moment où le risque que le prêt ne soit pas remboursé est le plus grand.
 
 [p]
 Le 27 novembre, avant le renflouement, le projet avait **3 milliards de WLFI** en garantie pour **environ 42,2 M$** de dette : un prêt pris en avril, déjà réduit. D'après les calculs de The Block, le prêt devait rester garanti environ 1,5 fois. Le raisonnement se suit en quatre étapes :

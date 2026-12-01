@@ -16,12 +16,12 @@ qu'on construit les agents.
 **Boucle type d'un numéro** (mise à jour le 2026-11-11) :
 1. `/veille` → tableau de pistes (rubrique / idée / ce que ça apporte / source primaire) → tu
    choisis ; tes choix et tes refus, avec ton motif, vont au registre de `profil-editorial.md`.
-2. Par section : **mini-brief de 3 lignes** (objectif, thèse, ce qui reste dehors) que tu valides
+2. Par section : **pour une section à réflexion (ON ÉCLAIRE, SOUS LA LOUPE, dossier, fiche), passe de recherche d'angles d'abord** (sources d'analyse, X, mesures primaires ; mémoire `feedback-recherche-angles.md`), puis **mini-brief de 3 lignes** (objectif, thèse, ce qui reste dehors) que tu valides
    en un mot → rédacteur (**une section à la fois**) → vérificateur : **questions-tests
    bloquantes**, prédiction de tes coupes, puis note (seuil 8, max 3 boucles).
    **Section qui explique un mécanisme** (ON ÉCLAIRE, SOUS LA LOUPE, fiche site) : avant le
    vérificateur, une passe de l'agent global `defi-expert` sur le brouillon et la doc primaire du
-   protocole. Il contrôle seulement la mécanique (chaîne de cause à effet complète, source du
+   protocole, plus le billet de The Edge (the-edge.xyz) s'ils ont traité le sujet. Il contrôle seulement la mécanique (chaîne de cause à effet complète, source du
    rendement, conditions, ce qui est affirmé sans source) et rend une liste de points ; il ne
    réécrit rien. Raison : le vérificateur juge le style, pas la DeFi (leçon du 10/09).
 3. **Avant de te montrer la section**, je copie le brouillon dans
@@ -45,6 +45,11 @@ ajout seul). Les agents lisent la mémoire locale `~/.claude/projects/…/memory
 a une énumération) est **verrouillée section par section** par le vérificateur (dimension 5,
 bloque la note à < 8 si pas au niveau), pas dans un gros contrôle final. À l'assemblage, il
 ne reste qu'un **coup d'œil de cohérence global léger**.
+
+**Illustrations Gemini = outil du process** (décidé 2026-11-23) : au plan de chaque section, se demander si une
+image aiderait à comprendre (un objet, un lieu, un mécanisme) ; si oui, la générer avec le moteur du projet videos
+(recette et chemins : mémoire `reference-images-gemini.md`). Sans en abuser : au plus une ou deux par numéro, jamais
+décorative, et un graphique de données reste préférable quand il y a des chiffres (`docs/recette-graphique.md`).
 
 **Invariants** : transparence (toujours dire quel agent agit / où on en est) · souplesse
 (on peut déroger sur ta demande) · séquentiel (une section validée avant la suivante) ·
