@@ -20,7 +20,7 @@ Sky propose trois jetons au nom presque identique, qui n'ont pas du tout le mêm
 | | USDS | sUSDS | stUSDS |
 |---|---|---|---|
 | Ce que c'est | Le stablecoin de Sky, successeur du DAI | L'épargne de Sky : tu y places tes USDS | Un prêt : tes USDS financent des emprunteurs qui bloquent du SKY en garantie |
-| D'où vient le rendement | Aucun | Le taux d'épargne de Sky, fixé par sa gouvernance | • Les intérêts payés par les emprunteurs • complétés par Sky |
+| D'où vient le rendement | Aucun | Les revenus de Sky : intérêts de ses emprunteurs et placements (bons du Trésor américain, prêts DeFi), reversés au taux fixé par sa gouvernance | • Les intérêts payés par les emprunteurs • complétés par Sky |
 | Retrait | Sans objet : tu le détiens directement | À tout moment | Seulement la part qui n'est pas empruntée |
 | Taux (au 01/12) | 0 % | **3,8 %** | **50 %** |
 
@@ -29,7 +29,7 @@ Taux lus sur la chaîne le 30/11 (sUSDS) et le 01/12 (stUSDS) [À VÉRIFIER le j
 
 
 [p]
-Avec **stUSDS**, **Sky** (ex-MakerDAO) te propose de prêter tes USDS, son stablecoin, à des emprunteurs qui bloquent du **SKY** (le jeton de gouvernance de Sky) en garantie. En échange de ton dépôt, tu reçois des jetons stUSDS, qui représentent ta part et ses intérêts. Sky te verse un taux élevé ; en échange, tu ne peux retirer que la part qui n'est pas empruntée, et si un emprunteur ne rembourse pas, c'est toi qui encaisses la perte. En novembre, les déposants n'ont presque rien pu retirer pendant plusieurs semaines ; les retraits ont repris en partie le 30 novembre, quand le plus gros emprunteur a remboursé.
+Avec **stUSDS**, **Sky** (ex-MakerDAO) te propose de prêter tes USDS, son stablecoin, à des emprunteurs qui bloquent du **SKY** (le jeton de gouvernance de Sky) en garantie. En échange de ton dépôt, tu reçois des jetons stUSDS, qui représentent ta part et ses intérêts. Sky te verse un taux élevé, mais tu ne peux retirer que la part qui n'est pas empruntée, et si un emprunteur ne rembourse pas, c'est toi qui encaisses la perte. En novembre, les déposants n'ont presque rien pu retirer pendant plusieurs semaines ; les retraits ont repris en partie le 30 novembre, quand le plus gros emprunteur a remboursé.
 
 [st] Comment ça marche
 
@@ -42,7 +42,7 @@ Avec **stUSDS**, **Sky** (ex-MakerDAO) te propose de prêter tes USDS, son stabl
 Une subtilité technique, sans effet pour toi : les USDS que reçoivent les emprunteurs ne sont pas les tiens. Sky les crée au moment de l'emprunt, mais jamais au-delà du total des dépôts, et il garde tes USDS de côté tant que la dette court. Le résultat est le même que si tu les avais prêtés.
 
 [p]
-Comme sur tout pool de prêt, tu ne peux retirer que ce qui n'est pas emprunté : la part de ton dépôt qui correspond à une dette ne se libère que quand un emprunteur rembourse. Une différence avec un pool classique : tu es en première ligne. Si un jour la vente du SKY d'un emprunteur ne suffit pas à rembourser sa dette, la perte est prélevée sur les dépôts de tous, au prorata.
+Comme sur tout pool de prêt, tu ne peux retirer que ce qui n'est pas emprunté : la part de ton dépôt qui correspond à une dette ne se libère que quand un emprunteur rembourse. Une différence avec un pool classique : tu es en première ligne. Si un jour le SKY d'un emprunteur ne suffit plus à couvrir sa dette, la perte est prélevée sur les dépôts de tous, au prorata.
 
 [def | `first-loss`] **First loss**
 La position de celui qui encaisse une perte avant tous les autres. C'est le rôle de la tranche junior dans un [tranching](https://www.cryptoluciole.com/glossaire/tranching).
@@ -70,18 +70,24 @@ La dette des emprunteurs divisée par les dépôts. À 70 %, 30 % des dépôts p
 Le taux d'utilisation est passé d'environ 88 % à 99 % entre le 29 octobre et le 2 novembre, d'après les relevés publiés sur le forum de Sky par son conseiller en risques, puis il est resté autour de 100 %. Les retraits sont devenus presque impossibles. Chaque remboursement était aussitôt raflé par des robots : les 3 M remboursés le 23 novembre ont été retirés en moins d'une minute, d'après le forum.
 
 [p]
-Les emprunts reposaient sur très peu d'acteurs. Le plus gros, la société de Rune Christensen, le fondateur de MakerDAO, devait à lui seul environ **75 M USDS, près de la moitié de la dette totale**, d'après la Sky Frontier Foundation, une fondation qui soutient l'écosystème Sky.
+Les emprunts reposaient sur très peu d'acteurs. Le plus gros, la société de Rune Christensen, le fondateur de MakerDAO, devait à lui seul environ **75 M USDS, près de la moitié de la dette totale**.
 
 [st] **⬡ Pourquoi personne n'a forcé les emprunteurs à rembourser ?**
 
 [p]
-Parce que les [liquidations](https://www.cryptoluciole.com/glossaire/liquidation) sont désactivées depuis le lancement de stUSDS, en octobre 2025. La gouvernance avait promis de les déclencher à la main en cas de besoin ; d'après la chaîne, elle ne l'a jamais fait. Le taux, monté à 50 %, n'obligeait pas non plus les emprunteurs à rembourser : les intérêts impayés s'ajoutent simplement à leur dette.
+Parce que, dans ce type de prêt, rien ne les y oblige. Un [CDP](https://www.cryptoluciole.com/glossaire/cdp) n'a pas de date d'échéance : l'emprunteur garde sa dette aussi longtemps qu'il le veut, tant que sa garantie la couvre. Le seul moyen de le faire rembourser de force, c'est la [liquidation](https://www.cryptoluciole.com/glossaire/liquidation) : si la valeur de son SKY tombe trop bas, le protocole le vend pour rembourser la dette.
 
 [p]
-Le prix du SKY n'était pas en cause. Pour calculer ce qu'un emprunteur peut emprunter, Sky compte le SKY au plus à **0,025 $**, même quand il cote plus cher, et exige une garantie d'au moins 120 % de la dette : cette marge protège les déposants. Un emprunteur qui bloque 1 000 SKY peut donc emprunter au plus environ **21 USDS** (1 000 × 0,025 $ ÷ 1,2). Au cours du 1er décembre, 0,055 $ d'après DeFiLlama, ces 1 000 SKY valent **55 $**, soit 2,6 fois cette dette.
+Or le prix du SKY n'a jamais approché ce seuil. Pour calculer ce qu'un emprunteur peut emprunter, Sky compte le SKY au plus à **0,025 $**, même quand il cote plus cher, et exige une garantie d'au moins 120 % de la dette : cette marge protège les déposants. Un emprunteur qui bloque 1 000 SKY peut donc emprunter au plus environ **21 USDS** (1 000 × 0,025 $ ÷ 1,2). Au cours du 1er décembre, 0,055 $ d'après DeFiLlama, ces 1 000 SKY valent **55 $**, soit 2,6 fois cette dette ; même au plus bas du mois, 0,042 $ le 22 novembre, ils en valaient environ deux fois.
 
 [p]
-**Même au plus bas du mois, 0,042 $ le 22 novembre, la garantie valait environ deux fois la dette maximale.** Le problème était ailleurs : sans liquidation, rien n'obligeait un emprunteur à rembourser.
+Et même si le prix avait chuté jusque-là, rien ne se serait passé : chez stUSDS, **les liquidations sont désactivées depuis le lancement, en octobre 2025, quel que soit le prix du SKY**. Un emprunteur dont la garantie ne couvre plus sa dette garde simplement sa position ouverte. La gouvernance avait prévu de déclencher des liquidations à la main en cas de besoin ; d'après la chaîne, elle ne l'a jamais fait.
+
+[p]
+Restait le taux. Monté à 50 %, il rend l'emprunt très cher, mais n'oblige à rien : les intérêts impayés s'ajoutent simplement à la dette.
+
+[p]
+**Ni le prix, ni le protocole, ni le taux ne pouvaient donc contraindre un emprunteur à rembourser : les déposants dépendaient de leur bonne volonté.**
 
 [st] **⬡ Comment les retraits ont-ils repris ?**
 
@@ -97,7 +103,7 @@ Au 1er décembre [À VÉRIFIER le jour de l'envoi : ces montants changent à cha
 - **les nouveaux emprunts sont fermés** : personne ne peut emprunter davantage.
 
 [p]
-**Ce n'est donc pas le protocole qui a débloqué la situation : les déposants ont retrouvé leurs retraits parce qu'un emprunteur a vendu ses SKY à prix cassé pour rembourser.**
+**C'est donc bien la bonne volonté d'un emprunteur qui a débloqué la situation : il a vendu ses SKY à prix cassé pour rembourser.**
 
 [st] Le rendement
 
@@ -110,7 +116,7 @@ Emprunteurs et déposants ont le même taux, mais il ne s'applique pas à la mê
 [liste]
 - **les déposants** touchent 50 % sur tous les dépôts (129,5 M) : environ **65 M USDS par an** ;
 - **les emprunteurs** paient 50 % sur leur seule dette (89,9 M) : environ **45 M par an** ;
-- **l'écart**, environ **20 M par an**, est payé par Sky sur ses réserves, le surplus accumulé par le protocole. Il disparaît quand le taux d'utilisation atteint 100 %, puisque dette et dépôts sont alors égaux.
+- **l'écart**, environ **20 M par an**, est payé par Sky sur ses réserves, la même caisse qui paie l'épargne sUSDS. Il disparaît quand le taux d'utilisation atteint 100 %, puisque dette et dépôts sont alors égaux.
 
 [image | drafts/issue-13/captures/stusds-taux.png | Taux versé aux déposants de stUSDS, du 1er septembre au 30 novembre, d'après DeFiLlama. En rouge, la période où plus aucun retrait n'était possible ; le taux plafonne à 50 %.]
 
@@ -121,7 +127,7 @@ D'après DeFiLlama, dont l'historique commence en juillet 2026, le taux est rest
 Au 1er décembre :
 
 [liste]
-- **sUSDS** : 3,8 %, retirable à tout moment ;
+- **sUSDS** : 3,8 %, payés par Sky sur ses revenus ; retirable à tout moment ;
 - **stUSDS** : 50 %, retirable seulement dans la limite de ce qui n'est pas emprunté (environ 39,6 M USDS, à partager entre tous les déposants) ; on peut toujours y déposer.
 
 [st] Les risques — 🔴 Élevé (stUSDS) · 🟢 Faible (sUSDS)
@@ -133,9 +139,9 @@ Au 1er décembre :
 **🟢 Faible pour sUSDS** : il est rémunéré par Sky et se retire à tout moment ; faible ne veut pas dire nul (contrats, décisions de gouvernance, maintien de l'USDS à 1 $). **🔴 Élevé pour stUSDS** : en plus des retraits qui dépendent des remboursements, pour trois raisons :
 
 [liste]
-- **Peu d'emprunteurs, proches de Sky.** Le document des risques de sky.money mentionne lui-même « un petit nombre de gros emprunteurs » ; le plus gros était la société du fondateur de MakerDAO.
-- **Des liquidations désactivées.** Elles ne reprendront que sur décision de la gouvernance, qui n'a rien annoncé (le document des risques de sky.money le précise depuis le 19 novembre). En attendant, les intérêts impayés grossissent la dette : à 50 % par an et à prix du SKY inchangé, une garantie qui vaut 2,6 fois la dette n'en vaut plus que 1,8 fois au bout d'un an sans remboursement (2,6 ÷ 1,5).
-- **Une perte partagée, décidée par la gouvernance.** Si une garantie ne couvre pas sa dette, c'est la gouvernance qui prélève la différence sur les dépôts.
+- **Peu d'emprunteurs, et qui sont proches de Sky.** Le document des risques de sky.money mentionne lui-même « un petit nombre de gros emprunteurs » ; le plus gros était la société du fondateur de MakerDAO.
+- **Des liquidations désactivées, même si le SKY chute.** Si sa valeur passait sous celle d'une dette, personne ne vendrait la garantie, et la perte grossirait avec le temps. Les liquidations ne reprendront que sur décision de la gouvernance, qui n'a rien annoncé (le document des risques de sky.money le précise depuis le 19 novembre). En attendant, les intérêts impayés grossissent la dette : à 50 % par an et à prix du SKY inchangé, une garantie qui vaut 2,6 fois la dette n'en vaut plus que 1,8 fois au bout d'un an sans remboursement (2,6 ÷ 1,5).
+- **Une perte partagée par tous.** Si une garantie ne couvre plus sa dette, c'est la gouvernance qui décide quand prélever la différence sur les dépôts, et tous les déposants la supportent au prorata, y compris ceux qui n'ont pas pu retirer à temps.
 
 [st] Pourquoi ça compte
 
@@ -144,7 +150,7 @@ stUSDS reprend le principe de Strata, vu dans [notre numéro 12](https://www.cry
 
 [avis]
 💡 **Notre avis :**
-Les 50 % de stUSDS ne rémunèrent pas un placement sûr en dollars : ils compensent le risque de rester bloqué. Et près d'un tiers de ce rendement est payé par Sky, pas par les emprunteurs, tant que les nouveaux emprunts restent fermés. Le signal à surveiller n'est donc pas le taux, mais le retour des liquidations, ou un taux d'utilisation qui reste durablement sous 90 %. D'ici là, une fois les 39,6 M disponibles retirés, les retraits dépendront à nouveau du prochain remboursement.
+Les 50 % de stUSDS ne rémunèrent pas un placement sûr en dollars : ils compensent le risque de rester bloqué. Et près d'un tiers de ce rendement est payé par Sky, pas par les emprunteurs, tant que la dette reste inférieure aux dépôts. Le signal à surveiller n'est donc pas le taux, mais le retour des liquidations, ou un taux d'utilisation qui reste durablement sous 90 %. D'ici là, une fois les 39,6 M disponibles retirés, les retraits dépendront à nouveau du prochain remboursement.
 
 [p]
 [→ Voir la fiche complète](https://www.cryptoluciole.com/protocoles/stusds)
@@ -168,6 +174,7 @@ Les 50 % de stUSDS ne rémunèrent pas un placement sûr en dollars : ils compen
 - Fiche `/protocoles/stusds` inexistante : page « en construction » ou retirer le lien. Mention « rédigé avec l'aide de l'IA » sur la fiche site.
 
 ### Chiffres et sources (pour le fact-checker)
+- Source du rendement sUSDS (ajout du 01/12) : revenus de Sky = frais de stabilité des emprunteurs + allocations (Spark, Grove : bons du Trésor, prêts DeFi) ; SSR payé sur le surplus (Vow), comme l'écart stUSDS. À confirmer sur sky.money / Sky Atlas.
 - Taux : sUSDS `ssr` 3,80 % (on-chain 30/11) ; stUSDS `str` = `duty` = 50,00 % (on-chain 01/12). Historique DeFiLlama, pool 9f71f0fd-cfac-54b1-865e-37338f481708 (depuis le 13/07/2026) : 5,1 % (27/09) à ~8 % ; 8 % (10/11), 24,7 % (19/11), 39,7 % (21/11), 50 % depuis le 23/11.
 - Écart : 129,5 × 0,5 ≈ 65 M ; 89,9 × 0,5 ≈ 45 M ; écart ≈ 20 M (calcul, addendum defi-expert).
 - Mécanique : StUsds.sol (`_setLine`, `_burn`, `cut`), User Risks 5.4. Nouveaux emprunts fermés : `stUSDS.line()` = 0 et `Vat.ilks.line` = 0, au 01/12 00:01 UTC ; date de fermeture inconnue.
