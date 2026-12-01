@@ -93,7 +93,14 @@ Restait le taux. Monté à 50 %, il rend l'emprunt très cher, mais n'oblige à 
 [st] **⬡ Comment les retraits ont-ils repris ?**
 
 [p]
-**Par la décision du plus gros emprunteur.** Le 30 novembre, la société de Rune Christensen a signé la vente d'environ **3,2 milliards de SKY**, soit 14 % de tous les SKY en circulation, à un groupe d'investisseurs mené par Galaxy Digital, pour environ **103 M$**, d'après la Sky Frontier Foundation, qui a organisé la vente (règlement attendu dans la semaine). Cela fait environ **0,032 $ le SKY, quelque 40 % sous le cours du 1er décembre**. Sur ces 103 M$, environ **69 M$** servent à rembourser sa dette envers les déposants de stUSDS ; le reste rembourse un prêt que la fondation lui avait accordé.
+**Par la décision du plus gros emprunteur.** Le 30 novembre, la société de Rune Christensen a signé la vente d'environ **3,2 milliards de SKY**, soit 14 % de tous les SKY en circulation, à un groupe d'investisseurs mené par Galaxy Digital, pour environ **103 M$**, d'après la Sky Frontier Foundation. Tout l'argent sert à rembourser ses dettes :
+
+[liste]
+- environ **69 M$** pour sa dette envers les déposants de stUSDS ;
+- environ **34 M$** pour un prêt que la fondation lui avait accordé.
+
+[p]
+Les acheteurs paient environ **0,032 $ le SKY, quelque 40 % sous le cours du 1er décembre**. Ce rabais va avec un engagement : ils ne pourront pas revendre ces SKY avant le 31 août 2027, puis les récupéreront en six tranches mensuelles, jusqu'en février 2028. La vente se règle en plusieurs étapes et doit se terminer dans la semaine.
 
 [p]
 Au 1er décembre [À VÉRIFIER le jour de l'envoi : ces montants changent à chaque retrait] :
@@ -105,7 +112,7 @@ Au 1er décembre [À VÉRIFIER le jour de l'envoi : ces montants changent à cha
 - **les nouveaux emprunts sont fermés** : personne ne peut emprunter davantage.
 
 [p]
-**C'est donc bien la bonne volonté d'un emprunteur qui a débloqué la situation : il a vendu ses SKY à prix cassé pour rembourser.**
+**C'est donc la bonne volonté d'un emprunteur qui a débloqué la situation : il a vendu ses SKY à prix cassé pour rembourser. Les nouveaux dépôts, attirés par le taux, ont fait le reste.**
 
 [st] Le rendement
 
@@ -177,6 +184,7 @@ Le taux de stUSDS, monté à 50 %, ne rémunère pas un placement sûr en dollar
 - Écart : 129,5 × 0,5 ≈ 65 M ; 89,9 × 0,5 ≈ 45 M ; écart ≈ 20 M (calcul, addendum defi-expert).
 - Mécanique : StUsds.sol (`_setLine`, `_burn`, `cut`), User Risks 5.4. Nouveaux emprunts fermés : `stUSDS.line()` = 0 et `Vat.ilks.line` = 0, au 01/12 00:01 UTC ; date de fermeture inconnue.
 - 88 → 99 % (29/10-02/11) : BA Labs, t/27161 #100. 3 M retirés en ~4 blocs : t/28450 #11.
+- Blocage des SKY achetés : « locked and cannot be sold until August 31, 2027 », six mensualités du 01/09/2027 au 01/02/2028 (annonce SFF, insights.skyeco.com, 30/11 ; repéré dans Milk Road du 01/12). Galaxy organise la vente (pas la SFF).
 - Calteram ≈ 75 M, 47 % ; vente ≈ 3,227 Md SKY, 14 % de l'offre, ≈ 103 M$, 69 M vers stUSDS, ≈ 34 M vers la SFF : communiqué SFF du 30/11. 103/3,227 ≈ 0,0319 $ ; −42 % contre 0,055 $.
 - Liquidations : `clip.stopped` = 3, `kicks` = 0 ; promesse de liquidations manuelles : t/27315. Plafond 0,025 $, ratio 120 % (on-chain). 1 000 SKY → 20,8 USDS ; 55 $ (2,64×) ; 42 $ (2,0×), hypothèse : levier maximal.
 - Dette 161,6 M (23/11, forum mn89) → 89,9 M ; dépôts 129,5 M ; 69 % ; 39,6 M retirables (on-chain 01/12) : **à relire le jour de l'envoi**.
