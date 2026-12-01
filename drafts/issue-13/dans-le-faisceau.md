@@ -58,13 +58,13 @@ World Liberty Financial, émetteur du jeton WLFI, emprunte des stablecoins sur D
 Parce que World Liberty a mis en garantie son propre jeton, le WLFI. Or ce jeton chute justement quand le projet va mal : la garantie perd donc sa valeur au moment où le risque que le prêt ne soit pas remboursé est le plus grand.
 
 [p]
-Le 27 novembre au soir, avant le renflouement, le projet avait mis en garantie **3 milliards de jetons WLFI**. Au cours de 0,0345 $, ils valaient environ **103 M$**, pour **42,2 M$** de dette : la garantie valait 2,4 fois le prêt. Selon les calculs de The Block, elle devait valoir **au moins 1,5 fois la dette**, soit 63 M$ ici. Le raisonnement se suit en quatre étapes :
+Le 27 novembre au soir, avant le renflouement, le projet avait mis en garantie **environ 103 M$ de jetons WLFI pour 42,2 M$ de dette** : la garantie valait 2,4 fois le prêt. Selon les calculs de The Block, elle doit toujours valoir **au moins 1,5 fois la dette**, soit 63 M$ ici. Le raisonnement se suit en quatre étapes :
 
 [liste]
-- **Le jeton baisse, la garantie fond avec lui.** Il suffit que le WLFI tombe à **0,021 $** pour que les 3 milliards de jetons ne vaillent plus que 63 M$, le minimum exigé : c'est le seuil.
+- **Le jeton baisse, la garantie fond avec lui.** Il suffit que le WLFI tombe à **0,021 $** pour que ces jetons ne vaillent plus que 63 M$, le minimum exigé : c'est le seuil.
 - **Sous ce seuil, Dolomite vend la garantie** pour se rembourser : c'est la [liquidation](https://www.cryptoluciole.com/glossaire/liquidation).
 - **Mais il faudrait vendre des milliards de WLFI d'un coup**, sans savoir si le marché peut les absorber. Chaque vente fait encore baisser le prix, donc la valeur des jetons qui restent à vendre.
-- **Si le prix passe sous la valeur de la dette avant la fin des ventes**, elles ne remboursent pas tout : la différence devient de la ***bad debt*** (une dette que plus aucune garantie ne couvre), et ce sont les prêteurs de Dolomite qui la supportent.
+- **Si le prix passe sous la valeur de la dette avant la fin des ventes**, les ventes ne remboursent pas tout : la différence devient de la ***bad debt*** (une dette que plus aucune garantie ne couvre), et ce sont les autres utilisateurs de Dolomite qui la supportent.
 
 [p]
 C'est pour absorber cette chute pendant la vente qu'on exige 1,5 fois et pas 1.
@@ -82,11 +82,11 @@ Sa réserve stratégique a vendu environ **20 M$ d'ETH** via CoW Swap, avec une 
 | 28/11 | • rembourse 10 M$ d'USD1 • ajoute 1 Md WLFI | 4,99 Md WLFI · 21,5 M$ | ≈ 0,0063 $ |
 
 [p]
-Dans la nuit du 27, une vente massive sur Binance a fait chuter le WLFI de **40 % en 15 minutes**, jusqu'à 0,0158 $. Ce plus bas est resté au-dessus du seuil de 0,0118 $ : pas de liquidation. Au 1er décembre, le WLFI cote environ 0,014 $ : les 4,99 milliards de jetons valent environ 72 M$ pour 21,5 M$ de dette, et il faudrait une nouvelle baisse d'environ 55 % pour atteindre le seuil.
+Dans la nuit du 27, une vente massive sur Binance a fait chuter le WLFI de **40 % en 15 minutes**, jusqu'à 0,0158 $. Ce plus bas est resté au-dessus du seuil de 0,0118 $ : pas de liquidation. Au 1er décembre, le WLFI cote environ 0,014 $ : les jetons en garantie valent environ 72 M$ pour 21,5 M$ de dette, et il faudrait une nouvelle baisse d'environ 55 % pour atteindre le seuil.
 
 [avis]
 💡 **Notre avis** :
-**Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête.** Si le WLFI chute, Dolomite devra vendre des milliards de jetons sur un marché qui ne peut sans doute pas les absorber : la vente ferait encore baisser le prix, et la dette non couverte deviendrait de la *bad debt* pour ses prêteurs. Cette fois, c'est l'ETH vendu par World Liberty qui a évité le problème, pas la garantie elle-même.
+**Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête.** Si le WLFI chute, Dolomite devra vendre des milliards de jetons sur un marché qui ne peut sans doute pas les absorber : la vente ferait encore baisser le prix, et la dette non couverte deviendrait de la *bad debt* pour ses prêteurs. Cette fois l'ETH vendu par World Liberty a permis d'éviter le problème, mais il faut être méfiant vis-à-vis des protocoles qui acceptent d'énormes dettes concentrées sur un acteur.
 
 [source] The Block (28/11) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty · cours du WLFI : DeFiLlama (01/12)
 
@@ -106,13 +106,13 @@ Les 23 et 24 novembre, l'Ethereum Foundation (EF) a publié deux billets sur un 
 [st] **1. Pourquoi l'IA plutôt que l'ordinateur quantique ?**
 
 [p]
-Parce qu'une IA pourrait trouver un raccourci mathématique bien avant qu'un ordinateur quantique assez puissant existe.
+Parce qu'une IA pourrait trouver un raccourci mathématique qui pourrait casser la sécurité de la blockchain bien avant qu'un ordinateur quantique assez puissant existe.
 
 [p]
-Les signatures d'Ethereum, celles de ton wallet comme celles des [validateurs](https://www.cryptoluciole.com/glossaire/validateur), reposent sur les courbes elliptiques : leur sécurité tient à un problème mathématique qu'on ne sait pas résoudre, retrouver une clé privée à partir de la clé publique, visible sur la chaîne. Un ordinateur quantique assez puissant saurait le faire ; l'EF s'y prépare depuis plusieurs années.
+Les signatures d'Ethereum, celles de ton wallet comme celles des [validateurs](https://www.cryptoluciole.com/glossaire/validateur), reposent sur les courbes elliptiques : leur sécurité tient à un problème mathématique qu'on ne sait pas résoudre, à savoir retrouver une clé privée à partir de la clé publique, visible sur la chaîne. Un ordinateur quantique assez puissant saurait le faire ; l'EF s'y prépare depuis plusieurs années.
 
 [p]
-Ce qui a changé, selon l'EF : les modèles d'IA trouvent des failles plus vite que les humains ne relisent le code (des milliers dans le noyau Linux) et commencent à améliorer des algorithmes vieux de plusieurs décennies. Une IA qui trouverait un raccourci contre les courbes elliptiques n'aurait pas besoin d'ordinateur quantique. L'EF précise que **cela ne signifie pas que l'IA cassera ces protections** : elle gère un risque.
+Ce qui a changé, selon l'EF : les modèles d'IA trouvent des failles de plus en plus vite et de plus en plus poussées. Une IA qui trouverait un raccourci contre les courbes elliptiques n'aurait pas besoin d'ordinateur quantique. L'EF précise que **cela ne signifie pas que l'IA cassera ces protections** : elle gère un risque.
 
 [st] **2. Que prépare l'EF ?**
 
@@ -120,11 +120,7 @@ Ce qui a changé, selon l'EF : les modèles d'IA trouvent des failles plus vite 
 Passer aux signatures à base de hachage, qui ne dépendent plus des courbes elliptiques.
 
 [def | `hash-based-signature`] ***Hash-based signature* (signature à base de hachage)**
-Une signature dont la sécurité repose uniquement sur une fonction de hachage, qui transforme n'importe quelle donnée en une empreinte de taille fixe qu'on ne sait pas inverser. On ne leur connaît pas d'attaque efficace, quantique ou classique. Contrepartie : ces signatures sont bien plus grosses que celles d'aujourd'hui et pourrait donc être plus couteuses à enregistrer sur la chaine (c'est bien ça ?)
-
-[liste]
-- **Les validateurs** : la finalité des blocs ne dépendra plus des courbes elliptiques.
-- **Les comptes des utilisateurs** : les wallets devront proposer un passage simple à ces signatures.
+Une signature dont la sécurité repose uniquement sur une fonction de hachage, qui transforme n'importe quelle donnée en une empreinte de taille fixe qu'on ne sait pas inverser. On ne leur connaît pas d'attaque efficace, quantique ou classique. Contrepartie : ces signatures sont bien plus grosses que celles d'aujourd'hui et pourraient donc coûter plus cher à enregistrer sur la chaîne.
 
 [st] **3. Combien ça coûte, et pour quand ?**
 
