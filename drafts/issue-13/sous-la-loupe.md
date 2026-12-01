@@ -29,7 +29,7 @@ Taux lus sur la chaîne le 30/11 (sUSDS) et le 01/12 (stUSDS) [À VÉRIFIER le j
 
 
 [p]
-**stUSDS** est le reçu d'un nouveau service de **Sky** (ex-MakerDAO), sur Ethereum : tu y prêtes tes USDS, le stablecoin de Sky, à des emprunteurs qui bloquent du **SKY** (le jeton de gouvernance de Sky) en garantie. Sky te verse un taux élevé ; en échange, tu ne peux retirer que la part qui n'est pas empruntée, et si un emprunteur ne rembourse pas, c'est toi qui encaisses la perte. En novembre, les déposants n'ont presque rien pu retirer pendant plusieurs semaines ; les retraits ont repris en partie le 30 novembre, quand le plus gros emprunteur a remboursé.
+**stUSDS** est le reçu d'un service de **Sky** (ex-MakerDAO), sur Ethereum : tu y prêtes tes USDS, le stablecoin de Sky, à des emprunteurs qui bloquent du **SKY** (le jeton de gouvernance de Sky) en garantie. Sky te verse un taux élevé ; en échange, tu ne peux retirer que la part qui n'est pas empruntée, et si un emprunteur ne rembourse pas, c'est toi qui encaisses la perte. En novembre, les déposants n'ont presque rien pu retirer pendant plusieurs semaines ; les retraits ont repris en partie le 30 novembre, quand le plus gros emprunteur a remboursé.
 
 [st] Comment ça marche
 
