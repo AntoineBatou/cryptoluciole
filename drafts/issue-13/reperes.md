@@ -23,11 +23,11 @@
 Une semaine presque immobile pour le bitcoin : il finit autour de 60 500 $, en hausse de 1,5 % sur sept jours, après un mois de novembre où il a perdu **23 %** ; seul HYPE se détache (+15 %), sans annonce précise pour l'expliquer. Les deux forces qui pesaient sur le bitcoin n'ont pourtant pas disparu.
 
 [liste]
-- **Les investisseurs continuent de sortir des ETF bitcoin.** Depuis [notre numéro 12](https://www.cryptoluciole.com/numeros/12), **2,1 Md$** de plus en sont sortis, ce qui porte le total de novembre à **6,2 Md$**. Ces retraits obligent les ETF à vendre du bitcoin ; 
-- **La Fed s'apprête à remonter ses taux.** Le 9 décembre, la banque centrale américaine devrait relever son taux directeur de 3,75-4 % à 4-4,25 % : les contrats à terme sur les taux donnent à cette hausse environ **96 %** de chances [À VÉRIFIER sur CME FedWatch]. Un taux plus haut rend les placements sans risque en dollars mieux payés, ce qui détourne une partie de l'argent des actifs risqués comme le bitcoin.
+- **Les investisseurs continuent de sortir des ETF bitcoin.** Sur la dernière semaine de novembre, **2,1 Md$** de plus en sont sortis, ce qui porte le total de novembre à **6,2 Md$**. Ces retraits obligent les ETF à vendre du bitcoin ; 
+- **La Fed s'apprête à remonter ses taux.** Le 9 décembre, la banque centrale américaine devrait relever son taux directeur de 3,75-4 % à 4-4,25 % : les contrats à terme sur les taux la donnent presque acquise [À VÉRIFIER : probabilité sur CME FedWatch le jour de l'envoi]. Un taux plus haut rend les placements sans risque en dollars mieux payés, ce qui détourne une partie de l'argent des actifs risqués comme le bitcoin.
 
 [avis]
-💡 **Notre avis** : la hausse du 9 décembre est déjà dans les prix, puisque presque tout le monde l'attend. Ce qui peut encore faire bouger le bitcoin, c'est ce que la Fed laissera entendre pour la suite : les contrats à terme donnent déjà environ deux chances sur trois à une nouvelle hausse fin janvier [À VÉRIFIER]. Une Fed qui signalerait une pause, alors que le marché attend une nouvelle hausse, pourrait freiner les retraits des ETF.
+💡 **Notre avis** : la hausse du 9 décembre est déjà dans les prix, puisque presque tout le monde l'attend. Ce qui peut encore faire bouger le bitcoin, c'est ce que la Fed laissera entendre pour la suite. Une Fed qui signalerait une pause, alors que le marché s'attend à d'autres hausses, pourrait freiner les retraits des ETF.
 
 ---
 

@@ -3,8 +3,8 @@
  "titre": "L'Aave App promet jusqu'à 7,25 % et une protection : qui paie vraiment ?",
  "subject": "CryptoLuciole #13 — Qui paie les 7,25 % de l'Aave App ?",
  "vignette": "/vignettes/aave-app.jpg",
- "excerpt": "L'Aave App et son taux fixe : qui paie l'écart, et ce que couvre la protection ; le Sénat écarte les taxes crypto, World Liberty sauve un prêt garanti par son propre jeton, l'Ethereum Foundation se prépare à l'IA ; stUSDS de Sky sous la loupe, ou pourquoi des déposants à 50 % sont restés bloqués ; les ETF bitcoin et la Fed ; l'offre d'USDS fondue de moitié.",
- "intro": "Cette semaine, on regarde ce qu'il y a derrière le taux fixe de l'Aave App, et on passe stUSDS de Sky sous la loupe : un rendement de 50 % qui a laissé ses déposants bloqués des semaines.",
+ "excerpt": "L'Aave App et son taux fixe : qui paie l'écart, et ce que couvre la protection ; le Sénat écarte les taxes crypto, World Liberty sauve un prêt garanti par son propre jeton, l'Ethereum Foundation se prépare à l'IA ; stUSDS de Sky sous la loupe, ou pourquoi des déposants payés jusqu'à 50 % sont restés bloqués ; les ETF bitcoin et la Fed ; l'offre d'USDS fondue de moitié.",
+ "intro": "Cette semaine, on regarde ce qu'il y a derrière le taux fixe de l'Aave App, et on passe stUSDS de Sky sous la loupe : un rendement monté à 50 %, qui a laissé ses déposants bloqués des semaines.",
  "menu": [
   "🔦 **On éclaire** — l'Aave App : d'où viennent les 7,25 %, et ce que couvre la protection",
   "✨ **Dans le faisceau** — le Sénat écarte les taxes crypto · World Liberty sauve son prêt sur Dolomite · l'Ethereum Foundation face à l'IA",
@@ -12,7 +12,7 @@
   "📊 **Les repères** — les cours de la semaine, les ETF bitcoin et la Fed",
   "💡 **Ça brille** — l'offre d'USDS a fondu de moitié, et l'USDS est resté à 1 $",
   "📖 **Définitions** — PSM, first loss",
-  "✉️ **À toi de jouer** — 50 %, mais bloqué : tu aurais déposé ?"
+  "✉️ **À toi de jouer** — jusqu'à 50 %, mais bloqué : tu aurais déposé ?"
  ],
  "notionTitreTexte": "L'Aave App promet jusqu'à 7,25 % : qui paie vraiment ?",
  "notionTitreHtml": "L'<em style=\"color:#28B092; font-style:normal;\">Aave App</em> promet jusqu'à 7,25&nbsp;% : qui paie vraiment&nbsp;?",
@@ -23,8 +23,16 @@
  "risqueNiveau": "élevé",
  "risqueSens": "eleve",
  "risqueBadges": [
-  {"label": "stUSDS", "niveau": "élevé", "sens": "eleve"},
-  {"label": "sUSDS", "niveau": "faible", "sens": "faible"}
+  {
+   "label": "stUSDS",
+   "niveau": "élevé",
+   "sens": "eleve"
+  },
+  {
+   "label": "sUSDS",
+   "niveau": "faible",
+   "sens": "faible"
+  }
  ],
  "cours7jLabel": "Depuis notre n°12 (7 jours)",
  "coursHeure": "21h20",

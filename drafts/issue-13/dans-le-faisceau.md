@@ -18,15 +18,15 @@ Notre [numéro 7](https://www.cryptoluciole.com/numeros/7) suivait l'examen du b
 [st] **1. Qu'a décidé le Sénat ?**
 
 [p]
-Le 24 novembre, le Sénat a rejeté les trois, avec l'avis défavorable du gouvernement et de la commission des finances du Sénat. Il a en revanche adopté un alourdissement de l'amende des plateformes.
+Le 24 novembre, le Sénat a rejeté les trois, avec l'avis défavorable du gouvernement et de la commission des finances du Sénat. Le 28 novembre, il a en revanche adopté un alourdissement de l'amende des plateformes.
 
 [tableau]
-| Mesure | Au Sénat (24/11) | Pour toi |
+| Mesure | Au Sénat | Pour toi |
 |---|---|---|
-| Taxer la conversion d'une crypto en stablecoin (USDC, EURC…) | Rejetée | Passer ton ETH en USDC reste sans impôt immédiat : le [sursis d'imposition](https://www.cryptoluciole.com/glossaire/sursis-imposition) continue |
-| Déclarer ses wallets auto-hébergés au-delà de 100 000 € | Rejetée | Aucune déclaration de plus |
-| Étendre aux cryptos l'*exit tax* (l'impôt sur les plus-values latentes dû quand on quitte la France), au-delà de 800 000 € | Rejetée | Rien ne change en cas de départ à l'étranger |
-| Amende des plateformes qui ne répondent pas au fisc : de 10 000 à 50 000 € | Adoptée | Ta plateforme a cinq fois plus intérêt à transmettre ce que le fisc lui demande sur ton compte |
+| Taxer la conversion d'une crypto en stablecoin (USDC, EURC…) | Rejetée (24/11) | Passer ton ETH en USDC reste sans impôt immédiat : le [sursis d'imposition](https://www.cryptoluciole.com/glossaire/sursis-imposition) continue |
+| Déclarer ses wallets auto-hébergés au-delà de 100 000 € | Rejetée (24/11) | Aucune déclaration de plus |
+| Étendre aux cryptos l'*exit tax* (l'impôt sur les plus-values latentes dû quand on quitte la France), au-delà de 800 000 € | Rejetée (24/11) | Rien ne change en cas de départ à l'étranger |
+| Amende des plateformes qui ne répondent pas au fisc : de 10 000 à 50 000 € | Adoptée (28/11) | Ta plateforme a cinq fois plus intérêt à transmettre ce que le fisc lui demande sur ton compte |
 
 [st] **2. Qu'est-ce qui peut encore bouger ?**
 
@@ -82,13 +82,16 @@ Sa réserve stratégique a vendu environ **20 M$ d'ETH** via CoW Swap, avec une 
 | 28/11 | • rembourse 10 M$ d'USD1 • ajoute 1 Md WLFI | 4,99 Md WLFI · 21,5 M$ | ≈ 0,0063 $ |
 
 [p]
-Dans la nuit du 27, une vente massive sur Binance a fait chuter le WLFI de **40 % en 15 minutes**, jusqu'à 0,0158 $. Ce plus bas est resté au-dessus du seuil de 0,0118 $ : pas de liquidation. Au 1er décembre, le WLFI cote environ 0,014 $ : les jetons en garantie valent environ 72 M$ pour 21,5 M$ de dette, et il faudrait une nouvelle baisse d'environ 55 % pour atteindre le seuil.
+Dans la nuit du 27, une vente massive sur Binance a fait chuter le WLFI de **près de 40 % en 15 minutes**, puis jusqu'à 0,0158 $. Ce plus bas est resté au-dessus du seuil de 0,0118 $ : pas de liquidation.
+
+[p]
+Le 1er décembre, World Liberty a annoncé avoir **remboursé toute la dette garantie par du WLFI** et retiré tous ses jetons de Dolomite, en précisant ne plus vouloir utiliser le WLFI en garantie. Il lui reste un prêt de 7,4 M$, garanti cette fois par 9 M$ d'USDC. Le WLFI a rebondi de plus de 33 % dans la journée.
 
 [avis]
 💡 **Notre avis** :
-**Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête.** Si le WLFI chute, Dolomite devra vendre des milliards de jetons sur un marché qui ne peut sans doute pas les absorber : la vente ferait encore baisser le prix, et la dette non couverte deviendrait de la *bad debt* pour ses prêteurs. Cette fois l'ETH vendu par World Liberty a permis d'éviter le problème, mais il faut être méfiant vis-à-vis des protocoles qui acceptent d'énormes dettes concentrées sur un acteur.
+**Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête.** Si le WLFI avait continué de chuter, Dolomite aurait dû vendre des milliards de jetons sur un marché qui ne pouvait sans doute pas les absorber : la vente aurait encore fait baisser le prix, et la dette non couverte serait devenue de la *bad debt* pour ses prêteurs. Cette fois, l'ETH vendu à perte par World Liberty a permis d'éviter le problème, et le prêt est désormais remboursé. Mais il faut rester méfiant vis-à-vis des protocoles qui acceptent d'énormes dettes concentrées sur un acteur.
 
-[source] The Block (28/11) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty · cours du WLFI : DeFiLlama (01/12)
+[source] The Block (28/11 et 01/12) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty · cours du WLFI : DeFiLlama (01/12)
 
 ---
 
@@ -130,11 +133,11 @@ Une signature dont la sécurité repose uniquement sur une fonction de hachage, 
 - des signatures plus grosses, qui alourdissent les blocs et le matériel des nœuds.
 
 [p]
-Le calendrier est débattu : les propositions vont de 2027 à fin 2028 ; l'échéance interne de l'EF, 2029, sera revue en janvier.
+Le calendrier est débattu ; l'échéance interne de l'EF, 2029, sera revue en janvier.
 
 [avis]
 💡 **Notre avis** :
-**Ethereum prend de l'avance, et c'est une bonne nouvelle pour ses utilisateurs.** L'EF a un plan, une équipe renforcée et une échéance interne (2029, peut-être avant), et elle traite l'IA en plus du quantique. Côté bitcoin, sans fondation pour coordonner, aucune migration n'est encore adoptée : la proposition BIP-360 est publiée mais pas activée, et le débat ne porte que sur le quantique. Le plus long restera la migration des comptes : chaque wallet, multisig ou contrat devra changer de signature lui-même.
+**Ethereum prend de l'avance, et c'est une bonne nouvelle pour ses utilisateurs.** L'EF a un plan, une équipe renforcée et une échéance interne (2029, peut-être avant), et elle traite l'IA en plus du quantique. Côté bitcoin, sans fondation pour coordonner, aucune migration n'est encore adoptée : la proposition BIP-360 est publiée mais pas activée, et le débat y porte surtout sur le quantique. Le plus long restera la migration des comptes : chaque wallet, multisig ou contrat devra changer de signature lui-même.
 
 [source] Blog de l'Ethereum Foundation, « PQAI #0 » (23/11, blog.ethereum.org/en/2026/11/23/pqai-0) et « PQAI #1 » (24/11, blog.ethereum.org/en/2026/11/24/pqai-1) · Bitcoin : dépôt des BIP (BIP-360), Cointelegraph, « Bitcoin's quantum upgrade path »
 

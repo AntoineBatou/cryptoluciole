@@ -18,10 +18,10 @@ L'USDS, le stablecoin de Sky, comptait **6,9 Md$** en circulation à la mi-octob
 
 [liste]
 - **D'abord une lente érosion, puis une chute** : de 6,9 à 5,2 Md$ entre la mi-octobre et le 18 novembre, dont 0,9 Md$ en une seule journée le 7 novembre. Aucune cause identifiée.
-- **Le 19 novembre, un rapport inquiète.** La société d'analyse Inca Digital affirme que 518 M$ venus de wallets liés à des piratages, dont 102 M$ attribués à la Corée du Nord, sont passés par le PSM de Sky : la réserve d'USDC qui permet d'échanger 1 USDS contre 1 USDC à tout moment. Sky conteste ce rapport [À VÉRIFIER : réponse de Sky].
+- **Le 19 novembre, un rapport inquiète.** La société d'analyse Inca Digital affirme que 518 M$ d'échanges sont passés par le PSM de Sky depuis des wallets liés à des piratages, dont 102 M$ attribués à la Corée du Nord. Le PSM, c'est la réserve d'USDC qui permet d'échanger 1 USDS contre 1 USDC à tout moment. Sky en relativise la portée : selon sa fondation, ces flux pèsent moins de 0,06 % du volume du PSM.
 - **La crainte : un gel de cette réserve.** Parce que des fonds piratés y sont passés, Circle, l'émetteur de l'USDC, pourrait geler les USDC du PSM, logés à une seule adresse : un seul gel bloquerait toute la réserve, et avec elle l'échange à 1 $.
-- **Un gros détenteur sort, d'autres suivent.** Quelques heures plus tard, un wallet attribué à Justin Sun par l'outil d'analyse Arkham [À VÉRIFIER sur Arkham] retire **1,49 Md$** de l'épargne sUSDS et d'un programme de récompenses de Sky, et les échange contre de l'USDC. Au total, **2 Md$** sortent ce jour-là.
-- **L'USDS est resté à 1 $.** Le PSM a servi toutes les demandes à 1 USDC pour 1 USDS. Pour remplir à nouveau sa réserve, Sky a récupéré des USDC qu'il avait placés ailleurs dans la DeFi, notamment via Spark, son protocole de prêt [À VÉRIFIER].
+- **Un gros détenteur sort, d'autres suivent.** Quelques heures plus tard, un wallet qu'Etherscan étiquette « Poloniex 9 » retire **1,49 Md$** de l'épargne sUSDS et d'un programme de récompenses de Sky, et les échange contre de l'USDC. Au total, **2 Md$** sortent ce jour-là.
+- **L'USDS est resté à 1 $.** Le PSM a servi toutes les demandes à 1 USDC pour 1 USDS. Pour remplir à nouveau sa réserve, Sky a ensuite récupéré des USDC qu'il avait placés ailleurs dans la DeFi, d'après des analystes de la chaîne.
 - **Un premier retour le 1er décembre.** Un seul wallet a échangé 600 M$ d'USDC contre des USDS via le PSM ; avec d'autres échanges d'USDC contre des USDS, l'offre est remontée à 3,8 Md$ dans la journée.
 
 [image | drafts/issue-13/captures/usds-offre.png | USDS en circulation du 1er octobre au 1er décembre, d'après DeFiLlama.]
@@ -48,7 +48,7 @@ L'USDS, le stablecoin de Sky, comptait **6,9 Md$** en circulation à la mi-octob
 ## ✉️ À toi de jouer
 
 [cta]
-À 50 % par an, tu aurais déposé tes USDS dans stUSDS, en sachant que tu pouvais rester bloqué plusieurs semaines ? Réponds directement à ce mail : je lis tout, et je réponds.
+Avec un taux monté à 50 % par an, tu aurais déposé tes USDS dans stUSDS, en sachant que tu pouvais rester bloqué plusieurs semaines ? Réponds directement à ce mail : je lis tout, et je réponds.
 
 ---
 
