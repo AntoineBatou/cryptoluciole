@@ -31,7 +31,7 @@ Le 24 novembre, le Sénat a rejeté les trois, avec l'avis défavorable du gouve
 [st] **2. Qu'est-ce qui peut encore bouger ?**
 
 [p]
-Les trois taxes ne seront plus dans le texte que le Sénat vote le 9 décembre. Une commission mixte paritaire, sept députés et sept sénateurs, cherchera ensuite une version commune aux deux chambres. **La hausse de l'amende doit encore passer cette étape.**
+Les trois taxes ne seront plus dans le texte que le Sénat vote le 9 décembre. Une commission mixte paritaire, sept députés et sept sénateurs, cherchera ensuite une version commune aux deux chambres. 
 
 [avis]
 💡 **Notre avis** :
@@ -58,10 +58,16 @@ World Liberty Financial, émetteur du jeton WLFI, emprunte des stablecoins sur D
 Parce que la garantie est ici le jeton de l'emprunteur : quand le projet inquiète, elle baisse au moment où le prêt en a besoin (une garantie circulaire).
 
 [p]
-Le 27 novembre, avant le renflouement, le projet avait **3 milliards de WLFI** en garantie pour **environ 42,2 M$** de dette : un prêt pris en avril, déjà réduit. D'après les calculs de The Block, le prêt devait rester garanti environ 1,5 fois. Sous environ 0,021 $ le WLFI (le seuil), le protocole pouvait donc vendre la garantie pour se rembourser : c'est la [liquidation](https://www.cryptoluciole.com/glossaire/liquidation).
+Le 27 novembre, avant le renflouement, le projet avait **3 milliards de WLFI** en garantie pour **environ 42,2 M$** de dette : un prêt pris en avril, déjà réduit. D'après les calculs de The Block, le prêt devait rester garanti environ 1,5 fois. Le raisonnement se suit en quatre étapes :
+
+[liste]
+- **Le jeton baisse, la garantie fond avec lui.** À 0,0345 $, le cours du 27 novembre au soir, les 3 milliards de WLFI valaient environ 103 M$. À **0,021 $**, ils ne vaudraient plus que 63 M$, soit 1,5 fois la dette : c'est le seuil.
+- **Sous ce seuil, Dolomite vend la garantie** pour se rembourser : c'est la [liquidation](https://www.cryptoluciole.com/glossaire/liquidation).
+- **Mais il faudrait vendre des milliards de WLFI d'un coup**, sans savoir si le marché peut les absorber. Chaque vente fait encore baisser le prix, donc la valeur des jetons qui restent à vendre.
+- **Si le prix passe sous la valeur de la dette avant la fin des ventes**, elles ne remboursent pas tout : la différence devient de la ***bad debt*** (une dette que plus aucune garantie ne couvre), et ce sont les prêteurs de Dolomite qui la supportent.
 
 [p]
-Pourquoi 1,5 fois et pas 1 ? Parce que vendre des milliards d'un jeton peu liquide fait chuter son prix pendant la vente. Si la vente ne couvre pas la dette, la perte reste aux prêteurs du marché.
+C'est pour absorber cette chute pendant la vente qu'on exige 1,5 fois et pas 1.
 
 [st] **2. Qu'a fait World Liberty ?**
 
@@ -76,13 +82,13 @@ Sa réserve stratégique a vendu environ **20 M$ d'ETH** via CoW Swap, avec une 
 | 28/11 | • rembourse 10 M$ d'USD1 • ajoute 1 Md WLFI | 4,99 Md WLFI · 21,5 M$ | ≈ 0,0063 $ |
 
 [p]
-Dans la nuit du 27, une vente massive sur Binance a fait chuter le WLFI de **40 % en 15 minutes**, jusqu'à 0,0158 $. Ce plus bas est resté au-dessus du seuil de 0,0118 $ : pas de liquidation. C'est l'emprunteur qui a agi ; Dolomite n'a changé aucun paramètre.
+Dans la nuit du 27, une vente massive sur Binance a fait chuter le WLFI de **40 % en 15 minutes**, jusqu'à 0,0158 $. Ce plus bas est resté au-dessus du seuil de 0,0118 $ : pas de liquidation. Au 1er décembre, le WLFI cote environ 0,014 $ : les 4,99 milliards de jetons valent environ 72 M$ pour 21,5 M$ de dette, et il faudrait une nouvelle baisse d'environ 55 % pour atteindre le seuil.
 
 [avis]
 💡 **Notre avis** :
-**Un jeton émis par l'emprunteur n'est une garantie qu'en apparence : il perd sa valeur au moment précis où le prêt en a besoin.** La vraie garantie de ce prêt, c'était l'ETH de la réserve. Devant un projet qui emprunte contre son propre jeton, la question utile est : que possède-t-il d'autre ?
+**Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête.** Si le WLFI chute, Dolomite devra vendre des milliards de jetons sur un marché qui ne peut sans doute pas les absorber : la vente ferait encore baisser le prix, et la dette non couverte deviendrait de la *bad debt* pour ses prêteurs. Cette fois, c'est l'ETH vendu par World Liberty qui a évité le problème, pas la garantie elle-même.
 
-[source] The Block (28/11) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty
+[source] The Block (28/11) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty · cours du WLFI : DeFiLlama (01/12)
 
 ---
 
@@ -103,7 +109,7 @@ Les 23 et 24 novembre, l'Ethereum Foundation (EF) a publié deux billets sur un 
 Parce qu'une IA pourrait trouver un raccourci mathématique bien avant qu'un ordinateur quantique assez puissant existe.
 
 [p]
-Les signatures d'Ethereum, celles de ton wallet comme celles des [validateurs](https://www.cryptoluciole.com/glossaire/validateur), reposent sur les courbes elliptiques : leur sécurité tient à un problème qu'on ne sait pas résoudre, retrouver une clé privée à partir de la clé publique, visible sur la chaîne. Un ordinateur quantique assez puissant saurait le faire ; l'EF s'y prépare depuis plusieurs années.
+Les signatures d'Ethereum, celles de ton wallet comme celles des [validateurs](https://www.cryptoluciole.com/glossaire/validateur), reposent sur les courbes elliptiques : leur sécurité tient à un problème mathématique qu'on ne sait pas résoudre, retrouver une clé privée à partir de la clé publique, visible sur la chaîne. Un ordinateur quantique assez puissant saurait le faire ; l'EF s'y prépare depuis plusieurs années.
 
 [p]
 Ce qui a changé, selon l'EF : les modèles d'IA trouvent des failles plus vite que les humains ne relisent le code (des milliers dans le noyau Linux) et commencent à améliorer des algorithmes vieux de plusieurs décennies. Une IA qui trouverait un raccourci contre les courbes elliptiques n'aurait pas besoin d'ordinateur quantique. L'EF précise que **cela ne signifie pas que l'IA cassera ces protections** : elle gère un risque.
@@ -114,12 +120,11 @@ Ce qui a changé, selon l'EF : les modèles d'IA trouvent des failles plus vite 
 Passer aux signatures à base de hachage, qui ne dépendent plus des courbes elliptiques.
 
 [def | `hash-based-signature`] ***Hash-based signature* (signature à base de hachage)**
-Une signature dont la sécurité repose uniquement sur une fonction de hachage, qui transforme n'importe quelle donnée en une empreinte de taille fixe qu'on ne sait pas inverser. On ne leur connaît pas d'attaque efficace, quantique ou classique. Contrepartie : ces signatures sont bien plus grosses que celles d'aujourd'hui.
+Une signature dont la sécurité repose uniquement sur une fonction de hachage, qui transforme n'importe quelle donnée en une empreinte de taille fixe qu'on ne sait pas inverser. On ne leur connaît pas d'attaque efficace, quantique ou classique. Contrepartie : ces signatures sont bien plus grosses que celles d'aujourd'hui et pourrait donc être plus couteuses à enregistrer sur la chaine (c'est bien ça ?)
 
 [liste]
 - **Les validateurs** : la finalité des blocs ne dépendra plus des courbes elliptiques.
 - **Les comptes des utilisateurs** : les wallets devront proposer un passage simple à ces signatures.
-- **Les *blobs***, les données que les rollups (Base, Arbitrum…) publient sur Ethereum : leur preuve passera aussi au hachage.
 
 [st] **3. Combien ça coûte, et pour quand ?**
 
@@ -133,9 +138,9 @@ Le calendrier est débattu : les propositions vont de 2027 à fin 2028 ; l'éch�
 
 [avis]
 💡 **Notre avis** :
-**Le maillon lent ne sera pas le protocole, mais la migration des comptes.** Les validateurs changeront de signature en un [*hard fork*](https://www.cryptoluciole.com/glossaire/hard-fork), à date commune ; chaque wallet, multisig ou contrat devra migrer lui-même. Un compte resté sur l'ancienne signature resterait exposé si les courbes elliptiques étaient cassées.
+**Ethereum prend de l'avance, et c'est une bonne nouvelle pour ses utilisateurs.** L'EF a un plan, une équipe renforcée et une échéance interne (2029, peut-être avant), et elle traite l'IA en plus du quantique. Côté bitcoin, sans fondation pour coordonner, aucune migration n'est encore adoptée : la proposition BIP-360 est publiée mais pas activée, et le débat ne porte que sur le quantique. Le plus long restera la migration des comptes : chaque wallet, multisig ou contrat devra changer de signature lui-même.
 
-[source] Blog de l'Ethereum Foundation, « PQAI #0 » (23/11, blog.ethereum.org/en/2026/11/23/pqai-0) et « PQAI #1 » (24/11, blog.ethereum.org/en/2026/11/24/pqai-1)
+[source] Blog de l'Ethereum Foundation, « PQAI #0 » (23/11, blog.ethereum.org/en/2026/11/23/pqai-0) et « PQAI #1 » (24/11, blog.ethereum.org/en/2026/11/24/pqai-1) · Bitcoin : dépôt des BIP (BIP-360), Cointelegraph, « Bitcoin's quantum upgrade path »
 
 ---
 
