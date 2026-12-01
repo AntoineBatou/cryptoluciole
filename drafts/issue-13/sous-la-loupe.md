@@ -26,7 +26,7 @@ Sky propose trois jetons au nom presque identique, qui n'ont pas du tout le mêm
 | Taux (au 01/12) | 0 % | **3,8 %** | **45 %** (50 % jusqu'au 30/11) |
 
 [note]
-Taux lus sur la chaîne le 30/11 (sUSDS) et le 01/12 au soir (stUSDS) [À VÉRIFIER le jour de l'envoi].
+Taux lus sur la chaîne le 30/11 (sUSDS) et le 01/12 au soir (stUSDS).
 
 
 [p]
@@ -103,7 +103,7 @@ Restait le taux. Monté à 50 %, il rend l'emprunt très cher, mais n'oblige à 
 Les acheteurs paient environ **0,032 $ le SKY, quelque 40 % sous le cours du 1er décembre**. Ce rabais va avec un engagement : ils ne pourront pas revendre ces SKY avant le 31 août 2027, puis les récupéreront en six tranches mensuelles, jusqu'en février 2028. La vente se règle en plusieurs étapes et doit se terminer dans la semaine.
 
 [p]
-Au 1er décembre [À VÉRIFIER le jour de l'envoi : ces montants changent à chaque retrait] :
+Au 1er décembre au soir, sur la chaîne :
 
 [liste]
 - **la dette** est passée d'environ 161,6 M le 23 novembre, d'après le forum, à **89,9 M** sur la chaîne ;

@@ -5378,6 +5378,792 @@ export const issues: Issue[] = [
         }
       ]
     }
+  },
+  // ===== Numéro 13 (généré par drafts/build_issue.py depuis drafts/issue-13/) =====
+
+  {
+    "id": "13",
+    "numero": 13,
+    "vignette": "/vignettes/aave-app.jpg",
+    "date": "Mardi 1er décembre 2026",
+    "titre": "L'Aave App promet jusqu'à 7,25 % et une protection : qui paie vraiment ?",
+    "excerpt": "L'Aave App et son taux fixe : qui paie l'écart, et ce que couvre la protection ; le Sénat écarte les taxes crypto, World Liberty sauve un prêt garanti par son propre jeton, l'Ethereum Foundation se prépare à l'IA ; stUSDS de Sky sous la loupe, ou pourquoi des déposants payés jusqu'à 50 % sont restés bloqués ; les ETF bitcoin et la Fed ; l'offre d'USDS fondue de moitié.",
+    "notion": {
+      "titre": "L'Aave App promet jusqu'à 7,25 % : qui paie vraiment ?",
+      "corps": [
+        {
+          "type": "p",
+          "texte": "Le 25 novembre, Aave a lancé son application mobile, sur iOS et Android. L'inscription se fait via un e-mail ou un numéro de téléphone, pas de seed phrase, on peut déposer des euros ou de la crypto. L'appli affiche « jusqu'à 7,25 % » par an, versés chaque seconde. L'annonce promet des retraits à tout moment et sans frais. Le vocabulaire est celui d'un livret d'épargne."
+        },
+        {
+          "type": "p",
+          "texte": "Derrière l'écran, l'appli assemble deux briques :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "un wallet auto-hébergé, créé pour toi à l'inscription : toi seul peux autoriser les transactions qui en sortent ;",
+            "un vault, dans lequel tes stablecoins sont déposés automatiquement, et qui les place pour toi."
+          ]
+        },
+        {
+          "type": "def",
+          "terme": "Vault",
+          "slug": "vault",
+          "texte": "Un ensemble de smart contracts qui reçoit les dépôts de nombreux utilisateurs et les place selon des règles écrites à l'avance. Chaque déposant détient une part du vault ; le rendement des placements fait monter la valeur de ces parts. Celui de l'Aave App, le Stable Vault, est construit par Aave Labs, la société qui développe l'appli, et suit les paramètres fixés par la DAO d'Aave : taux versés aux déposants, répartition des placements."
+        },
+        {
+          "type": "st",
+          "texte": "La promesse, et ce que montre la chaîne"
+        },
+        {
+          "type": "p",
+          "texte": "L'annonce de lancement le dit ainsi : l'appli place tes dépôts « sur les marchés de prêt d'Aave, où des emprunteurs paient des intérêts qui deviennent tes gains ». La chaîne montre autre chose :"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "",
+            "Ce que dit l'annonce",
+            "Ce que montre la chaîne (au 30/11)"
+          ],
+          "lignes": [
+            [
+              "Où va ton argent",
+              "Prêté aux emprunteurs d'Aave",
+              "• 89 % en sGHO\n• 11 % non placés, en réserve pour les retraits\n• 0 % prêté directement en USDC ou USDT"
+            ],
+            [
+              "Ce que rapportent les placements",
+              "—",
+              "≈ 4 % par an (89 % placés à 4,5 %, le taux de sGHO au 30/11)"
+            ],
+            [
+              "Ce que l'appli te verse",
+              "« Jusqu'à 7,25 % »",
+              "≈ 5,6 % en moyenne, 6,25 % le plus souvent"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Comptes du vault lus sur Ethereum et Arbitrum le 30/11 (70,4 M$ déposés)."
+        },
+        {
+          "type": "def",
+          "terme": "GHO et sGHO",
+          "slug": "sgho",
+          "texte": "GHO est le stablecoin d'Aave : il est créé quand un utilisateur l'emprunte sur Aave contre une garantie. sGHO, c'est du GHO déposé dans le module d'épargne d'Aave. Il rapporte un taux fixé par la gouvernance d'Aave : 4,5 % au 30/11."
+        },
+        {
+          "type": "p",
+          "texte": "Le vault verse donc plus qu'il ne gagne. Deux questions en découlent :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "qui paie l'écart entre les ≈ 4 % encaissés et les ≈ 5,6 % versés ?",
+            "les 4 % eux-mêmes sont-ils payés par des emprunteurs, comme le dit l'annonce ?"
+          ]
+        },
+        {
+          "type": "st",
+          "texte": "Première question : qui paie l'écart ?"
+        },
+        {
+          "type": "p",
+          "texte": "Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'emprunt. L'appli, elle, affiche un taux stable. D'après la proposition de lancement, chaque déposant reçoit un taux attribué à l'avance (un yield bucket, un groupe de déposants rémunérés au même taux), fixé du côté de la DAO d'Aave ; personne ne le garantit. Deux choses font varier ce taux :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "l'ancienneté : les premiers inscrits gardent un taux de base plus élevé pendant la période d'incitation ;",
+            "les bonus, limités dans le temps : parrainer un ami, programmer des dépôts automatiques."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/numeros/13/cases-de-taux.png",
+          "legende": "Dépôts du vault de l'Aave App selon le taux attribué, au 30/11. La ligne marque les ≈ 4 % que rapportent les placements : tous les dépôts sont rémunérés au-dessus."
+        },
+        {
+          "type": "p",
+          "texte": "Le taux le plus courant est 6,25 % (28 % des dépôts), et aucun dépôt n'est sous 4,50 %. Même le taux le plus bas dépasse donc ce que rapportent les placements : ce n'est pas seulement le bonus, c'est le taux de base lui-même qui est subventionné."
+        },
+        {
+          "type": "p",
+          "texte": "L'écart est payé par un budget de lancement de 500 000 $ que la DAO a prévu pour environ 180 jours. Avec 10 000 $ déposés au taux le plus courant, sur un an :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "ce que rapportent les placements : environ 400 $ (10 000 × 4 %) ;",
+            "ce que tu touches : 625 $ (10 000 × 6,25 %) ;",
+            "l'écart : 225 $, payés par le budget de lancement."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Sur tout le vault, le 30/11, les intérêts promis (≈ 3,97 M$ par an) dépassaient ceux encaissés (≈ 2,84 M$) d'environ 1,1 M$ par an, soit environ 3 100 $ par jour. Le budget entier couvrirait au mieux 160 jours de ce déficit."
+        },
+        {
+          "type": "p",
+          "texte": "Pourquoi la DAO paie-t-elle ? Elle tente d'attirer des dépôts et de faire grossir GHO ; plus tard, elle compte encaisser l'écart entre ce que rapporte le vault et ce qu'il verse, qui lui revient. La proposition prévoit d'ailleurs la suite : « une fois le budget d'incitation épuisé, le taux de base est abaissé pour rendre le système plus durable, ou de nouvelles incitations sont demandées ». Le taux baissera. Les mentions légales le disent aussi : le taux affiché est « indicatif » et « peut être nul »."
+        },
+        {
+          "type": "st",
+          "texte": "Deuxième question : les 4 % sont-ils payés par des emprunteurs ?"
+        },
+        {
+          "type": "p",
+          "texte": "En partie seulement. Le taux de sGHO est fixé par la gouvernance d'Aave et payé par la DAO, qui le finance avec les intérêts des emprunteurs de GHO, le rendement de ses réserves et son trésor. Au 30/11, sur le principal marché d'emprunt de GHO :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "les emprunteurs (environ 95 M$ de dette à 4,5 %) versaient ≈ 4,3 M$ par an ;",
+            "sGHO (environ 198 M$ déposés à 4,5 %) coûtait ≈ 8,9 M$ par an."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Les emprunteurs de ce marché couvrent donc environ la moitié ; le reste vient des autres marchés de GHO, des réserves et du trésor. Ton rendement dépend ainsi de la DAO à deux niveaux : elle fixe et paie les 4 % de sGHO, et elle comble l'écart jusqu'au taux affiché."
+        },
+        {
+          "type": "st",
+          "texte": "Ce que tu peux retirer, et ce qui est protégé"
+        },
+        {
+          "type": "p",
+          "texte": "Le code du vault sépare ton capital et tes intérêts. Ton capital est toujours réclamable. Tes intérêts, eux, ne sont versés qu'à partir du surplus que le vault a réellement encaissé, un surplus commun à tous les déposants. Par exemple :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "le vault détient 300 000 $ de plus que le capital qu'il doit : c'est le surplus disponible pour payer les intérêts ;",
+            "les soldes affichés des déposants, qui montent chaque seconde, totalisent 400 000 $ d'intérêts ;",
+            "les premiers à retirer leurs intérêts sont payés jusqu'à épuisement des 300 000 $ ; au-delà, une demande de retrait d'intérêts est refusée tant que le surplus ne s'est pas reconstitué ;",
+            "ton capital, lui, sort toujours : 10 000 $ déposés, 10 000 $ réclamables."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Ton solde affiché n'est donc retirable en entier que si le vault a encaissé assez : seul ton capital l'est toujours. Et ce capital réclamable reste une créance sur ce que détient le vault, pas une garantie de valeur : si GHO perdait de sa valeur, les 89 % placés en sGHO vaudraient moins. GHO a été sous 0,999 $ en août et en septembre, d'après les rapports publiés au forum d'Aave."
+        },
+        {
+          "type": "p",
+          "texte": "Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M$ engagés au lancement, qui absorbent les premières pertes, et sur des assureurs en complément. Ses conditions la décrivent comme un programme de remboursement « discrétionnaire », qui « ne garantit un remboursement en aucune circonstance »."
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Ce qu'elle couvre : une faille de sécurité dans les systèmes et dans Aave V3 et V4 ; une défaillance technique ; un retrait impossible pendant plus de 30 jours d'affilée parce que des clés nécessaires pour le signer sont perdues ou inaccessibles. D'après notre lecture des conditions, un piratage du vault ou de sGHO, des contrats gérés par la DAO, n'est pas clairement couvert.",
+            "Ce qu'elle exclut : le vol après compromission de ton téléphone, de tes identifiants ou de tes clés ; un retrait vers une adresse hors de ta liste blanche (les adresses de retrait que tu as autorisées) ; toute baisse de valeur d'un stablecoin, GHO compris.",
+            "Pour être remboursé, une vérification d'identité (KYC) est obligatoire."
+          ]
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "",
+            "Livret bancaire",
+            "Aave App"
+          ],
+          "lignes": [
+            [
+              "Garantie des dépôts",
+              "FGDR : jusqu'à 100 000 € par déposant et par banque",
+              "Aucune ; une protection discrétionnaire, sans remboursement garanti"
+            ],
+            [
+              "Qui fixe le taux",
+              "La banque, ou l'État pour le livret A",
+              "La DAO d'Aave"
+            ],
+            [
+              "Qui supervise",
+              "L'ACPR, le superviseur bancaire français",
+              "Personne pour l'appli et le vault"
+            ],
+            [
+              "Contrat et droit applicable",
+              "Droit français",
+              "Aave Interfaces Ltd, droit des îles Caïmans, arbitrage aux îles Caïmans"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "FGDR : fgdr.fr. Aave App : conditions générales, mentions légales et conditions de la protection, au 30/11. Les mentions légales précisent que l'agrément de Push ne s'étend ni à l'appli ni au vault."
+        },
+        {
+          "type": "st",
+          "texte": "En pratique : deux façons d'alimenter l'appli"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Des stablecoins depuis un autre wallet : de l'USDC, de l'USDT ou du GHO, envoyés depuis l'un des 8 réseaux acceptés (Ethereum, Arbitrum, Base, BNB Chain, HyperEVM, Monad, Optimism, Tron) vers l'adresse que donne l'appli.",
+            "Un virement bancaire, via Push by Aave Labs, le service de paiement d'Aave Labs. En Europe, la société qui le fournit, Push Virtual Assets Ireland Limited, est agréée par la Banque centrale d'Irlande comme prestataire de services sur crypto-actifs sous MiCA. Il passe par une vérification d'identité, et l'appli ne prend pas de frais. La France figurait parmi les premiers pays ouverts."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Les retraits suivent le chemin inverse, vers une adresse de ta liste blanche ou vers ton compte bancaire."
+        },
+        {
+          "type": "avis",
+          "texte": "déposer dans l'Aave App, c'est acheter un taux de lancement sur GHO, dont près d'un tiers vient du budget de lancement de la DAO. La vraie question est le taux après la subvention : la DAO garde l'écart entre ce que rapportent les placements et ce qu'elle verse, donc ce taux devrait passer sous les 4 % de sGHO."
+        }
+      ]
+    },
+    "actus": [
+      {
+        "titre": "Budget 2027 : le Sénat écarte les trois taxes crypto",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Notre numéro 7 suivait l'examen du budget 2027 à l'Assemblée : les députés avaient adopté en octobre, en séance ou en commission, trois mesures visant les cryptos. Elles sont toutes tombées le 4 novembre, quand l'Assemblée a rejeté l'ensemble de la partie recettes (458 voix contre). Le texte est parti au Sénat dans sa version initiale, et des sénateurs les ont redéposées."
+          },
+          {
+            "type": "st",
+            "texte": "1. Qu'a décidé le Sénat ?"
+          },
+          {
+            "type": "p",
+            "texte": "Le 24 novembre, le Sénat a rejeté les trois, avec l'avis défavorable du gouvernement et de la commission des finances du Sénat. Le 28 novembre, il a en revanche adopté un alourdissement de l'amende des plateformes."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Mesure",
+              "Au Sénat",
+              "Pour toi"
+            ],
+            "lignes": [
+              [
+                "Taxer la conversion d'une crypto en stablecoin (USDC, EURC…)",
+                "Rejetée (24/11)",
+                "Passer ton ETH en USDC reste sans impôt immédiat : le sursis d'imposition continue"
+              ],
+              [
+                "Déclarer ses wallets auto-hébergés au-delà de 100 000 €",
+                "Rejetée (24/11)",
+                "Aucune déclaration de plus"
+              ],
+              [
+                "Étendre aux cryptos l'exit tax (l'impôt sur les plus-values latentes dû quand on quitte la France), au-delà de 800 000 €",
+                "Rejetée (24/11)",
+                "Rien ne change en cas de départ à l'étranger"
+              ],
+              [
+                "Amende des plateformes qui ne répondent pas au fisc : de 10 000 à 50 000 €",
+                "Adoptée (28/11)",
+                "Ta plateforme a cinq fois plus intérêt à transmettre ce que le fisc lui demande sur ton compte"
+              ]
+            ]
+          },
+          {
+            "type": "st",
+            "texte": "2. Qu'est-ce qui peut encore bouger ?"
+          },
+          {
+            "type": "p",
+            "texte": "Les trois taxes ne seront plus dans le texte que le Sénat vote le 9 décembre. Une commission mixte paritaire, sept députés et sept sénateurs, cherchera ensuite une version commune aux deux chambres."
+          }
+        ],
+        "avis": "Le budget 2027 ne taxe pas davantage la crypto : son seul ajout est un contrôle renforcé, qui doit encore passer la commission mixte paritaire. Les trois taxes, passées à l'Assemblée, sont tombées au Sénat, où le gouvernement s'y oppose : déposées deux fois cette année, elles reviendront sans doute au prochain budget.",
+        "source": "Sénat, amendements I-2421, I-2428, I-829 rect. et I-2545 (senat.fr) · Cryptonaute · CryptoNews · notre numéro 7"
+      },
+      {
+        "titre": "World Liberty vend de l'ETH à perte pour sauver un prêt garanti par son propre jeton",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "World Liberty Financial, émetteur du jeton WLFI, emprunte des stablecoins sur Dolomite, un protocole de prêt DeFi, avec ses propres WLFI en garantie. Le protocole est proche du projet : il fait fonctionner World Liberty Markets, sa plateforme de prêt, et son cofondateur est cité comme directeur technique dans le document de présentation de World Liberty."
+          },
+          {
+            "type": "st",
+            "texte": "1. Pourquoi un prêt garanti par son propre jeton est-il fragile ?"
+          },
+          {
+            "type": "p",
+            "texte": "Parce que World Liberty a mis en garantie son propre jeton, le WLFI. Or ce jeton chute justement quand le projet va mal : la garantie perd donc sa valeur au moment où le risque que le prêt ne soit pas remboursé est le plus grand."
+          },
+          {
+            "type": "p",
+            "texte": "Le 27 novembre au soir, avant le renflouement, le projet avait mis en garantie environ 103 M$ de jetons WLFI pour 42,2 M$ de dette : la garantie valait 2,4 fois le prêt. Selon les calculs de The Block, elle doit toujours valoir au moins 1,5 fois la dette, soit 63 M$ ici. Le raisonnement se suit en quatre étapes :"
+          },
+          {
+            "type": "liste",
+            "items": [
+              "Le jeton baisse, la garantie fond avec lui. Il suffit que le WLFI tombe à 0,021 $ pour que ces jetons ne vaillent plus que 63 M$, le minimum exigé : c'est le seuil.",
+              "Sous ce seuil, Dolomite vend la garantie pour se rembourser : c'est la liquidation.",
+              "Mais il faudrait vendre des milliards de WLFI d'un coup, sans savoir si le marché peut les absorber. Chaque vente fait encore baisser le prix, donc la valeur des jetons qui restent à vendre.",
+              "Si le prix passe sous la valeur de la dette avant la fin des ventes, les ventes ne remboursent pas tout : la différence devient de la bad debt (une dette que plus aucune garantie ne couvre), et ce sont les autres utilisateurs de Dolomite qui la supportent."
+            ]
+          },
+          {
+            "type": "p",
+            "texte": "C'est pour absorber cette chute pendant la vente qu'on exige 1,5 fois et pas 1."
+          },
+          {
+            "type": "st",
+            "texte": "2. Qu'a fait World Liberty ?"
+          },
+          {
+            "type": "p",
+            "texte": "Sa réserve stratégique a vendu environ 20 M$ d'ETH via CoW Swap, avec une perte estimée à 19,3 M$ sur le prix d'achat selon l'analyste EmberCN. De quoi financer l'essentiel de deux remboursements :"
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Moment",
+              "Ce que fait le projet",
+              "Garantie · dette",
+              "Seuil"
+            ],
+            "lignes": [
+              [
+                "Avant (27/11)",
+                "—",
+                "3 Md WLFI · 42,2 M$",
+                "≈ 0,021 $"
+              ],
+              [
+                "27/11",
+                "• rembourse 10,7 M$ d'USDC\n• ajoute 990 M WLFI",
+                "≈ 4 Md WLFI · ≈ 31,5 M$",
+                "≈ 0,0118 $"
+              ],
+              [
+                "28/11",
+                "• rembourse 10 M$ d'USD1\n• ajoute 1 Md WLFI",
+                "4,99 Md WLFI · 21,5 M$",
+                "≈ 0,0063 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "texte": "Dans la nuit du 27, une vente massive sur Binance a fait chuter le WLFI de près de 40 % en 15 minutes, puis jusqu'à 0,0158 $. Ce plus bas est resté au-dessus du seuil de 0,0118 $ : pas de liquidation."
+          },
+          {
+            "type": "p",
+            "texte": "Le 1er décembre, World Liberty a annoncé avoir remboursé toute la dette garantie par du WLFI et retiré tous ses jetons de Dolomite, en précisant ne plus vouloir utiliser le WLFI en garantie. Il lui reste un prêt de 7,4 M$, garanti cette fois par 9 M$ d'USDC. Le WLFI a rebondi de plus de 33 % dans la journée."
+          }
+        ],
+        "avis": "Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête. Si le WLFI avait continué de chuter, Dolomite aurait dû vendre des milliards de jetons sur un marché qui ne pouvait sans doute pas les absorber : la vente aurait encore fait baisser le prix, et la dette non couverte serait devenue de la bad debt pour ses prêteurs. Cette fois, l'ETH vendu à perte par World Liberty a permis d'éviter le problème, et le prêt est désormais remboursé. Mais il faut rester méfiant vis-à-vis des protocoles qui acceptent d'énormes dettes concentrées sur un acteur.",
+        "source": "The Block (28/11 et 01/12) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty · cours du WLFI : DeFiLlama (01/12)"
+      },
+      {
+        "titre": "Ethereum : l'IA jugée plus urgente que l'ordinateur quantique",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Les 23 et 24 novembre, l'Ethereum Foundation (EF) a publié deux billets sur un même chantier : remplacer les signatures d'Ethereum avant que l'IA ne les fragilise."
+          },
+          {
+            "type": "st",
+            "texte": "1. Pourquoi l'IA plutôt que l'ordinateur quantique ?"
+          },
+          {
+            "type": "p",
+            "texte": "Parce qu'une IA pourrait trouver un raccourci mathématique qui pourrait casser la sécurité de la blockchain bien avant qu'un ordinateur quantique assez puissant existe."
+          },
+          {
+            "type": "p",
+            "texte": "Les signatures d'Ethereum, celles de ton wallet comme celles des validateurs, reposent sur les courbes elliptiques : leur sécurité tient à un problème mathématique qu'on ne sait pas résoudre, à savoir retrouver une clé privée à partir de la clé publique, visible sur la chaîne. Un ordinateur quantique assez puissant saurait le faire ; l'EF s'y prépare depuis plusieurs années."
+          },
+          {
+            "type": "p",
+            "texte": "Ce qui a changé, selon l'EF : les modèles d'IA trouvent des failles de plus en plus vite et de plus en plus poussées. Une IA qui trouverait un raccourci contre les courbes elliptiques n'aurait pas besoin d'ordinateur quantique. L'EF précise que cela ne signifie pas que l'IA cassera ces protections : elle gère un risque."
+          },
+          {
+            "type": "st",
+            "texte": "2. Que prépare l'EF ?"
+          },
+          {
+            "type": "p",
+            "texte": "Passer aux signatures à base de hachage, qui ne dépendent plus des courbes elliptiques."
+          },
+          {
+            "type": "def",
+            "terme": "Hash-based signature* (signature à base de hachage)",
+            "slug": "hash-based-signature",
+            "texte": "Une signature dont la sécurité repose uniquement sur une fonction de hachage, qui transforme n'importe quelle donnée en une empreinte de taille fixe qu'on ne sait pas inverser. On ne leur connaît pas d'attaque efficace, quantique ou classique. Contrepartie : ces signatures sont bien plus grosses que celles d'aujourd'hui et pourraient donc coûter plus cher à enregistrer sur la chaîne."
+          },
+          {
+            "type": "st",
+            "texte": "3. Combien ça coûte, et pour quand ?"
+          },
+          {
+            "type": "liste",
+            "items": [
+              "des fonctionnalités prévues repoussées ;",
+              "des contrats, wallets, multisigs et staking pools à adapter ;",
+              "des signatures plus grosses, qui alourdissent les blocs et le matériel des nœuds."
+            ]
+          },
+          {
+            "type": "p",
+            "texte": "Le calendrier est débattu ; l'échéance interne de l'EF, 2029, sera revue en janvier."
+          }
+        ],
+        "avis": "Ethereum prend de l'avance, et c'est une bonne nouvelle pour ses utilisateurs. L'EF a un plan, une équipe renforcée et une échéance interne (2029, peut-être avant), et elle traite l'IA en plus du quantique. Côté bitcoin, sans fondation pour coordonner, aucune migration n'est encore adoptée : la proposition BIP-360 est publiée mais pas activée, et le débat y porte surtout sur le quantique. Le plus long restera la migration des comptes : chaque wallet, multisig ou contrat devra changer de signature lui-même.",
+        "source": "Blog de l'Ethereum Foundation, « PQAI #0 » (23/11, blog.ethereum.org/en/2026/11/23/pqai-0) et « PQAI #1 » (24/11, blog.ethereum.org/en/2026/11/24/pqai-1) · Bitcoin : dépôt des BIP (BIP-360), Cointelegraph, « Bitcoin's quantum upgrade path »"
+      }
+    ],
+    "cours": [
+      {
+        "actif": "BTC",
+        "nom": "Bitcoin",
+        "prix": "~60 300 $",
+        "var7j": "▲ +0,8 %",
+        "sens": "up"
+      },
+      {
+        "actif": "ETH",
+        "nom": "Ether",
+        "prix": "~1 680 $",
+        "var7j": "0,0 %",
+        "sens": "flat"
+      },
+      {
+        "actif": "SOL",
+        "nom": "Solana",
+        "prix": "~73 $",
+        "var7j": "▲ +5,5 %",
+        "sens": "up"
+      },
+      {
+        "actif": "HYPE",
+        "nom": "Hyperliquid",
+        "prix": "~68 $",
+        "var7j": "▲ +13,6 %",
+        "sens": "up"
+      },
+      {
+        "actif": "BNB",
+        "nom": "",
+        "prix": "~570 $",
+        "var7j": "▲ +3,8 %",
+        "sens": "up"
+      }
+    ],
+    "cours7jLabel": "Depuis notre n°12 (7 jours)",
+    "coursHeure": "23h00",
+    "coursAvisCorps": [
+      {
+        "type": "st",
+        "texte": "Ce qui a fait bouger les prix"
+      },
+      {
+        "type": "p",
+        "texte": "Une semaine presque immobile pour le bitcoin : il finit autour de 60 300 $, en hausse de 0,8 % sur sept jours, après un mois de novembre où il a perdu 23 % ; seul HYPE se détache (+14 %), sans annonce précise pour l'expliquer. Les deux forces qui pesaient sur le bitcoin n'ont pourtant pas disparu."
+      },
+      {
+        "type": "liste",
+        "items": [
+          "Les investisseurs continuent de sortir des ETF bitcoin. Sur la dernière semaine de novembre, 2,1 Md$ de plus en sont sortis, ce qui porte le total de novembre à 6,2 Md$. Ces retraits obligent les ETF à vendre du bitcoin ;",
+          "La Fed s'apprête à remonter ses taux. Le 9 décembre, la banque centrale américaine devrait relever son taux directeur de 3,75-4 % à 4-4,25 % : les contrats à terme sur les taux donnent une hausse à 100 % : 89 % de chances pour ce quart de point, 11 % pour un demi-point (CME FedWatch, 1er décembre). Un taux plus haut rend les placements sans risque en dollars mieux payés, ce qui détourne une partie de l'argent des actifs risqués comme le bitcoin."
+        ]
+      },
+      {
+        "type": "avis",
+        "texte": "la hausse du 9 décembre est déjà dans les prix, puisque presque tout le monde l'attend. Ce qui peut encore faire bouger le bitcoin, c'est ce que la Fed laissera entendre pour la suite. Une Fed qui signalerait une pause, alors que le marché s'attend à d'autres hausses, pourrait freiner les retraits des ETF."
+      }
+    ],
+    "data": {
+      "titre": "L'offre d'USDS a fondu de moitié en sept semaines, et l'USDS est resté à 1 $",
+      "texte": "L'USDS, le stablecoin de Sky, comptait 6,9 Md$ en circulation à la mi-octobre. Le 30 novembre, il n'en restait que 3,1 Md$, d'après DeFiLlama : −55 %. Sur la même période, l'USDT et l'USDC n'ont perdu qu'environ 5 %.",
+      "corps": [
+        {
+          "type": "liste",
+          "items": [
+            "D'abord une lente érosion, puis une chute : de 6,9 à 5,2 Md$ entre la mi-octobre et le 18 novembre, dont 0,9 Md$ en une seule journée le 7 novembre. Aucune cause identifiée.",
+            "Le 19 novembre, un rapport inquiète. La société d'analyse Inca Digital affirme que 518 M$ d'échanges sont passés par le PSM de Sky depuis des wallets liés à des piratages, dont 102 M$ attribués à la Corée du Nord. Le PSM, c'est la réserve d'USDC qui permet d'échanger 1 USDS contre 1 USDC à tout moment. Sky en relativise la portée : selon sa fondation, ces flux pèsent moins de 0,06 % du volume du PSM.",
+            "La crainte : un gel de cette réserve. Parce que des fonds piratés y sont passés, Circle, l'émetteur de l'USDC, pourrait geler les USDC du PSM, logés à une seule adresse : un seul gel bloquerait toute la réserve, et avec elle l'échange à 1 $.",
+            "Un gros détenteur sort, d'autres suivent. Quelques heures plus tard, un wallet qu'Etherscan étiquette « Poloniex 9 » retire 1,49 Md$ de l'épargne sUSDS et d'un programme de récompenses de Sky, et les échange contre de l'USDC. Au total, 2 Md$ sortent ce jour-là.",
+            "L'USDS est resté à 1 $. Le PSM a servi toutes les demandes à 1 USDC pour 1 USDS. Pour remplir à nouveau sa réserve, Sky a ensuite récupéré des USDC qu'il avait placés ailleurs dans la DeFi, d'après des analystes de la chaîne.",
+            "Un premier retour le 1er décembre. Un seul wallet a échangé 600 M$ d'USDC contre des USDS via le PSM ; avec d'autres échanges d'USDC contre des USDS, l'offre est remontée à 3,8 Md$ dans la journée."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/numeros/13/usds-offre.png",
+          "legende": "USDS en circulation du 1er octobre au 1er décembre, d'après DeFiLlama."
+        },
+        {
+          "type": "avis",
+          "texte": "l'ancrage a tenu face à 2 Md$ de sorties en une journée, mais il repose sur des USDC que Circle peut geler. C'est le paradoxe de Sky : l'héritier de MakerDAO se veut décentralisé, mais son échange à 1 $ dépend d'une entreprise. Si Circle gelait ces USDC, les détenteurs perdraient cet échange immédiat, et le prix de l'USDS ne tiendrait plus que par ses autres garanties, qui ne se revendent pas en quelques minutes."
+        },
+        {
+          "type": "p",
+          "texte": "Sources : DeFiLlama (offre et cours de l'USDS) · Inca Digital, via Crypto Briefing (19/11) · The Defiant (20/11) · Arkham · lecture de la chaîne Ethereum (01/12)"
+        }
+      ]
+    },
+    "jeu": {
+      "cta": "Avec un taux monté à 50 % par an, tu aurais déposé tes USDS dans stUSDS, en sachant que tu pouvais rester bloqué plusieurs semaines ? Réponds directement à ce mail : je lis tout, et je réponds."
+    },
+    "definitions": [
+      {
+        "terme": "PSM (Peg Stability Module)",
+        "def": "La réserve d'un stablecoin qui échange à tout moment 1 de ses jetons contre 1 dollar numérique, le plus souvent de l'USDC. Chez Sky, c'est elle qui a permis de sortir 2 Md$ d'USDS en une journée sans que son prix quitte 1 $. Sa limite : elle ne rend que les USDC qu'elle détient. Voir ÇA BRILLE.",
+        "slug": "psm"
+      },
+      {
+        "terme": "First loss",
+        "def": "La position de celui qui encaisse une perte avant tous les autres, en échange d'un rendement plus élevé. Chez stUSDS, ce sont les déposants : si la garantie d'un emprunteur ne couvre plus sa dette, la différence est prélevée sur leurs dépôts. Voir SOUS LA LOUPE.",
+        "slug": "first-loss"
+      }
+    ],
+    "protocole": {
+      "nom": "stUSDS (Sky)",
+      "slug": "stusds",
+      "bref": "Sky propose trois jetons au nom presque identique, qui n'ont pas du tout le même risque :",
+      "etapes": [],
+      "etapesCorps": [
+        {
+          "type": "tableau",
+          "entetes": [
+            "",
+            "USDS",
+            "sUSDS",
+            "stUSDS"
+          ],
+          "lignes": [
+            [
+              "Ce que c'est",
+              "Le stablecoin de Sky, successeur du DAI",
+              "L'épargne de Sky : tu y places tes USDS",
+              "Un prêt : tes USDS financent des emprunteurs qui bloquent du SKY en garantie"
+            ],
+            [
+              "D'où vient le rendement",
+              "Aucun",
+              "Les revenus de Sky : intérêts de ses emprunteurs et placements (bons du Trésor américain, prêts DeFi), reversés au taux fixé par sa gouvernance",
+              "• Les intérêts payés par les emprunteurs\n• complétés par Sky"
+            ],
+            [
+              "Retrait",
+              "Sans objet : tu le détiens directement",
+              "À tout moment",
+              "Seulement la part qui n'est pas empruntée"
+            ],
+            [
+              "Taux (au 01/12)",
+              "0 %",
+              "3,8 %",
+              "45 % (50 % jusqu'au 30/11)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Taux lus sur la chaîne le 30/11 (sUSDS) et le 01/12 au soir (stUSDS)."
+        },
+        {
+          "type": "p",
+          "texte": "Avec stUSDS, Sky (ex-MakerDAO) te propose de prêter tes USDS, son stablecoin, à des emprunteurs qui bloquent du SKY (le jeton de gouvernance de Sky) en garantie. En échange de ton dépôt, tu reçois des jetons stUSDS, qui représentent ta part et ses intérêts. Sky te verse un taux élevé, mais tu ne peux retirer que la part qui n'est pas empruntée, et si un emprunteur ne rembourse pas, c'est toi qui encaisses la perte. En novembre, les déposants n'ont presque rien pu retirer pendant plusieurs semaines ; les retraits ont repris en partie le 30 novembre, quand le plus gros emprunteur a remboursé."
+        },
+        {
+          "type": "st",
+          "texte": "À quoi sert ton dépôt ?"
+        },
+        {
+          "type": "p",
+          "texte": "Ton dépôt finance des emprunts, comme dans un pool de prêt classique. De l'autre côté, des détenteurs de SKY bloquent leurs jetons en garantie et empruntent des USDS en échange : c'est le principe d'un CDP."
+        },
+        {
+          "type": "p",
+          "texte": "Une subtilité technique, sans effet pour toi : les USDS que reçoivent les emprunteurs ne sont pas les tiens. Sky les crée au moment de l'emprunt, mais jamais au-delà du total des dépôts, et il garde tes USDS de côté tant que la dette court. Le résultat est le même que si tu les avais prêtés."
+        },
+        {
+          "type": "p",
+          "texte": "Comme sur tout pool de prêt, tu ne peux retirer que ce qui n'est pas emprunté : la part de ton dépôt qui correspond à une dette ne se libère que quand un emprunteur rembourse. Une différence avec un pool classique : tu es en première ligne. Si un jour le SKY d'un emprunteur ne suffit plus à couvrir sa dette, la perte est prélevée sur les dépôts de tous, au prorata."
+        },
+        {
+          "type": "def",
+          "terme": "First loss",
+          "slug": "first-loss",
+          "texte": "La position de celui qui encaisse une perte avant tous les autres. C'est le rôle de la tranche junior dans un tranching."
+        },
+        {
+          "type": "p",
+          "texte": "Prenons 100 M USDS déposés au total :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "les emprunteurs doivent 70 M : les déposants peuvent retirer 30 M ;",
+            "la dette monte à 100 M : plus personne ne peut retirer, même si les 100 M d'USDS sont toujours là ;",
+            "un emprunteur rembourse 10 M : 10 M redeviennent disponibles, et le premier déposant qui les demande les récupère."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Quand la dette atteint le total des dépôts, personne ne peut retirer. Les retraits ne reprennent que si un emprunteur rembourse ou si un nouveau déposant apporte des USDS."
+        },
+        {
+          "type": "def",
+          "terme": "Taux d'utilisation",
+          "slug": "taux-utilisation",
+          "texte": "La dette des emprunteurs divisée par les dépôts. À 70 %, 30 % des dépôts peuvent être retirés ; à 100 %, aucun."
+        },
+        {
+          "type": "p",
+          "texte": "En résumé : avec sUSDS, tu épargnes et tu retires quand tu veux ; avec stUSDS, tu prêtes, tu es mieux payé, mais tu supportes les défauts des emprunteurs et la part prêtée reste bloquée tant qu'ils n'ont pas remboursé."
+        },
+        {
+          "type": "st",
+          "texte": "Que s'est-il passé en novembre ?"
+        },
+        {
+          "type": "p",
+          "texte": "Le taux d'utilisation est passé d'environ 88 % à 99 % entre le 29 octobre et le 2 novembre, d'après les relevés publiés sur le forum de Sky par son conseiller en risques, puis il est resté autour de 100 %. Les retraits sont devenus presque impossibles. Chaque remboursement était aussitôt raflé par des robots : les 3 M remboursés le 23 novembre ont été retirés en moins d'une minute, d'après le forum."
+        },
+        {
+          "type": "p",
+          "texte": "Les emprunts reposaient sur très peu d'acteurs. Le plus gros, la société de Rune Christensen, le fondateur de MakerDAO, devait à lui seul environ 75 M USDS, près de la moitié de la dette totale."
+        },
+        {
+          "type": "st",
+          "texte": "Pourquoi personne n'a forcé les emprunteurs à rembourser ?"
+        },
+        {
+          "type": "p",
+          "texte": "Parce que, dans ce type de prêt, rien ne les y oblige. Un CDP n'a pas de date d'échéance : l'emprunteur garde sa dette aussi longtemps qu'il le veut, tant que sa garantie la couvre. Le seul moyen de le faire rembourser de force, c'est la liquidation : si la valeur de son SKY tombe trop bas, le protocole le vend pour rembourser la dette."
+        },
+        {
+          "type": "p",
+          "texte": "Or le prix du SKY n'a jamais approché ce seuil. Pour calculer ce qu'un emprunteur peut emprunter, Sky compte le SKY au plus à 0,025 $, même quand il cote plus cher, et exige une garantie d'au moins 120 % de la dette : cette marge protège les déposants. Un emprunteur qui bloque 1 000 SKY peut donc emprunter au plus environ 21 USDS (1 000 × 0,025 $ ÷ 1,2). Au cours du 1er décembre, 0,051 $ d'après DeFiLlama, ces 1 000 SKY valent 51 $, soit 2,5 fois cette dette ; même au plus bas du mois, 0,040 $ le 23 novembre, ils en valaient environ deux fois."
+        },
+        {
+          "type": "p",
+          "texte": "Et même si le prix avait chuté jusque-là, rien ne se serait passé : chez stUSDS, les liquidations sont désactivées depuis le lancement, en octobre 2025, quel que soit le prix du SKY. Un emprunteur dont la garantie ne couvre plus sa dette garde simplement sa position ouverte. La gouvernance avait prévu de déclencher des liquidations à la main en cas de besoin ; d'après la chaîne, elle ne l'a jamais fait."
+        },
+        {
+          "type": "p",
+          "texte": "Restait le taux. Monté à 50 %, il rend l'emprunt très cher, mais n'oblige à rien : les intérêts impayés s'ajoutent simplement à la dette."
+        },
+        {
+          "type": "p",
+          "texte": "Ni le prix, ni le protocole, ni le taux ne pouvaient donc contraindre un emprunteur à rembourser : les déposants dépendaient de leur bonne volonté."
+        },
+        {
+          "type": "st",
+          "texte": "Comment les retraits ont-ils repris ?"
+        },
+        {
+          "type": "p",
+          "texte": "Par la décision du plus gros emprunteur. Le 30 novembre, la société de Rune Christensen a signé la vente d'environ 3,2 milliards de SKY, soit 14 % de tous les SKY en circulation, à un groupe d'investisseurs mené par Galaxy Digital, pour environ 103 M$, d'après la Sky Frontier Foundation. Tout l'argent sert à rembourser ses dettes :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "environ 69 M$ pour sa dette envers les déposants de stUSDS ;",
+            "environ 34 M$ pour un prêt que la fondation lui avait accordé."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Les acheteurs paient environ 0,032 $ le SKY, quelque 40 % sous le cours du 1er décembre. Ce rabais va avec un engagement : ils ne pourront pas revendre ces SKY avant le 31 août 2027, puis les récupéreront en six tranches mensuelles, jusqu'en février 2028. La vente se règle en plusieurs étapes et doit se terminer dans la semaine."
+        },
+        {
+          "type": "p",
+          "texte": "Au 1er décembre au soir, sur la chaîne :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "la dette est passée d'environ 161,6 M le 23 novembre, d'après le forum, à 89,9 M sur la chaîne ;",
+            "les dépôts sont passés de 129,5 à 212 M dans la journée : de nouveaux déposants arrivent, attirés par le taux ;",
+            "le taux d'utilisation est tombé à 42 % : les déposants peuvent de nouveau retirer environ 122 M USDS au total ;",
+            "les nouveaux emprunts sont fermés : personne ne peut emprunter davantage."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "C'est donc la bonne volonté d'un emprunteur qui a débloqué la situation : il a vendu ses SKY à prix cassé pour rembourser. Les nouveaux dépôts, attirés par le taux, ont fait le reste."
+        }
+      ],
+      "rendement": "",
+      "rendementCorps": [
+        {
+          "type": "p",
+          "texte": "Le taux de stUSDS suit une formule fixée par Sky, qui vise un taux d'utilisation de 90 %. Au-dessus, le taux monte, pour pousser les emprunteurs à rembourser et attirer de nouveaux dépôts ; en dessous, il redescend progressivement."
+        },
+        {
+          "type": "p",
+          "texte": "Emprunteurs et déposants ont le même taux, mais il ne s'applique pas à la même somme. À 45 %, le 1er décembre au soir :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "les déposants touchent 45 % sur tous les dépôts (212 M) : environ 95 M USDS par an ;",
+            "les emprunteurs paient 45 % sur leur seule dette (89,9 M) : environ 40 M par an ;",
+            "l'écart, environ 55 M par an, est payé par Sky sur ses réserves, la même caisse qui paie l'épargne sUSDS. Il disparaît quand le taux d'utilisation atteint 100 %, puisque dette et dépôts sont alors égaux."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/numeros/13/stusds-taux.png",
+          "legende": "Taux versé aux déposants de stUSDS, du 1er septembre au 30 novembre, d'après DeFiLlama. En rouge, la période où plus aucun retrait n'était possible ; le taux plafonne à 50 %."
+        },
+        {
+          "type": "p",
+          "texte": "D'après DeFiLlama, dont l'historique commence en juillet 2026, le taux est resté entre 5 et 11 % jusqu'à début novembre, puis il a atteint 50 %, le maximum que permet la formule, le 23 novembre ; il est redescendu à 45 % le 1er décembre, avec l'arrivée des nouveaux dépôts. Ce taux mesure la difficulté à retirer, pas la qualité du placement."
+        },
+        {
+          "type": "p",
+          "texte": "Au 1er décembre :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "sUSDS : 3,8 %, payés par Sky sur ses revenus ; retirable à tout moment ;",
+            "stUSDS : 45 %, retirable seulement dans la limite de ce qui n'est pas emprunté (environ 122 M USDS, à partager entre tous les déposants) ; on peut toujours y déposer."
+          ]
+        }
+      ],
+      "risqueNiveau": "élevé",
+      "risqueSens": "eleve",
+      "risques": "Le risque dépend du jeton que tu détiens : sUSDS et stUSDS partent du même USDS, mais l'un est une épargne, l'autre un prêt.",
+      "risquesCorps": [
+        {
+          "type": "p",
+          "texte": "🟢 Faible pour sUSDS : il est rémunéré par Sky et se retire à tout moment ; faible ne veut pas dire nul (contrats, décisions de gouvernance, maintien de l'USDS à 1 $). 🔴 Élevé pour stUSDS : en plus des retraits qui dépendent des remboursements, pour trois raisons :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Peu d'emprunteurs, et qui sont proches de Sky. Le document des risques de sky.money mentionne lui-même « un petit nombre de gros emprunteurs » ; le plus gros était la société du fondateur de MakerDAO (on retrouve la problématique évoquée dans l'article sur WLFI)",
+            "Des liquidations désactivées, même si le SKY chute. Si sa valeur passait sous celle d'une dette, personne ne vendrait la garantie, et la perte grossirait avec le temps. Les liquidations ne reprendront que sur décision de la gouvernance, qui n'a rien annoncé (le document des risques de sky.money le précise depuis le 19 novembre). En attendant, les intérêts impayés grossissent la dette : à 50 % par an et à prix du SKY inchangé, une garantie qui vaut 2,5 fois la dette n'en vaut plus que 1,7 fois au bout d'un an sans remboursement (2,5 ÷ 1,5).",
+            "Une perte partagée par tous. Si une garantie ne couvre plus sa dette, c'est la gouvernance qui décide quand prélever la différence sur les dépôts, et tous les déposants la supportent au prorata, y compris ceux qui n'ont pas pu retirer à temps."
+          ]
+        },
+        {
+          "type": "avis",
+          "texte": "Le taux de stUSDS, monté à 50 %, ne rémunère pas un placement sûr en dollars : il compense le risque de rester bloqué. Et plus de la moitié de ce rendement est payée par Sky, pas par les emprunteurs, tant que la dette reste inférieure aux dépôts. Le signal à surveiller n'est donc pas le taux, mais le retour des liquidations, ou un taux d'utilisation qui reste durablement sous 90 %. D'ici là, une fois les quelque 122 M disponibles retirés, les retraits dépendront à nouveau du prochain remboursement."
+        }
+      ],
+      "badges": [
+        {
+          "label": "stUSDS",
+          "niveau": "élevé",
+          "sens": "eleve"
+        },
+        {
+          "label": "sUSDS",
+          "niveau": "faible",
+          "sens": "faible"
+        }
+      ],
+      "importance": "",
+      "importanceCorps": []
+    }
   }
 ];
 
