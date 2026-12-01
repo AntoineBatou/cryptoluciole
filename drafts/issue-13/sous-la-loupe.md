@@ -19,7 +19,7 @@ Sky propose trois jetons au nom presque identique, qui n'ont pas du tout le mêm
 [tableau | compare]
 | | USDS | sUSDS | stUSDS |
 |---|---|---|---|
-| Ce que c'est | Le stablecoin de Sky, successeur du DAI | Le reçu que tu obtiens en plaçant tes USDS dans l'épargne de Sky | Le reçu que tu obtiens en prêtant tes USDS à des emprunteurs qui bloquent du SKY en garantie |
+| Ce que c'est | Le stablecoin de Sky, successeur du DAI | L'épargne de Sky : tu y places tes USDS | Un prêt : tes USDS financent des emprunteurs qui bloquent du SKY en garantie |
 | D'où vient le rendement | Aucun | Le taux d'épargne de Sky, fixé par sa gouvernance | • Les intérêts payés par les emprunteurs • complétés par Sky |
 | Retrait | Sans objet : tu le détiens directement | À tout moment | Seulement la part qui n'est pas empruntée |
 | Taux (au 01/12) | 0 % | **3,8 %** | **50 %** |
@@ -29,7 +29,7 @@ Taux lus sur la chaîne le 30/11 (sUSDS) et le 01/12 (stUSDS) [À VÉRIFIER le j
 
 
 [p]
-**stUSDS** est le reçu d'un service de **Sky** (ex-MakerDAO), sur Ethereum : tu y prêtes tes USDS, le stablecoin de Sky, à des emprunteurs qui bloquent du **SKY** (le jeton de gouvernance de Sky) en garantie. Sky te verse un taux élevé ; en échange, tu ne peux retirer que la part qui n'est pas empruntée, et si un emprunteur ne rembourse pas, c'est toi qui encaisses la perte. En novembre, les déposants n'ont presque rien pu retirer pendant plusieurs semaines ; les retraits ont repris en partie le 30 novembre, quand le plus gros emprunteur a remboursé.
+Avec **stUSDS**, **Sky** (ex-MakerDAO) te propose de prêter tes USDS, son stablecoin, à des emprunteurs qui bloquent du **SKY** (le jeton de gouvernance de Sky) en garantie. En échange de ton dépôt, tu reçois des jetons stUSDS, qui représentent ta part et ses intérêts. Sky te verse un taux élevé ; en échange, tu ne peux retirer que la part qui n'est pas empruntée, et si un emprunteur ne rembourse pas, c'est toi qui encaisses la perte. En novembre, les déposants n'ont presque rien pu retirer pendant plusieurs semaines ; les retraits ont repris en partie le 30 novembre, quand le plus gros emprunteur a remboursé.
 
 [st] Comment ça marche
 
