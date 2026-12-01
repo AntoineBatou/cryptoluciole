@@ -28,3 +28,9 @@ Offre USDS (DeFiLlama) : 3,1 Md$, −52 % sur 30 j (lien avec ÇA BRILLE).
 Angle validé. Demande : « bien faire la différence dès le début entre le USDS, le sUSDS et le stUSDS ».
 → Ouvrir par un tableau `[tableau | compare]` des trois jetons : ce que c'est, d'où vient le rendement, qui porte le risque,
 peut-on retirer à tout moment, taux au 1/12. Puis seulement la crise.
+
+## Fourchette du taux (DeFiLlama, pool 9f71f0fd-cfac-54b1-865e-37338f481708, relevé le 01/12)
+- Historique disponible depuis le 13/07/2026 seulement (pas les 40 % / 20 % du lancement d'octobre 2025).
+- 13/07 → début novembre : entre 5,1 % (27/09, plus bas) et ~8 % ; médiane ≈ 5,9 %.
+- Montée : 8 % (10/11) → 11,6 % (11/11) → 14,4 % (17/11) → 24,7 % (19/11) → 39,7 % (21/11) → 50 % (plafond) depuis le 23/11.
+- Graphique fait : `captures/stusds-taux.png` (taux du 1er sept. au 30 nov., zone rouge à partir du 10/11 « plus aucun retrait possible », plafond 50 %).
