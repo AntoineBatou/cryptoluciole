@@ -58,10 +58,10 @@ World Liberty Financial, émetteur du jeton WLFI, emprunte des stablecoins sur D
 Parce que World Liberty a mis en garantie son propre jeton, le WLFI. Or ce jeton chute justement quand le projet va mal : la garantie perd donc sa valeur au moment où le risque que le prêt ne soit pas remboursé est le plus grand.
 
 [p]
-Le 27 novembre, avant le renflouement, le projet avait **3 milliards de WLFI** en garantie pour **environ 42,2 M$** de dette : un prêt pris en avril, déjà réduit. D'après les calculs de The Block, le prêt devait rester garanti environ 1,5 fois. Le raisonnement se suit en quatre étapes :
+Le 27 novembre au soir, avant le renflouement, le projet avait mis en garantie **3 milliards de jetons WLFI**. Au cours de 0,0345 $, ils valaient environ **103 M$**, pour **42,2 M$** de dette : la garantie valait 2,4 fois le prêt. Selon les calculs de The Block, elle devait valoir **au moins 1,5 fois la dette**, soit 63 M$ ici. Le raisonnement se suit en quatre étapes :
 
 [liste]
-- **Le jeton baisse, la garantie fond avec lui.** À 0,0345 $, le cours du 27 novembre au soir, les 3 milliards de WLFI valaient environ 103 M$. À **0,021 $**, ils ne vaudraient plus que 63 M$, soit 1,5 fois la dette : c'est le seuil.
+- **Le jeton baisse, la garantie fond avec lui.** Il suffit que le WLFI tombe à **0,021 $** pour que les 3 milliards de jetons ne vaillent plus que 63 M$, le minimum exigé : c'est le seuil.
 - **Sous ce seuil, Dolomite vend la garantie** pour se rembourser : c'est la [liquidation](https://www.cryptoluciole.com/glossaire/liquidation).
 - **Mais il faudrait vendre des milliards de WLFI d'un coup**, sans savoir si le marché peut les absorber. Chaque vente fait encore baisser le prix, donc la valeur des jetons qui restent à vendre.
 - **Si le prix passe sous la valeur de la dette avant la fin des ventes**, elles ne remboursent pas tout : la différence devient de la ***bad debt*** (une dette que plus aucune garantie ne couvre), et ce sont les prêteurs de Dolomite qui la supportent.
