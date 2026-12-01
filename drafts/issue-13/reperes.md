@@ -23,7 +23,7 @@
 Une semaine presque immobile pour le bitcoin : il finit autour de 60 500 $, en hausse de 1,5 % sur sept jours, après un mois de novembre où il a perdu **23 %** ; seul HYPE se détache (+15 %), sans annonce précise pour l'expliquer. Les deux forces qui pesaient sur le bitcoin n'ont pourtant pas disparu.
 
 [liste]
-- **Les investisseurs continuent de sortir des ETF bitcoin.** Depuis [notre numéro 12](https://www.cryptoluciole.com/numeros/12), **2,1 Md$** de plus en sont sortis, ce qui porte le total de novembre à **6,2 Md$**. Ces retraits obligent les ETF à vendre du bitcoin ; le prix n'a pourtant pas baissé cette semaine : d'autres acheteurs ont absorbé ces ventes.
+- **Les investisseurs continuent de sortir des ETF bitcoin.** Depuis [notre numéro 12](https://www.cryptoluciole.com/numeros/12), **2,1 Md$** de plus en sont sortis, ce qui porte le total de novembre à **6,2 Md$**. Ces retraits obligent les ETF à vendre du bitcoin ; 
 - **La Fed s'apprête à remonter ses taux.** Le 9 décembre, la banque centrale américaine devrait relever son taux directeur de 3,75-4 % à 4-4,25 % : les contrats à terme sur les taux donnent à cette hausse environ **96 %** de chances [À VÉRIFIER sur CME FedWatch]. Un taux plus haut rend les placements sans risque en dollars mieux payés, ce qui détourne une partie de l'argent des actifs risqués comme le bitcoin.
 
 [avis]

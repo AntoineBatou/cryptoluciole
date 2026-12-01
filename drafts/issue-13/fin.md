@@ -1,6 +1,16 @@
 # 💡 ÇA BRILLE · 📖 DÉFINITIONS · ✉️ À toi de jouer — numéro 13
 
-> Brouillon de la session principale (v1). Notation des blocs : `[titre]
+> Brouillon de la session principale (v2, validé par Marc le 01/12). Notation des blocs : `[titre]` titre de la carte · `[texte]` texte de la carte nuit/violet · `[p]` · `[st]` · `[liste]` · `[avis]` · `[source]`. `[À VÉRIFIER]` = point à confirmer par le fact-checker.
+>
+> Correspondance avec `issues.ts` : ÇA BRILLE → `data` (`titre`, `texte`, `corps`) · DÉFINITIONS → `definitions[]` (`terme`, `def`, `slug`) · À toi de jouer → `jeu` (`cta`).
+
+---
+
+## 💡 ÇA BRILLE
+
+> Objectif (une phrase) : l'USDS a perdu plus de la moitié de son offre en sept semaines, surtout en une journée, sans quitter 1 $ ; dire pourquoi, et ce que ça montre. Choix de Marc (01/12) : angle « fonte », rebond du 1er décembre en une phrase, raisons expliquées.
+
+[titre]
 L'offre d'USDS a fondu de moitié en sept semaines, et l'USDS est resté à 1 $
 
 [texte]
@@ -25,13 +35,20 @@ L'USDS, le stablecoin de Sky, comptait **6,9 Md$** en circulation à la mi-octob
 
 ## 📖 DÉFINITIONS
 
-> À choisir avec Marc (2 termes).
+[liste à puces dorées]
+
+- **PSM (Peg Stability Module)** — `slug: psm`
+  La réserve d'un stablecoin qui échange à tout moment 1 de ses jetons contre 1 dollar numérique, le plus souvent de l'USDC. Chez Sky, c'est elle qui a permis de sortir 2 Md$ d'USDS en une journée sans que son prix quitte 1 $. Sa limite : elle ne rend que les USDC qu'elle détient. Voir ÇA BRILLE.
+
+- **First loss** — `slug: first-loss`
+  La position de celui qui encaisse une perte avant tous les autres, en échange d'un rendement plus élevé. Chez stUSDS, ce sont les déposants : si la garantie d'un emprunteur ne couvre plus sa dette, la différence est prélevée sur leurs dépôts. Voir SOUS LA LOUPE.
 
 ---
 
 ## ✉️ À toi de jouer
 
-> À écrire.
+[cta]
+À 50 % par an, tu aurais déposé tes USDS dans stUSDS, en sachant que tu pouvais rester bloqué plusieurs semaines ? Réponds directement à ce mail : je lis tout, et je réponds.
 
 ---
 

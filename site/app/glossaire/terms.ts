@@ -621,6 +621,48 @@ export const TERMES: GlossaireTerme[] = [
       "Une signature produite à plusieurs sans que la clé privée existe jamais en entier : chaque participant détient un morceau de clé, et un nombre minimum d'entre eux (le seuil) doit coopérer pour signer. Contrairement à un multisig, la blockchain ne voit qu'une seule signature ordinaire. C'est une application du MPC ; Chainflip l'utilise pour garder ses vaults.",
     numero: 12,
   },
+  {
+    slug: "vault",
+    terme: "Vault",
+    definition:
+      "Un ensemble de smart contracts qui reçoit les dépôts de nombreux utilisateurs et les place selon des règles écrites à l'avance. Chaque déposant détient une part du vault ; le rendement des placements fait monter la valeur de ces parts. Le risque du déposant est celui des placements choisis, et des règles qui les choisissent.",
+    numero: 13,
+  },
+  {
+    slug: "sgho",
+    terme: "GHO et sGHO",
+    definition:
+      "GHO est le stablecoin d'Aave : il est créé quand un utilisateur l'emprunte sur Aave contre une garantie. sGHO, c'est du GHO déposé dans le module d'épargne d'Aave : il rapporte un taux fixé par la gouvernance d'Aave et payé par la DAO, pas directement par les emprunteurs.",
+    numero: 13,
+  },
+  {
+    slug: "hash-based-signature",
+    terme: "Hash-based signature (signature à base de hachage)",
+    definition:
+      "Une signature dont la sécurité repose uniquement sur une fonction de hachage, qui transforme n'importe quelle donnée en une empreinte de taille fixe qu'on ne sait pas inverser. On ne leur connaît pas d'attaque efficace, quantique ou classique. Contrepartie : ces signatures sont bien plus grosses que celles d'aujourd'hui, donc plus coûteuses à enregistrer sur la chaîne.",
+    numero: 13,
+  },
+  {
+    slug: "taux-utilisation",
+    terme: "Taux d'utilisation",
+    definition:
+      "Dans un pool de prêt, la dette des emprunteurs divisée par les dépôts. À 70 %, 30 % des dépôts peuvent être retirés ; à 100 %, aucun, tant qu'un emprunteur ne rembourse pas ou qu'un nouveau déposant n'arrive pas.",
+    numero: 13,
+  },
+  {
+    slug: "first-loss",
+    terme: "First loss",
+    definition:
+      "La position de celui qui encaisse une perte avant tous les autres, en échange d'un rendement plus élevé. C'est le rôle de la tranche junior dans un tranching, ou des déposants de stUSDS chez Sky, sur qui la perte est prélevée si la garantie d'un emprunteur ne couvre plus sa dette.",
+    numero: 13,
+  },
+  {
+    slug: "psm",
+    terme: "PSM (Peg Stability Module)",
+    definition:
+      "La réserve d'un stablecoin qui échange à tout moment 1 de ses jetons contre 1 dollar numérique, le plus souvent de l'USDC. C'est elle qui maintient le prix à 1 $ : dès qu'il s'en écarte, on peut échanger à 1 pour 1. Sa limite : elle ne rend que les USDC qu'elle détient, et ces USDC peuvent être gelés par leur émetteur.",
+    numero: 13,
+  },
 ];
 
 // Retrouver un terme par son slug.

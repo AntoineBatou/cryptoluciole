@@ -285,7 +285,7 @@ if HAS_SL:
     etapes = [b for b in etapes if not (b["k"] == "st" and b["t"].startswith("Comment ça marche"))]
     rend, rest = split_at(rest[1:], is_st("Les risques"))
     risq, rest = split_at(rest[1:], is_st("Pourquoi ça compte"))
-    imp = rest[1:]
+    imp = rest[1:]  # vide si la LOUPE n'a pas de « Pourquoi ça compte » (n° 13) : l'avis reste sous les risques
 
 # LES REPÈRES
 rp_md = (D / "reperes.md").read_text()
@@ -332,7 +332,7 @@ if HAS_SL:
         "risqueNiveau": CFG["risqueNiveau"], "risqueSens": CFG["risqueSens"],
         "risques": to_txt(risq[0]["t"]), "risquesCorps": site_els(risq[1:]),
         **({"badges": CFG["risqueBadges"]} if CFG.get("risqueBadges") else {}),
-        "importance": to_txt(imp[0]["t"]), "importanceCorps": site_els(imp[1:]),
+        "importance": to_txt(imp[0]["t"]) if imp else "", "importanceCorps": site_els(imp[1:]),
     }
 for a in actus:
     bl = a["blocks"]
@@ -424,8 +424,7 @@ if HAS_SL:
         {mail_els(rend)}
         {ST}Les risques &nbsp;{badges_html}</p>
         {mail_els(risq)}
-        {ST}Pourquoi ça compte</p>
-        {mail_els(imp)}
+        {(ST + "Pourquoi ça compte</p>" + chr(10) + "        " + mail_els(imp)) if imp else ""}
       </td></tr>
     """ + HR)
 # REPÈRES

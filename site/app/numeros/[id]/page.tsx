@@ -309,9 +309,11 @@ export default async function NumeroPage({
           {n.protocole.risquesFin && (
             <p className="mb-4 leading-relaxed text-nuit/80">{n.protocole.risquesFin}</p>
           )}
-          <p className="leading-relaxed text-nuit/80">
-            <strong className="text-teal">Pourquoi ça compte.</strong> {n.protocole.importance}
-          </p>
+          {n.protocole.importance && (
+            <p className="leading-relaxed text-nuit/80">
+              <strong className="text-teal">Pourquoi ça compte.</strong> {n.protocole.importance}
+            </p>
+          )}
           {n.protocole.importanceSuite?.map((s, i) => (
             <p key={i} className="mt-4 leading-relaxed text-nuit/80">
               {s}

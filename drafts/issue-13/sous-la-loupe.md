@@ -14,6 +14,7 @@
 
 [st] En bref
 
+[p]
 Sky propose trois jetons au nom presque identique, qui n'ont pas du tout le même risque :
 
 [tableau | compare]
@@ -133,20 +134,16 @@ Au 1er décembre :
 [st] Les risques — 🔴 Élevé (stUSDS) · 🟢 Faible (sUSDS)
 
 [p]
-**Le risque dépend du jeton que tu détiens** : sUSDS et stUSDS partent du même USDS, mais l'un est une épargne, l'autre un prêt. D'après la Sky Frontier Foundation, l'USDS et le sUSDS sont séparés de stUSDS et n'ont pas été touchés par le blocage.
+**Le risque dépend du jeton que tu détiens** : sUSDS et stUSDS partent du même USDS, mais l'un est une épargne, l'autre un prêt. 
 
 [p]
 **🟢 Faible pour sUSDS** : il est rémunéré par Sky et se retire à tout moment ; faible ne veut pas dire nul (contrats, décisions de gouvernance, maintien de l'USDS à 1 $). **🔴 Élevé pour stUSDS** : en plus des retraits qui dépendent des remboursements, pour trois raisons :
 
 [liste]
-- **Peu d'emprunteurs, et qui sont proches de Sky.** Le document des risques de sky.money mentionne lui-même « un petit nombre de gros emprunteurs » ; le plus gros était la société du fondateur de MakerDAO.
+- **Peu d'emprunteurs, et qui sont proches de Sky.** Le document des risques de sky.money mentionne lui-même « un petit nombre de gros emprunteurs » ; le plus gros était la société du fondateur de MakerDAO (on retrouve la problématique évoquée dans l'article sur WLFI)
 - **Des liquidations désactivées, même si le SKY chute.** Si sa valeur passait sous celle d'une dette, personne ne vendrait la garantie, et la perte grossirait avec le temps. Les liquidations ne reprendront que sur décision de la gouvernance, qui n'a rien annoncé (le document des risques de sky.money le précise depuis le 19 novembre). En attendant, les intérêts impayés grossissent la dette : à 50 % par an et à prix du SKY inchangé, une garantie qui vaut 2,6 fois la dette n'en vaut plus que 1,8 fois au bout d'un an sans remboursement (2,6 ÷ 1,5).
 - **Une perte partagée par tous.** Si une garantie ne couvre plus sa dette, c'est la gouvernance qui décide quand prélever la différence sur les dépôts, et tous les déposants la supportent au prorata, y compris ceux qui n'ont pas pu retirer à temps.
 
-[st] Pourquoi ça compte
-
-[p]
-stUSDS reprend le principe de Strata, vu dans [notre numéro 12](https://www.cryptoluciole.com/numeros/12) : un rendement plus élevé en échange de la première place face aux pertes. La différence : ici, les pertes viendraient d'emprunteurs que le déposant ne choisit pas, qui sont peu nombreux, et qu'aucun mécanisme ne force aujourd'hui à rembourser.
 
 [avis]
 💡 **Notre avis :**
