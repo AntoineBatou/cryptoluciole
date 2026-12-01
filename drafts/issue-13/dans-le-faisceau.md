@@ -37,7 +37,7 @@ Les trois taxes ne seront plus dans le texte que le Sénat vote le 9 décembre. 
 💡 **Notre avis** :
 **Le budget 2027 ne taxe pas davantage la crypto : son seul ajout est un contrôle renforcé, qui doit encore passer la commission mixte paritaire.** Les trois taxes, passées à l'Assemblée, sont tombées au Sénat, où le gouvernement s'y oppose : déposées deux fois cette année, elles reviendront sans doute au prochain budget.
 
-[source] Sénat, amendements I-2421, I-2428, I-829 rect. et I-2545 (senat.fr) · Cryptonaute · CryptoNews · notre numéro 7
+[source] Sénat (amendements du budget 2027) · Cryptonaute · CryptoNews
 
 ---
 
@@ -91,7 +91,7 @@ Le 1er décembre, World Liberty a annoncé avoir **remboursé toute la dette gar
 💡 **Notre avis** :
 **Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête.** Si le WLFI avait continué de chuter, Dolomite aurait dû vendre des milliards de jetons sur un marché qui ne pouvait sans doute pas les absorber : la vente aurait encore fait baisser le prix, et la dette non couverte serait devenue de la *bad debt* pour ses prêteurs. Cette fois, l'ETH vendu à perte par World Liberty a permis d'éviter le problème, et le prêt est désormais remboursé. Mais il faut rester méfiant vis-à-vis des protocoles qui acceptent d'énormes dettes concentrées sur un acteur.
 
-[source] The Block (28/11 et 01/12) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty · cours du WLFI : DeFiLlama (01/12)
+[source] The Block (28/11, 01/12) · World Liberty · EmberCN · DeFiLlama
 
 ---
 
@@ -139,7 +139,7 @@ Le calendrier est débattu ; l'échéance interne de l'EF, 2029, sera revue en j
 💡 **Notre avis** :
 **Ethereum prend de l'avance, et c'est une bonne nouvelle pour ses utilisateurs.** L'EF a un plan, une équipe renforcée et une échéance interne (2029, peut-être avant), et elle traite l'IA en plus du quantique. Côté bitcoin, sans fondation pour coordonner, aucune migration n'est encore adoptée : la proposition BIP-360 est publiée mais pas activée, et le débat y porte surtout sur le quantique. Le plus long restera la migration des comptes : chaque wallet, multisig ou contrat devra changer de signature lui-même.
 
-[source] Blog de l'Ethereum Foundation, « PQAI #0 » (23/11, blog.ethereum.org/en/2026/11/23/pqai-0) et « PQAI #1 » (24/11, blog.ethereum.org/en/2026/11/24/pqai-1) · Bitcoin : dépôt des BIP (BIP-360), Cointelegraph, « Bitcoin's quantum upgrade path »
+[source] Ethereum Foundation (billets PQAI, 23 et 24/11) · BIP-360 · Cointelegraph
 
 ---
 

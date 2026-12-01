@@ -156,7 +156,7 @@ DEF = ('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" 
        '<tr><td style="padding:12px 16px; font-size:14px; line-height:1.6; color:#475569;">')
 AVIS = ('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f0fdf4; border-left:4px solid #28B092; border-radius:8px; margin-bottom:14px;">'
         '<tr><td style="padding:14px 18px; font-size:16px; line-height:1.65; color:#1A2332;">')
-SRC = '<p style="margin:0 0 4px 0; font-size:11px; line-height:1.5; color:#94a3b8;">'
+SRC = '<p style="margin:0 0 4px 0; font-size:12px; line-height:1.5; color:#64748b;">'
 TH = '<td valign="middle" style="padding:10px 10px; font-size:13px; font-weight:700; color:#ffffff; line-height:1.35;">'
 TD0 = '<td valign="top" style="padding:10px 10px; font-size:14px; line-height:1.5; color:#1A2332; border-top:1px solid #e2e8f0;">'
 TD = '<td valign="top" style="padding:10px 10px; font-size:14px; line-height:1.5; color:#334155; border-top:1px solid #e2e8f0;">'

@@ -29,7 +29,7 @@ L'USDS, le stablecoin de Sky, comptait **6,9 Md$** en circulation à la mi-octob
 [avis]
 💡 **Notre avis** : l'ancrage a tenu face à 2 Md$ de sorties en une journée, mais il repose sur des USDC que Circle peut geler. C'est le paradoxe de Sky : l'héritier de MakerDAO se veut décentralisé, mais son échange à 1 $ dépend d'une entreprise. Si Circle gelait ces USDC, les détenteurs perdraient cet échange immédiat, et le prix de l'USDS ne tiendrait plus que par ses autres garanties, qui ne se revendent pas en quelques minutes.
 
-[source] DeFiLlama (offre et cours de l'USDS) · Inca Digital, via Crypto Briefing (19/11) · The Defiant (20/11) · Arkham · lecture de la chaîne Ethereum (01/12)
+[source] DeFiLlama · Inca Digital via Crypto Briefing · The Defiant · lecture de la chaîne (01/12)
 
 ---
 

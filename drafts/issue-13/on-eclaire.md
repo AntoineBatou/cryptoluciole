@@ -51,16 +51,20 @@ Le vault verse donc plus qu'il ne gagne. Deux questions en découlent :
 [st] **⬡ Première question : qui paie l'écart ?**
 
 [p]
-Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'emprunt. L'appli, elle, affiche un taux stable. D'après la proposition de lancement, chaque déposant reçoit un taux attribué à l'avance (un *yield bucket*, un groupe de déposants rémunérés au même taux), fixé du côté de la DAO d'Aave ; personne ne le garantit. Deux choses font varier ce taux :
+Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'emprunt. L'appli, elle, affiche un taux stable. Chaque déposant reçoit un taux attribué à l'avance (un *yield bucket*, un groupe de déposants rémunérés au même taux), fixé du côté de la DAO d'Aave ; personne ne le garantit. D'après la page de l'appli, ce taux s'additionne en trois morceaux :
 
 [liste]
-- **l'ancienneté** : les premiers inscrits gardent un taux de base plus élevé pendant la période d'incitation ;
-- **les bonus**, limités dans le temps : parrainer un ami, programmer des dépôts automatiques.
+- **un taux de base de 6 %**, variable, sur les 100 000 premiers dollars ; la part au-delà ne touche que **4,5 %** ;
+- **+0,25 %** si tu programmes au moins 1 000 $ de dépôts par mois ;
+- **+1 %** pendant 90 jours avec un code de parrainage, un bonus réservé aux résidents américains qui ont vérifié leur identité.
+
+[p]
+Le « jusqu'à 7,25 % » est donc la somme des trois : depuis la France, sans le bonus de parrainage, le maximum est de 6,25 %. Et la proposition de lancement précise que les premiers inscrits gardent un taux de base plus élevé pendant la période d'incitation.
 
 [image | drafts/issue-13/captures/cases-de-taux.png | Dépôts du vault de l'Aave App selon le taux attribué, au 30/11. La ligne marque les ≈ 4 % que rapportent les placements : tous les dépôts sont rémunérés au-dessus.]
 
 [p]
-Le taux le plus courant est **6,25 %** (28 % des dépôts), et aucun dépôt n'est sous **4,50 %**. Même le taux le plus bas dépasse donc ce que rapportent les placements : ce n'est pas seulement le bonus, **c'est le taux de base lui-même qui est subventionné**.
+Sur la chaîne, le taux le plus courant est **6,25 %** (28 % des dépôts) : la base plus le bonus de dépôts programmés. Les taux entre 4,5 et 6 % correspondent sans doute aux gros soldes, dont la part au-delà de 100 000 $ ne touche que 4,5 %. Aucun dépôt n'est sous **4,50 %**. Même le taux le plus bas dépasse donc ce que rapportent les placements : ce n'est pas seulement le bonus, **c'est le taux de base lui-même qui est subventionné**.
 
 [p]
 L'écart est payé par un **budget de lancement de 500 000 $** que la DAO a prévu pour environ 180 jours. Avec **10 000 $** déposés au taux le plus courant, sur un an :
@@ -103,7 +107,7 @@ Le code du vault sépare ton capital et tes intérêts. Ton capital est toujours
 **Ton solde affiché n'est donc retirable en entier que si le vault a encaissé assez : seul ton capital l'est toujours.** Et ce capital réclamable reste une créance sur ce que détient le vault, pas une garantie de valeur : si GHO perdait de sa valeur, les 89 % placés en sGHO vaudraient moins. GHO a été sous 0,999 $ en août et en septembre, d'après les rapports publiés au forum d'Aave.
 
 [p]
-Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M$ engagés au lancement, qui absorbent les premières pertes, et sur des assureurs en complément. Ses conditions la décrivent comme un programme de remboursement **« discrétionnaire »**, qui « ne garantit un remboursement en aucune circonstance ».
+Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M$ engagés au lancement, qui absorbent les premières pertes, et sur des assureurs en complément. Elle couvre jusqu'à **100 000 $ par client**, à trois conditions : au moins 1 000 $ de solde, une application d'authentification (pas de code par SMS) et la récupération de compte activée ; un niveau à 1 M$ est annoncé, mais pas encore ouvert. Toutes les demandes réunies ne peuvent pas dépasser **10 M$ par an** : au-delà, chacun est remboursé au prorata. Surtout, ses conditions la décrivent comme un programme de remboursement **« discrétionnaire »**, qui « ne garantit un remboursement en aucune circonstance ».
 
 [liste]
 - **Ce qu'elle couvre** : une faille de sécurité dans les systèmes et dans Aave V3 et V4 ; une défaillance technique ; un retrait impossible pendant plus de 30 jours d'affilée parce que des clés nécessaires pour le signer sont perdues ou inaccessibles. D'après notre lecture des conditions, un piratage du vault ou de sGHO, des contrats gérés par la DAO, n'est pas clairement couvert.
@@ -113,7 +117,7 @@ Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M
 [tableau | compare]
 | | Livret bancaire | Aave App |
 |---|---|---|
-| Garantie des dépôts | FGDR : jusqu'à 100 000 € par déposant et par banque | Aucune ; une protection discrétionnaire, sans remboursement garanti |
+| Garantie des dépôts | FGDR : jusqu'à 100 000 € par déposant et par banque, remboursement garanti par la loi | « Protection du solde » : jusqu'à 100 000 $ par client, 10 M$ par an pour tous ; remboursement discrétionnaire, jamais garanti |
 | Qui fixe le taux | La banque, ou l'État pour le livret A | La DAO d'Aave |
 | Qui supervise | L'ACPR, le superviseur bancaire français | Personne pour l'appli et le vault |
 | Contrat et droit applicable | Droit français | Aave Interfaces Ltd, droit des îles Caïmans, arbitrage aux îles Caïmans |
@@ -131,10 +135,10 @@ FGDR : fgdr.fr. Aave App : conditions générales, mentions légales et conditio
 Les retraits suivent le chemin inverse, vers une adresse de ta liste blanche ou vers ton compte bancaire.
 
 [avis]
-💡 **Notre avis** : déposer dans l'Aave App, c'est acheter un taux de lancement sur GHO, dont près d'un tiers vient du budget de lancement de la DAO. La vraie question est le taux après la subvention : la DAO garde l'écart entre ce que rapportent les placements et ce qu'elle verse, donc ce taux devrait passer sous les 4 % de sGHO.
+💡 **Notre avis** : le taux de l'Aave App est en partie une incitation de lancement. Près d'un tiers de ce que tu touches est payé par le budget de la DAO, pas par les placements, qui rapportent environ 4 %. La vraie question est le taux une fois ce budget épuisé : la DAO se rémunère sur l'écart entre ce que rapportent les placements et ce qu'elle verse, donc ce taux devrait alors passer sous les 4 % de sGHO.
 
 [source]
-Annonce de lancement (aave.com/blog/aave-app-launch, 25/11) · Proposition « Aave App Launch » (governance.aave.com/t/25307, 13/07) · GHO Stewards (governance.aave.com/t/25534, 27/08, et t/25754, 02/10) · Mentions légales, conditions générales et conditions de la protection (aave.com/legal/app) · Code du vault (github.com/aave-dao/stable-vault) · FGDR (fgdr.fr) · Comptes du vault et de sGHO lus on-chain, taux DeFiLlama, au 30/11.
+Aave (annonce, forum de gouvernance, conditions de l'appli) · FGDR · lecture de la chaîne (30/11)
 
 ## Notes du Rédacteur
 

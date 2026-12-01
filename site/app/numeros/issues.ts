@@ -5472,14 +5472,19 @@ export const issues: Issue[] = [
         },
         {
           "type": "p",
-          "texte": "Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'emprunt. L'appli, elle, affiche un taux stable. D'après la proposition de lancement, chaque déposant reçoit un taux attribué à l'avance (un yield bucket, un groupe de déposants rémunérés au même taux), fixé du côté de la DAO d'Aave ; personne ne le garantit. Deux choses font varier ce taux :"
+          "texte": "Sur Aave, les taux sont variables : ils montent et descendent avec la demande d'emprunt. L'appli, elle, affiche un taux stable. Chaque déposant reçoit un taux attribué à l'avance (un yield bucket, un groupe de déposants rémunérés au même taux), fixé du côté de la DAO d'Aave ; personne ne le garantit. D'après la page de l'appli, ce taux s'additionne en trois morceaux :"
         },
         {
           "type": "liste",
           "items": [
-            "l'ancienneté : les premiers inscrits gardent un taux de base plus élevé pendant la période d'incitation ;",
-            "les bonus, limités dans le temps : parrainer un ami, programmer des dépôts automatiques."
+            "un taux de base de 6 %, variable, sur les 100 000 premiers dollars ; la part au-delà ne touche que 4,5 % ;",
+            "+0,25 % si tu programmes au moins 1 000 $ de dépôts par mois ;",
+            "+1 % pendant 90 jours avec un code de parrainage, un bonus réservé aux résidents américains qui ont vérifié leur identité."
           ]
+        },
+        {
+          "type": "p",
+          "texte": "Le « jusqu'à 7,25 % » est donc la somme des trois : depuis la France, sans le bonus de parrainage, le maximum est de 6,25 %. Et la proposition de lancement précise que les premiers inscrits gardent un taux de base plus élevé pendant la période d'incitation."
         },
         {
           "type": "image",
@@ -5488,7 +5493,7 @@ export const issues: Issue[] = [
         },
         {
           "type": "p",
-          "texte": "Le taux le plus courant est 6,25 % (28 % des dépôts), et aucun dépôt n'est sous 4,50 %. Même le taux le plus bas dépasse donc ce que rapportent les placements : ce n'est pas seulement le bonus, c'est le taux de base lui-même qui est subventionné."
+          "texte": "Sur la chaîne, le taux le plus courant est 6,25 % (28 % des dépôts) : la base plus le bonus de dépôts programmés. Les taux entre 4,5 et 6 % correspondent sans doute aux gros soldes, dont la part au-delà de 100 000 $ ne touche que 4,5 %. Aucun dépôt n'est sous 4,50 %. Même le taux le plus bas dépasse donc ce que rapportent les placements : ce n'est pas seulement le bonus, c'est le taux de base lui-même qui est subventionné."
         },
         {
           "type": "p",
@@ -5552,7 +5557,7 @@ export const issues: Issue[] = [
         },
         {
           "type": "p",
-          "texte": "Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M$ engagés au lancement, qui absorbent les premières pertes, et sur des assureurs en complément. Ses conditions la décrivent comme un programme de remboursement « discrétionnaire », qui « ne garantit un remboursement en aucune circonstance »."
+          "texte": "Reste la « protection du solde » que l'appli met en avant. Elle repose sur 5 M$ engagés au lancement, qui absorbent les premières pertes, et sur des assureurs en complément. Elle couvre jusqu'à 100 000 $ par client, à trois conditions : au moins 1 000 $ de solde, une application d'authentification (pas de code par SMS) et la récupération de compte activée ; un niveau à 1 M$ est annoncé, mais pas encore ouvert. Toutes les demandes réunies ne peuvent pas dépasser 10 M$ par an : au-delà, chacun est remboursé au prorata. Surtout, ses conditions la décrivent comme un programme de remboursement « discrétionnaire », qui « ne garantit un remboursement en aucune circonstance »."
         },
         {
           "type": "liste",
@@ -5572,8 +5577,8 @@ export const issues: Issue[] = [
           "lignes": [
             [
               "Garantie des dépôts",
-              "FGDR : jusqu'à 100 000 € par déposant et par banque",
-              "Aucune ; une protection discrétionnaire, sans remboursement garanti"
+              "FGDR : jusqu'à 100 000 € par déposant et par banque, remboursement garanti par la loi",
+              "« Protection du solde » : jusqu'à 100 000 $ par client, 10 M$ par an pour tous ; remboursement discrétionnaire, jamais garanti"
             ],
             [
               "Qui fixe le taux",
@@ -5613,7 +5618,7 @@ export const issues: Issue[] = [
         },
         {
           "type": "avis",
-          "texte": "déposer dans l'Aave App, c'est acheter un taux de lancement sur GHO, dont près d'un tiers vient du budget de lancement de la DAO. La vraie question est le taux après la subvention : la DAO garde l'écart entre ce que rapportent les placements et ce qu'elle verse, donc ce taux devrait passer sous les 4 % de sGHO."
+          "texte": "le taux de l'Aave App est en partie une incitation de lancement. Près d'un tiers de ce que tu touches est payé par le budget de la DAO, pas par les placements, qui rapportent environ 4 %. La vraie question est le taux une fois ce budget épuisé : la DAO se rémunère sur l'écart entre ce que rapportent les placements et ce qu'elle verse, donc ce taux devrait alors passer sous les 4 % de sGHO."
         }
       ]
     },
@@ -5673,7 +5678,7 @@ export const issues: Issue[] = [
           }
         ],
         "avis": "Le budget 2027 ne taxe pas davantage la crypto : son seul ajout est un contrôle renforcé, qui doit encore passer la commission mixte paritaire. Les trois taxes, passées à l'Assemblée, sont tombées au Sénat, où le gouvernement s'y oppose : déposées deux fois cette année, elles reviendront sans doute au prochain budget.",
-        "source": "Sénat, amendements I-2421, I-2428, I-829 rect. et I-2545 (senat.fr) · Cryptonaute · CryptoNews · notre numéro 7"
+        "source": "Sénat (amendements du budget 2027) · Cryptonaute · CryptoNews"
       },
       {
         "titre": "World Liberty vend de l'ETH à perte pour sauver un prêt garanti par son propre jeton",
@@ -5754,7 +5759,7 @@ export const issues: Issue[] = [
           }
         ],
         "avis": "Un prêt de cette taille, garanti par le jeton de l'emprunteur, est d'abord un risque pour le protocole qui prête. Si le WLFI avait continué de chuter, Dolomite aurait dû vendre des milliards de jetons sur un marché qui ne pouvait sans doute pas les absorber : la vente aurait encore fait baisser le prix, et la dette non couverte serait devenue de la bad debt pour ses prêteurs. Cette fois, l'ETH vendu à perte par World Liberty a permis d'éviter le problème, et le prêt est désormais remboursé. Mais il faut rester méfiant vis-à-vis des protocoles qui acceptent d'énormes dettes concentrées sur un acteur.",
-        "source": "The Block (28/11 et 01/12) · EmberCN · annonce de World Liberty (28/11) · Gold Paper de World Liberty · cours du WLFI : DeFiLlama (01/12)"
+        "source": "The Block (28/11, 01/12) · World Liberty · EmberCN · DeFiLlama"
       },
       {
         "titre": "Ethereum : l'IA jugée plus urgente que l'ordinateur quantique",
@@ -5811,7 +5816,7 @@ export const issues: Issue[] = [
           }
         ],
         "avis": "Ethereum prend de l'avance, et c'est une bonne nouvelle pour ses utilisateurs. L'EF a un plan, une équipe renforcée et une échéance interne (2029, peut-être avant), et elle traite l'IA en plus du quantique. Côté bitcoin, sans fondation pour coordonner, aucune migration n'est encore adoptée : la proposition BIP-360 est publiée mais pas activée, et le débat y porte surtout sur le quantique. Le plus long restera la migration des comptes : chaque wallet, multisig ou contrat devra changer de signature lui-même.",
-        "source": "Blog de l'Ethereum Foundation, « PQAI #0 » (23/11, blog.ethereum.org/en/2026/11/23/pqai-0) et « PQAI #1 » (24/11, blog.ethereum.org/en/2026/11/24/pqai-1) · Bitcoin : dépôt des BIP (BIP-360), Cointelegraph, « Bitcoin's quantum upgrade path »"
+        "source": "Ethereum Foundation (billets PQAI, 23 et 24/11) · BIP-360 · Cointelegraph"
       }
     ],
     "cours": [
@@ -5900,7 +5905,7 @@ export const issues: Issue[] = [
         },
         {
           "type": "p",
-          "texte": "Sources : DeFiLlama (offre et cours de l'USDS) · Inca Digital, via Crypto Briefing (19/11) · The Defiant (20/11) · Arkham · lecture de la chaîne Ethereum (01/12)"
+          "texte": "Sources : DeFiLlama · Inca Digital via Crypto Briefing · The Defiant · lecture de la chaîne (01/12)"
         }
       ]
     },
