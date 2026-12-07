@@ -22,6 +22,7 @@ import { issue10 } from "./issues/issue-10";
 import { issue11 } from "./issues/issue-11";
 import { issue12 } from "./issues/issue-12";
 import { issue13 } from "./issues/issue-13";
+import { issue14 } from "./issues/issue-14";
 
 // Expéditeur = adresse du domaine vérifié dans Resend (send.cryptoluciole.com).
 export const NEWSLETTER_FROM = "CryptoLuciole <mail@send.cryptoluciole.com>";
@@ -35,7 +36,7 @@ export const UNSUBSCRIBE_MAILTO =
 export const WELCOME_SUBJECT =
   "Bienvenue chez CryptoLuciole 🪲 — voici le dernier numéro";
 
-const ALL_ISSUES: IssueEmail[] = [issue01, issue02, issue03, issue04, issue05, issue06, issue07, issue08, issue09, issue10, issue11, issue12, issue13];
+const ALL_ISSUES: IssueEmail[] = [issue01, issue02, issue03, issue04, issue05, issue06, issue07, issue08, issue09, issue10, issue11, issue12, issue13, issue14];
 
 // Le plus récent = celui dont le "number" est le plus grand.
 export const latestIssue: IssueEmail = ALL_ISSUES.reduce((a, b) =>

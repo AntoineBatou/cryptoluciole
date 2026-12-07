@@ -1,0 +1,37 @@
+{
+ "date": "Mardi 8 décembre 2026",
+ "titre": "Panique sur la cryptographie : tes cryptos sont-elles en danger ?",
+ "subject": "CryptoLuciole #14 · Spécial cryptographie — Tes cryptos sont-elles en danger ?",
+ "vignette": "/vignettes/cles.png",
+ "excerpt": "Ce qui est confirmé et ce qui ne l'est pas après l'alerte sur la cryptographie, le lien entre clé privée, clé publique et adresse, les blockchains exposées, le cas de Tornado Cash ; Bitcoin prépare ses nouvelles signatures ; Chainlink SVR sous la loupe ; le krach expliqué ; les revenus d'Hyperliquid qui bondissent.",
+ "intro": "Numéro un peu spécial cette semaine : le bitcoin a perdu un cinquième de sa valeur sur fond d'alerte cryptographique. On trie ce qui est confirmé, on regarde si ta clé publique est visible, et on passe Chainlink SVR sous la loupe : qui gagne de l'argent quand un emprunteur est liquidé ?",
+ "menu": [
+  "🔦 **On éclaire** — la panique sur la cryptographie : ce qui est confirmé, ce que ça change pour tes clés, et le cas de Tornado Cash",
+  "✨ **Dans le faisceau** — Bitcoin prépare ses nouvelles signatures",
+  "🔍 **Sous la loupe** — Chainlink SVR : qui gagne quand un emprunteur est liquidé",
+  "📊 **Les repères** — les cours de la semaine, et les trois causes du krach",
+  "💡 **Ça brille** — les revenus d'Hyperliquid bondissent de 84 %",
+  "📖 **Définitions** — contrat immuable, signature post-quantique",
+  "✉️ **À toi de jouer** — faut-il bloquer les anciens bitcoins ?"
+ ],
+ "notionTitreTexte": "Panique sur la cryptographie : tes cryptos sont-elles en danger ?",
+ "notionTitreHtml": "Panique sur la <em style=\"color:#28B092; font-style:normal;\">cryptographie</em> : tes cryptos sont-elles en danger&nbsp;?",
+ "onEclaireAvis": "dernier",
+ "loupeNom": "Chainlink SVR",
+ "loupeSlug": "chainlink-svr",
+ "loupeSousTitre": "qui gagne quand un emprunteur est liquidé",
+ "rendementLabel": "Qui gagne quoi",
+ "risqueNiveau": "faible",
+ "risqueSens": "faible",
+ "risqueBadges": [
+  {
+   "label": "ce que SVR ajoute à Aave",
+   "niveau": "faible",
+   "sens": "faible"
+  }
+ ],
+ "cours7jLabel": "Depuis notre n°13 (7 jours)",
+ "coursHeure": "22h25",
+ "reperesDate": "au 7 décembre 2026",
+ "coursNote": "Cours au 7 décembre, 22h25 ; variations sur 7 jours. Source : DeFiLlama."
+}

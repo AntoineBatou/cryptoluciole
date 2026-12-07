@@ -281,7 +281,8 @@ if HAS_SL:
     _, rest = split_at(sl, is_st("En bref"))
     rest = rest[1:]
     bref_b, rest = rest[0], rest[1:]
-    etapes, rest = split_at(rest, is_st("Le rendement"))
+    REND = CFG.get("rendementLabel", "Le rendement")  # ex. « Qui gagne quoi » quand il n'y a pas de rendement (n° 14)
+    etapes, rest = split_at(rest, is_st(REND))
     etapes = [b for b in etapes if not (b["k"] == "st" and b["t"].startswith("Comment ça marche"))]
     rend, rest = split_at(rest[1:], is_st("Les risques"))
     risq, rest = split_at(rest[1:], is_st("Pourquoi ça compte"))
@@ -328,7 +329,7 @@ issue = {
 if HAS_SL:
     issue["protocole"] = {
         "nom": CFG["loupeNom"], "slug": CFG["loupeSlug"], "bref": to_txt(bref_b["t"]), "etapes": [],
-        "etapesCorps": site_els(etapes), "rendement": "", "rendementCorps": site_els(rend),
+        "etapesCorps": site_els(etapes), "rendement": "", **({"rendementLabel": REND} if "rendementLabel" in CFG else {}), "rendementCorps": site_els(rend),
         "risqueNiveau": CFG["risqueNiveau"], "risqueSens": CFG["risqueSens"],
         "risques": to_txt(risq[0]["t"]), "risquesCorps": site_els(risq[1:]),
         **({"badges": CFG["risqueBadges"]} if CFG.get("risqueBadges") else {}),
@@ -420,7 +421,7 @@ if HAS_SL:
         {P}<strong style="color:#28B092;">En bref.</strong> {to_html(bref_b['t'])}</p>
         {ST}Comment ça marche</p>
         {mail_els(etapes)}
-        {ST}Le rendement</p>
+        {ST}{REND}</p>
         {mail_els(rend)}
         {ST}Les risques &nbsp;{badges_html}</p>
         {mail_els(risq)}

@@ -1,0 +1,46 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel=stylesheet><style>*{margin:0}body{background:#fff;width:528px}svg{display:block;font-family:Inter,Helvetica,Arial,sans-serif}</style>
+<svg width=528 height=470 viewBox="0 0 528 470">
+<defs>
+<marker id=t viewBox="0 0 10 10" refX=8 refY=5 markerWidth=7 markerHeight=7 orient=auto><path d="M0 0L10 5L0 10z" fill="#28B092"/></marker>
+<marker id=g viewBox="0 0 10 10" refX=8 refY=5 markerWidth=7 markerHeight=7 orient=auto><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+</defs>
+<text x=16 y=28 font-size=17 font-weight=700 fill="#1A2332">Chainlink SVR : un même prix, deux routes</text>
+<text x=16 y=50 font-size=13 fill="#64748b">Exemple : l’ETH baisse, une position Aave devient liquidable.</text>
+<!-- prix -->
+<rect x=144 y=70 width=240 height=58 rx=10 fill="#1A2332" fill-opacity=".06" stroke="#1A2332" stroke-width=2 />
+<text x=264 y=95 text-anchor=middle font-size=15 font-weight=700 fill="#1A2332">Nouveau prix de l’ETH</text>
+<text x=264 y=116 text-anchor=middle font-size=13 fill="#64748b">calculé par Chainlink</text>
+<!-- fleches -->
+<path d="M210 130 L134 170" stroke="#94a3b8" stroke-width=2.5 fill=none marker-end="url(#g)"/>
+<path d="M318 130 L394 170" stroke="#28B092" stroke-width=2.5 fill=none marker-end="url(#t)"/>
+<!-- route publique -->
+<rect x=16 y=176 width=236 height=118 rx=10 fill="#f8fafc" stroke="#94a3b8" stroke-width=2 stroke-dasharray="6 4"/>
+<text x=134 y=201 text-anchor=middle font-size=15 font-weight=700 fill="#64748b">Route publique</text>
+<text x=134 y=224 text-anchor=middle font-size=13 fill="#64748b">Oracle classique de Chainlink.</text>
+<text x=134 y=244 text-anchor=middle font-size=13 fill="#64748b">Aave ne le lit qu’en secours,</text>
+<text x=134 y=264 text-anchor=middle font-size=13 fill="#64748b">si la route privée tombe</text>
+<text x=134 y=284 text-anchor=middle font-size=13 fill="#64748b">en panne, après un délai.</text>
+<!-- route privee : enchere -->
+<rect x=276 y=176 width=236 height=96 rx=10 fill="#F5A623" fill-opacity=".09" stroke="#F5A623" stroke-width=2 />
+<text x=394 y=201 text-anchor=middle font-size=15 font-weight=700 fill="#1A2332">1. Route privée : enchère</text>
+<text x=394 y=224 text-anchor=middle font-size=13 fill="#475569">Les liquidateurs voient le prix</text>
+<text x=394 y=244 text-anchor=middle font-size=13 fill="#475569">arriver et proposent un paiement.</text>
+<text x=394 y=264 text-anchor=middle font-size=13 fill="#475569">La meilleure offre gagne.</text>
+<line x1=394 y1=274 x2=394 y2=300 stroke="#28B092" stroke-width=2.5 marker-end="url(#t)"/>
+<!-- meme bloc -->
+<rect x=276 y=306 width=236 height=76 rx=10 fill="#28B092" fill-opacity=".09" stroke="#28B092" stroke-width=2 />
+<text x=394 y=331 text-anchor=middle font-size=15 font-weight=700 fill="#1A2332">2. Dans le même bloc</text>
+<text x=394 y=353 text-anchor=middle font-size=13 fill="#475569">Aave lit le nouveau prix,</text>
+<text x=394 y=372 text-anchor=middle font-size=13 fill="#475569">le gagnant liquide aussitôt.</text>
+<line x1=394 y1=384 x2=394 y2=404 stroke="#28B092" stroke-width=2.5 marker-end="url(#t)"/>
+<!-- partage -->
+<rect x=276 y=410 width=236 height=52 rx=10 fill="#1A2332" />
+<text x=394 y=432 text-anchor=middle font-size=14 font-weight=700 fill="#fff">3. Le paiement est partagé</text>
+<text x=394 y=452 text-anchor=middle font-size=13 fill="#2ABFAB">65 % Aave · 35 % Chainlink</text>
+<!-- note -->
+<text x=16 y=330 font-size=13 font-weight=700 fill="#1A2332">Sans SVR,</text>
+<text x=16 y=350 font-size=13 fill="#475569">les liquidateurs paient pour</text>
+<text x=16 y=370 font-size=13 fill="#475569">passer les premiers, et cet</text>
+<text x=16 y=390 font-size=13 fill="#475569">argent va aux block builders,</text>
+<text x=16 y=410 font-size=13 fill="#475569">pas à Aave.</text>
+</svg>

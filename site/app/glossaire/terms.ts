@@ -663,6 +663,55 @@ export const TERMES: GlossaireTerme[] = [
       "La réserve d'un stablecoin qui échange à tout moment 1 de ses jetons contre 1 dollar numérique, le plus souvent de l'USDC. C'est elle qui maintient le prix à 1 $ : dès qu'il s'en écarte, on peut échanger à 1 pour 1. Sa limite : elle ne rend que les USDC qu'elle détient, et ces USDC peuvent être gelés par leur émetteur.",
     numero: 13,
   },
+  {
+    slug: "courbe-elliptique",
+    terme: "Courbe elliptique",
+    definition:
+      "L'outil mathématique qui relie une clé privée à sa clé publique. Dans un sens, le calcul est immédiat ; dans l'autre, il est hors de portée avec les méthodes connues publiquement. Bitcoin et Ethereum utilisent la même courbe, secp256k1 ; Solana en utilise une autre, avec les signatures Ed25519.",
+    numero: 14,
+  },
+  {
+    slug: "bip",
+    terme: "BIP (Bitcoin Improvement Proposal)",
+    definition:
+      "Un document public qui décrit une modification proposée pour Bitcoin. Avoir un numéro de BIP ne veut pas dire être accepté : le texte peut rester à l'état de brouillon ou ne jamais être activé.",
+    numero: 14,
+  },
+  {
+    slug: "preuve-zk",
+    terme: "Preuve ZK (zero-knowledge proof)",
+    definition:
+      "Un calcul qui permet de prouver qu'une affirmation est vraie sans révéler l'information qui la rend vraie. Celui qui vérifie apprend une seule chose : l'affirmation est exacte. Cette garantie tient tant que les mathématiques utilisées résistent.",
+    numero: 14,
+  },
+  {
+    slug: "bonus-de-liquidation",
+    terme: "Bonus de liquidation",
+    definition:
+      "Le supplément payé par l'emprunteur, sur sa garantie, quand il est liquidé. Avec un bonus de 5 %, 1 000 $ de dette remboursés lui coûtent 1 050 $ de garantie. La plus grande part de ces 50 $ revient au liquidateur ; le protocole peut en prélever une partie en frais.",
+    numero: 14,
+  },
+  {
+    slug: "mev",
+    terme: "MEV (Maximal Extractable Value)",
+    definition:
+      "L'argent que l'on peut gagner en choisissant quelles transactions entrent dans un bloc, et dans quel ordre. Exemple : quand une baisse de prix rend un emprunteur liquidable, des robots paient pour passer les premiers et toucher le bonus de liquidation.",
+    numero: 14,
+  },
+  {
+    slug: "contrat-immuable",
+    terme: "Contrat immuable",
+    definition:
+      "Un smart contract dont personne ne peut modifier le code une fois en ligne, pas même ses créateurs. Personne ne peut donc en changer les règles pour bloquer tes fonds, mais personne ne peut non plus corriger une faille.",
+    numero: 14,
+  },
+  {
+    slug: "signature-post-quantique",
+    terme: "Signature post-quantique",
+    definition:
+      "Une signature conçue pour résister aussi aux futurs ordinateurs quantiques. Elle se calcule sur un ordinateur ordinaire : « post-quantique » décrit l'attaque à laquelle elle doit résister, pas la machine qui la produit. Elle remplace les courbes elliptiques par d'autres problèmes mathématiques.",
+    numero: 14,
+  },
 ];
 
 // Retrouver un terme par son slug.

@@ -6169,6 +6169,679 @@ export const issues: Issue[] = [
       "importance": "",
       "importanceCorps": []
     }
+  },
+  // ===== Numéro 14 (généré par drafts/build_issue.py depuis drafts/issue-14/) =====
+
+  {
+    "id": "14",
+    "numero": 14,
+    "vignette": "/vignettes/cles.png",
+    "date": "Mardi 8 décembre 2026",
+    "titre": "Panique sur la cryptographie : tes cryptos sont-elles en danger ?",
+    "excerpt": "Ce qui est confirmé et ce qui ne l'est pas après l'alerte sur la cryptographie, le lien entre clé privée, clé publique et adresse, les blockchains exposées, le cas de Tornado Cash ; Bitcoin prépare ses nouvelles signatures ; Chainlink SVR sous la loupe ; le krach expliqué ; les revenus d'Hyperliquid qui bondissent.",
+    "notion": {
+      "titre": "Panique sur la cryptographie : tes cryptos sont-elles en danger ?",
+      "corps": [
+        {
+          "type": "p",
+          "texte": "À ce jour, aucun résultat public ne montre qu'on peut voler des cryptos en cassant la clé d'un wallet, que ce soit sur Bitcoin, Ethereum ou Solana. Si tes fonds sont dans un wallet ordinaire, rien n'impose d'agir dans l'urgence (Tornado Cash est un cas à part, expliqué plus bas). Mais l'inquiétude a une base réelle : des faiblesses ont été trouvées dans une partie de la cryptographie actuelle, et on ne sait pas encore jusqu'où elles vont."
+        },
+        {
+          "type": "st",
+          "texte": "Que s'est-il passé ?"
+        },
+        {
+          "type": "p",
+          "texte": "Le 2 décembre, trois organismes américains chargés de la cybersécurité, dont la NSA, ont annoncé que des entreprises d'IA leur avaient signalé des découvertes touchant « une partie de la cryptographie utilisée aujourd'hui ». Huit géants de la tech, dont Google, Apple, OpenAI et Anthropic, ont soutenu leur appel à changer de cryptographie au plus vite. Le 5, OpenAI et Anthropic ont confirmé être à l'origine des découvertes. Voici ce qui est établi au 7 décembre :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "des faiblesses existent dans les mathématiques elles-mêmes, pas dans un logiciel qu'il suffirait de corriger ;",
+            "elles ne sont pas une menace immédiate pour le public, selon OpenAI, Anthropic et les agences américaines ;",
+            "les nouveaux standards conçus pour résister à l'ordinateur quantique ne sont pas touchés ;",
+            "aucun communiqué ne dit quels algorithmes sont touchés. Seul indice : la NSA demande aux administrations américaines de remplacer certains algorithmes, dont des courbes elliptiques et EdDSA, la signature de Solana, sans dire s'ils font partie de ceux qui sont touchés."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Ce dernier point explique l'inquiétude. Jusqu'ici, la menace connue venait de l'ordinateur quantique, une machine assez puissante qui n'existe pas encore. Elle pourrait faire tomber la cryptographie actuelle grâce à une méthode connue depuis 1994, l'algorithme de Shor ; d'où les nouveaux standards dits post-quantiques, conçus pour lui résister. Les blockchains pensaient avoir des années pour s'y préparer, et l'Ethereum Foundation s'y employait déjà, comme on l'expliquait dans notre numéro 13. Or certains chercheurs, en lisant entre les lignes de ces communiqués, soupçonnent cette fois une attaque classique, qui tournerait sur des ordinateurs ou des puces qu'on sait déjà fabriquer. Si c'est le cas, ce délai disparaît."
+        },
+        {
+          "type": "st",
+          "texte": "Clé privée, clé publique, adresse : qui protège quoi ?"
+        },
+        {
+          "type": "p",
+          "texte": "Un wallet repose sur trois éléments, calculés l'un à partir de l'autre :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "la clé privée : un très grand nombre, secret, que ta seed phrase permet de retrouver. Elle signe tes transactions : celui qui la connaît peut tout envoyer à ta place ;",
+            "la clé publique : elle est calculée à partir de la clé privée. Elle permet au réseau de vérifier que ta signature est valable, sans jamais voir ta clé privée ;",
+            "l'adresse : celle que tu donnes pour recevoir des fonds. Pour Ethereum et la plupart des adresses Bitcoin, elle est obtenue par hachage de la clé publique : une empreinte à partir de laquelle on ne sait pas retrouver l'original."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/numeros/14/cles.png",
+          "legende": "La courbe elliptique permet de passer de la clé privée à la clé publique. Faire l'inverse, retrouver la clé privée à partir de la clé publique, est pour l'instant impossible : c'est le cœur de la sécurité, et de l'inquiétude actuelle."
+        },
+        {
+          "type": "def",
+          "terme": "Courbe elliptique",
+          "slug": "courbe-elliptique",
+          "texte": "L'outil mathématique qui relie la clé privée à la clé publique. Dans un sens, le calcul est immédiat ; dans l'autre, il est hors de portée avec les méthodes connues publiquement. Bitcoin et Ethereum utilisent la même courbe, secp256k1 ; Solana en utilise une autre, Ed25519."
+        },
+        {
+          "type": "p",
+          "texte": "Une image aide à le retenir : mélanger deux pots de peinture prend une seconde, retrouver les deux couleurs de départ à partir du mélange est impossible en pratique. La courbe joue le rôle du mélange : ta clé publique est la couleur obtenue, ta clé privée le secret de départ. Le hachage, lui, est une autre opération à sens unique, qui fabrique l'adresse."
+        },
+        {
+          "type": "p",
+          "texte": "Ce qui inquiète cette semaine, c'est la courbe, pas le hachage : la question est de savoir si quelqu'un a trouvé comment « démélanger » la peinture, c'est-à-dire remonter de la clé publique à la clé privée."
+        },
+        {
+          "type": "p",
+          "texte": "Quand tu envoies des cryptos, ton wallet signe la transaction avec ta clé privée, sans la montrer. Pour vérifier la signature, le réseau a besoin de ta clé publique. C'est pour cela qu'une clé publique cachée derrière une adresse devient visible quand tu dépenses."
+        },
+        {
+          "type": "p",
+          "texte": "Pour vider ton wallet sans te voler ta seed phrase, un attaquant devrait donc réussir trois étapes :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "1. Obtenir ta clé publique. Si elle est inscrite sur la blockchain, il lui suffit de la copier. S'il ne voit qu'une adresse issue du hachage, il est bloqué : les soupçons portent sur les courbes, pas sur le hachage.",
+            "2. Remonter de la clé publique à la clé privée. C'est l'étape que personne n'a montrée publiquement.",
+            "3. Signer une transaction à ta place. Le réseau l'accepterait, car la signature serait valable. Un hardware wallet n'y changerait rien : il empêche de voler ta clé privée, pas de la recalculer."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Tu n'as aucune prise sur l'étape 2. La première, elle, dépend de ta blockchain et de l'usage que tu fais de ton adresse. La question à te poser est donc : ma clé publique est-elle déjà visible ?"
+        },
+        {
+          "type": "st",
+          "texte": "Étape 1 : ta clé publique est-elle visible ?"
+        },
+        {
+          "type": "image",
+          "src": "/numeros/14/cles-chaines.png",
+          "legende": "Toutes ces blockchains passent par une courbe. Seules certaines ajoutent un hachage, qui cache la clé publique jusqu'à ce que tu signes."
+        },
+        {
+          "type": "p",
+          "texte": "La règle est simple : quand ton adresse est une empreinte de ta clé, recevoir des fonds ne montre rien. Les autres ne voient que l'adresse. C'est la première fois que tu envoies des fonds depuis cette adresse, ou que tu signes quelque chose avec elle, que ta clé publique apparaît. Mais sur certaines blockchains, l'adresse est la clé elle-même : elle est alors visible dès le départ."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Blockchain",
+            "Quand ta clé publique devient visible",
+            "Ce qui est prévu"
+          ],
+          "lignes": [
+            [
+              "Bitcoin",
+              "• Adresse courante : tant que tu n'as fait que recevoir, elle reste cachée ; elle devient visible au premier envoi depuis cette adresse\n• Adresse Taproot (elle commence par bc1p) : visible dès la réception, car l'adresse contient la clé",
+              "Des propositions de nouvelles signatures d'ici fin janvier 2027 ; rien n'est encore adopté"
+            ],
+            [
+              "Ethereum et blockchains EVM",
+              "• Tant que tu n'as fait que recevoir, elle reste cachée\n• Dès que tu signes quelque chose (voir ci-dessous), elle peut être retrouvée à partir de ta signature",
+              "Pour Ethereum, sécurité post-quantique visée avant fin 2027 : l'Ethereum Foundation a avancé cet objectif le 2 décembre, sans date de mise à jour fixée"
+            ],
+            [
+              "Solana",
+              "Toujours, même si tu n'as fait que recevoir : l'adresse d'un wallet est sa clé publique",
+              "Des clés de secours post-quantiques, que chacun pourra ajouter à son compte, visées pour le 31 mars 2027"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Comment savoir si tu as déjà signé ? Le repère est simple : chaque fois que ton wallet t'a ouvert une fenêtre pour confirmer quelque chose, tu as signé avec ta clé privée."
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Ce qui révèle ta clé publique : tout ce que tu as confirmé dans ton wallet. Envoyer des cryptos, faire un swap, déposer dans un protocole comme Aave, donner une autorisation à une application, voter : chacune de ces actions est une transaction, qui part vers la blockchain avec ta signature, et n'importe qui peut en retrouver ta clé. Interagir avec un smart contract, c'est toujours envoyer une transaction.",
+            "Le cas de la connexion à un site. Tu signes un message, qui ne part pas sur la blockchain : en principe, seul ce site peut retrouver ta clé. Sauf quand ce message sert d'autorisation « sans frais » que le site inscrit ensuite lui-même sur la blockchain : elle devient alors publique.",
+            "Ce qui ne révèle rien : tout ce qui arrive sans que tu aies à confirmer. Recevoir des cryptos ou des jetons, un airdrop, un jeton dont le solde augmente tout seul (comme le stETH de Lido, dont le nombre grossit chaque jour avec les récompenses), des intérêts qui s'accumulent. C'est l'expéditeur, ou le contrat, qui signe, pas toi."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Un jeton de dépôt, comme le reçu que te rend Aave, ne révèle donc rien en lui-même. Mais pour l'obtenir, tu as dû signer le dépôt : ta clé est déjà visible."
+        },
+        {
+          "type": "p",
+          "texte": "Sur Bitcoin, ce qui expose, c'est de laisser des fonds sur une adresse depuis laquelle tu as déjà envoyé."
+        },
+        {
+          "type": "p",
+          "texte": "D'après Galaxy Research, près de 7 millions de BTC, environ un tiers des bitcoins en circulation, sont ainsi exposés aujourd'hui : bitcoins restés sur des adresses déjà utilisées pour envoyer, adresses Taproot, et toutes premières adresses des débuts de Bitcoin, qui affichaient directement la clé."
+        },
+        {
+          "type": "p",
+          "texte": "Sur Solana, dès que tu as reçu des fonds, ta clé publique est exposée, même si tu n'as jamais rien signé."
+        },
+        {
+          "type": "p",
+          "texte": "Si tes cryptos sont sur une plateforme d'échange, c'est elle qui détient les clés : leur protection dépend d'elle, pas de ton wallet."
+        },
+        {
+          "type": "st",
+          "texte": "Étape 2 : quels algorithmes sont soupçonnés ?"
+        },
+        {
+          "type": "p",
+          "texte": "Pour signer, chaque blockchain utilise un algorithme de signature, qui s'appuie sur une courbe elliptique :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Bitcoin : les algorithmes ECDSA et Schnorr, sur la courbe secp256k1 ;",
+            "Ethereum : ECDSA, sur la même courbe secp256k1 ;",
+            "Solana : EdDSA, sur la courbe Ed25519."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "C'est la courbe qui fait la solidité de l'algorithme : si elle cède, toutes les signatures qui l'utilisent cèdent avec elle."
+        },
+        {
+          "type": "p",
+          "texte": "Les soupçons ne visent pas toutes les courbes au même degré. Aucune n'a cédé publiquement :"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Ce qui est en jeu",
+            "Où on l'utilise",
+            "Où on en est au 7 décembre"
+          ],
+          "lignes": [
+            [
+              "La courbe Ed25519",
+              "Les wallets Solana",
+              "Dans la liste des algorithmes que la NSA demande de remplacer, à travers EdDSA ; le cryptographe Filippo Valsorda la juge sans doute affaiblie"
+            ],
+            [
+              "La courbe secp256k1",
+              "Les wallets Bitcoin et Ethereum",
+              "Pas nommée par la NSA. Justin Drake, chercheur à l'Ethereum Foundation, la pense affaiblie aussi ; des développeurs de Bitcoin le contestent"
+            ],
+            [
+              "La courbe BN254",
+              "Les preuves de Tornado Cash, pas les wallets",
+              "Jugée non sûre par l'Ethereum Foundation, sans attaque publiée (voir ci-dessous)"
+            ],
+            [
+              "Le hachage (SHA-256, Keccak-256)",
+              "Le passage de la clé publique à l'adresse",
+              "Pas visé"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Solana est donc la plus directement concernée : ses clés sont toujours visibles, donc l'étape 1 est franchie d'office, et sa courbe est la plus soupçonnée pour l'étape 2. Cela ne prouve pas qu'une attaque existe."
+        },
+        {
+          "type": "st",
+          "texte": "Le cas à part : BN254 et Tornado Cash"
+        },
+        {
+          "type": "p",
+          "texte": "Une courbe, elle, a été officiellement mise en doute. Le 6 décembre, l'Ethereum Foundation a demandé de considérer BN254 comme non sûre, y compris face à un attaquant sans ordinateur quantique. Aucune attaque n'a été publiée. Cette courbe ne protège pas les clés des wallets : elle sert à vérifier des preuves, des calculs qui démontrent qu'une affirmation est vraie sans révéler le secret qui la rend vraie."
+        },
+        {
+          "type": "p",
+          "texte": "Tornado Cash, un service qui rend des ETH intraçables, en dépend. Tu y déposes un montant fixe dans un pot commun, puis tu le retires vers une autre adresse en prouvant que tu as déposé, sans dire quel dépôt est le tien. Si BN254 cédait, un attaquant pourrait fabriquer de fausses preuves et vider le pot, qui contient encore environ 410 M$. Et ses contrats sont immuables : personne ne peut changer la courbe. L'Ethereum Foundation conseille donc à ses utilisateurs de retirer leurs fonds, sans se précipiter."
+        },
+        {
+          "type": "p",
+          "texte": "D'autres applications utilisent BN254, dont des rollups comme Base et Lighter, la plateforme de contrats perpétuels, d'après le site de suivi PriFi.info. Eux peuvent changer de système de preuve par une mise à jour, et l'Ethereum Foundation leur demande de revoir leurs protections."
+        },
+        {
+          "type": "st",
+          "texte": "Que peux-tu faire ?"
+        },
+        {
+          "type": "p",
+          "texte": "Pour savoir s'il faut agir, il faut d'abord savoir qui serait visé. Si l'attaque existe, combien coûterait-elle ? Charles Guillemet, de Ledger, a fait le calcul à partir d'une rumeur, non confirmée, sur la méthode : casser une seule clé de wallet coûterait environ 860 milliards de dollars en puissance de calcul louée, ou de 1,5 à 15 milliards avec des puces dédiées. De quoi viser d'abord les plus gros portefeuilles."
+        },
+        {
+          "type": "p",
+          "texte": "Justin Drake, plus prudent, place la barre bien plus bas : le 3 décembre, il estimait qu'en dessous de 10 millions de dollars, aucune action n'est nécessaire pour l'instant. Ce sont des avis, pas des garanties. Si tu veux quand même réduire ton exposition, tout dépend de la blockchain :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Bitcoin, adresse qui a déjà servi à dépenser ou qui commence par bc1p (Taproot) : tu peux envoyer tes bitcoins vers une adresse neuve, hors Taproot, créée dans ton propre wallet. Sa clé publique reste cachée jusqu'à ta prochaine dépense. C'est ce qu'a fait Binance cette semaine : d'après Galaxy Research, la plateforme a déplacé environ 340 000 BTC vers huit adresses neuves de ce type.",
+            "Bitcoin, adresse courante qui n'a jamais servi à dépenser : tu n'as rien à changer. Pour le vérifier, colle ton adresse dans un explorateur comme mempool.space : si elle n'a que des transactions entrantes, sa clé est encore cachée. Beaucoup de wallets changent d'ailleurs d'adresse à chaque dépense.",
+            "Ethereum et blockchains EVM : pour un wallet dont tu te sers, il n'y a rien d'utile à faire aujourd'hui. Une adresse neuve ne garde sa clé cachée que tant qu'elle se contente de recevoir : dès que tu signes avec elle, pour un swap, un envoi ou une connexion à un site, sa clé peut être retrouvée. La vraie protection viendra des nouvelles signatures.",
+            "Solana : changer d'adresse ne sert à rien, puisque l'adresse est la clé publique. Il faut attendre les clés de secours annoncées."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Méfie-toi enfin des escrocs, qui profitent de l'inquiétude pour proposer de fausses solutions : un service de « migration post-quantique », un site qui te demande ta seed phrase pour « protéger » ton wallet. Ce sont des arnaques."
+        },
+        {
+          "type": "avis",
+          "texte": "il n'y a pas de raison de déplacer ses cryptos dans la précipitation, mais toutes les blockchains ne sont pas prêtes au même rythme. Ethereum s'est fixé un objectif, Solana prépare des clés de secours, Bitcoin n'a encore rien adopté : si le soupçon d'une attaque classique se confirme, c'est lui qui aura le plus de chemin à faire. Et une attaque d'abord réservée aux plus gros portefeuilles peut devenir moins chère avec le temps : quand ta blockchain proposera de nouvelles signatures, mieux vaudra ne pas tarder à les adopter."
+        }
+      ]
+    },
+    "actus": [
+      {
+        "titre": "Bitcoin prépare ses nouvelles signatures, et le plus long viendra après",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Aujourd'hui, la sécurité de tes bitcoins repose sur le lien à sens unique entre clé privée et clé publique expliqué plus haut. Pour ne plus dépendre de lui seul, il faut une nouvelle signature : le 3 décembre, neuf développeurs de Bitcoin en ont fait leur priorité. Ils précisent n'avoir connaissance d'aucune attaque concrète."
+          },
+          {
+            "type": "st",
+            "texte": "1. Qui fait quoi ?"
+          },
+          {
+            "type": "liste",
+            "items": [
+              "Les développeurs écrivent. Les neuf signataires, qui s'expriment en leur nom propre, veulent rédiger leurs propositions d'ici fin janvier 2027, puis les faire relire en public.",
+              "Des entreprises financent. Le Bitcoin Security Consortium, créé en juillet, réunit notamment BlackRock, Fidelity Digital Assets, Coinbase et Strategy. Il a promis 15 M$ sur trois ans et veut aussi faire relire et tester les propositions.",
+              "Les utilisateurs décident. Une nouvelle règle ne s'applique que si le réseau l'adopte : ni les développeurs ni le consortium ne peuvent l'imposer. Pour Taproot, la dernière grande mise à jour, il a fallu près de quatre ans entre la première idée (janvier 2018) et l'activation (novembre 2021)."
+            ]
+          },
+          {
+            "type": "st",
+            "texte": "2. Que faut-il changer ?"
+          },
+          {
+            "type": "p",
+            "texte": "Trois choses différentes, et aucune n'est adoptée à ce jour :"
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Chantier",
+              "À quoi il sert",
+              "Où il en est"
+            ],
+            "lignes": [
+              [
+                "Une signature post-quantique",
+                "Autoriser une dépense sans reposer uniquement sur les courbes elliptiques",
+                "Propositions attendues d'ici fin janvier"
+              ],
+              [
+                "Un nouveau type d'adresse (BIP-360)",
+                "Garder les fonctions de Taproot, le format le plus récent, sans laisser la clé publique visible en permanence",
+                "Brouillon"
+              ],
+              [
+                "Une date limite pour les anciennes adresses (BIP-361)",
+                "Pousser chacun à déplacer ses bitcoins, puis restreindre les anciennes signatures",
+                "Brouillon"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "texte": "Les deux brouillons, BIP-360 et BIP-361, viennent d'autres auteurs : les neuf développeurs pourront s'en inspirer ou s'en écarter."
+          },
+          {
+            "type": "def",
+            "terme": "BIP (Bitcoin Improvement Proposal)",
+            "slug": "bip",
+            "texte": "Un document public qui décrit une modification proposée pour Bitcoin. Avoir un numéro de BIP ne veut pas dire être accepté : le texte peut rester à l'état de brouillon ou ne jamais être activé."
+          },
+          {
+            "type": "p",
+            "texte": "Le nouveau type d'adresse ne suffit pas seul : BIP-360 ne contient pas de signature post-quantique. Au moment où tu dépenses, ta clé publique apparaît encore, pendant les quelques minutes où la transaction attend d'être inscrite dans un bloc : un attaquant assez rapide pourrait calculer ta clé privée et envoyer sa propre transaction avant la tienne. Il faut donc aussi la nouvelle signature."
+          },
+          {
+            "type": "st",
+            "texte": "3. Que faire des bitcoins qui ne bougeront pas ?"
+          },
+          {
+            "type": "p",
+            "texte": "Une fois la signature adoptée, tes bitcoins ne seront pas protégés automatiquement : tu devras les envoyer toi-même vers une nouvelle adresse. Certains se réveillent déjà : le 3 décembre, des bitcoins minés en 2009 et 2010, immobiles depuis près de dix-sept ans, ont été déplacés vers des adresses neuves qui cachent leur clé publique. Mais d'autres ne bougeront jamais, par exemple parce que leur propriétaire a perdu sa clé. Parmi eux, ceux dont la clé publique est visible seraient les plus exposés si les courbes elliptiques cédaient. Or on l'a vu plus haut : près d'un tiers des bitcoins ont aujourd'hui une clé visible, perdus ou non."
+          },
+          {
+            "type": "p",
+            "texte": "BIP-361 propose de fixer une échéance, en deux temps :"
+          },
+          {
+            "type": "liste",
+            "items": [
+              "Phase A, environ trois ans après l'activation : plus personne ne peut envoyer de bitcoins vers une ancienne adresse. On peut encore en sortir les siens.",
+              "Phase B, deux ans plus tard : l'ancienne signature ne suffit plus pour dépenser. Le propriétaire retardataire doit passer par une procédure de secours, qui reste à concevoir et ne couvrira peut-être pas tous les cas."
+            ]
+          },
+          {
+            "type": "p",
+            "texte": "Il faut donc choisir entre deux risques. Sans échéance, si les courbes elliptiques cèdent, les bitcoins restés en arrière dont la clé publique est visible pourront être pris par le premier qui calculera leur clé privée. Avec une échéance, un propriétaire légitime peut perdre l'accès aux siens. Le désaccord est déjà public : Michael Saylor, de Strategy, refuse tout gel, c'est-à-dire toute règle qui empêcherait de dépenser d'anciens bitcoins."
+          }
+        ],
+        "avis": "Le sort des anciens bitcoins divisera sans doute plus que la nouvelle signature. Bloquer des bitcoins, même pour les protéger, revient sur une promesse de départ : celui qui a la clé peut toujours dépenser. Une échéance annoncée longtemps à l'avance nous paraît pourtant préférable à un vol massif, et c'est une raison d'ouvrir ce débat tout de suite : même activé dès 2027, BIP-361 ne restreindrait les anciennes signatures qu'en 2032.",
+        "source": "Delving Bitcoin (03/12) · BIP-360 et BIP-361 · Bitcoin Security Consortium · The Block"
+      }
+    ],
+    "cours": [
+      {
+        "actif": "BTC",
+        "nom": "Bitcoin",
+        "prix": "~47 400 $",
+        "var7j": "▼ −19,2 %",
+        "sens": "down"
+      },
+      {
+        "actif": "ETH",
+        "nom": "Ether",
+        "prix": "~1 450 $",
+        "var7j": "▼ −11,5 %",
+        "sens": "down"
+      },
+      {
+        "actif": "SOL",
+        "nom": "Solana",
+        "prix": "~59 $",
+        "var7j": "▼ −16,2 %",
+        "sens": "down"
+      },
+      {
+        "actif": "HYPE",
+        "nom": "Hyperliquid",
+        "prix": "~58 $",
+        "var7j": "▼ −10,3 %",
+        "sens": "down"
+      },
+      {
+        "actif": "BNB",
+        "nom": "",
+        "prix": "~450 $",
+        "var7j": "▼ −17,9 %",
+        "sens": "down"
+      }
+    ],
+    "cours7jLabel": "Depuis notre n°13 (7 jours)",
+    "coursHeure": "22h25",
+    "coursAvisCorps": [
+      {
+        "type": "st",
+        "texte": "Ce qui a fait bouger les prix"
+      },
+      {
+        "type": "p",
+        "texte": "Le bitcoin est passé d'environ 59 000 $ le 3 décembre à un peu plus de 41 000 $ le 5, avant de remonter vers 47 000 $. Trois forces se sont additionnées."
+      },
+      {
+        "type": "liste",
+        "items": [
+          "La peur sur la cryptographie. La chute commence le 3 décembre, au lendemain de l'alerte américaine expliquée plus haut. Le 4 au soir, une rumeur l'a accélérée : OpenAI aurait prouvé que des ordinateurs ordinaires peuvent faire le travail d'un ordinateur quantique. OpenAI l'a démentie. Ce qu'OpenAI et Anthropic ont confirmé le 5 est plus limité : des faiblesses mathématiques dans une partie de la cryptographie. La banque Bernstein juge, elle, que les développeurs de Bitcoin ont encore le temps de choisir de nouvelles signatures.",
+          "Les positions à effet de levier. En vingt-quatre heures, jusqu'au 5 décembre midi, entre 3,4 et 3,8 Md$ de positions ont été liquidées sur les plateformes de dérivés, surtout des paris à la hausse. Les fermer de force revient à vendre : le prix baisse encore, ce qui déclenche d'autres liquidations.",
+          "Les retraits des ETF bitcoin. Du 30 novembre au 4 décembre, 1,8 Md$ en sont sortis, la deuxième plus forte semaine de retraits de leur histoire. Ces retraits obligent les ETF à vendre du bitcoin, ce qui a ajouté à la baisse."
+        ]
+      },
+      {
+        "type": "p",
+        "texte": "Deux rendez-vous américains arrivent : la décision de la Fed mercredi 9 décembre, puis l'inflation de novembre jeudi 10. Les marchés tiennent pour presque acquise une hausse d'un quart de point, à 4-4,25 %. Des taux plus hauts rendent les placements sans risque mieux payés, ce qui pèse sur le bitcoin. Mais l'économie américaine a perdu 6 000 emplois en novembre, ce qui pourrait inciter la Fed à ralentir ensuite."
+      },
+      {
+        "type": "avis",
+        "texte": "la peur a lancé la chute, mais c'est l'effet de levier qui l'a rendue aussi violente. Le rebond vient donc sans doute de la fin des ventes forcées, pas d'une bonne nouvelle sur la cryptographie. Tant qu'on ne sait pas quels algorithmes sont touchés, une simple rumeur peut encore faire chuter les prix."
+      }
+    ],
+    "data": {
+      "titre": "Le bitcoin chute, les revenus d'Hyperliquid bondissent de 84 %",
+      "texte": "Du 30 novembre au 6 décembre, Hyperliquid, la plateforme de contrats perpétuels, a encaissé 32,8 M$ de revenus, contre 17,8 M$ la semaine précédente : +84 %, d'après DeFiLlama. Pendant cette même semaine, le bitcoin est tombé de 59 000 $ à un peu plus de 41 000 $ en trois jours.",
+      "corps": [
+        {
+          "type": "image",
+          "src": "/numeros/14/hyperliquid.png",
+          "legende": "Revenus hebdomadaires d'Hyperliquid sur les six dernières semaines, d'après DeFiLlama."
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Les frais sont les mêmes à la hausse et à la baisse. Hyperliquid prélève un pourcentage du montant échangé. Au tarif de base, un ordre au marché de 10 000 $ coûte 4,50 $ (10 000 × 0,045 %), que tu paries sur la hausse ou sur la baisse du bitcoin.",
+            "Une chute brutale multiplie les échanges. Certains ferment leur position, d'autres parient sur la baisse, d'autres encore sur un rebond. Les liquidations s'y ajoutent : quand la garantie d'un trader ne suffit plus, sa position est fermée de force, ce qui crée en général un échange de plus.",
+            "Les trois jours de chute ont fait les deux tiers de la semaine : 22,2 M$ du 3 au 5 décembre. Dès le dimanche 6, les revenus étaient redescendus à 2,7 M$, proches des 2,4 M$ du dimanche précédent.",
+            "Presque tout cet argent sert à acheter du HYPE, le jeton d'Hyperliquid. Un fonds automatique, l'Assistance Fund, convertit les frais en HYPE, qui sont ensuite brûlés, c'est-à-dire détruits. Cela ne suffit pas à faire monter le cours : le HYPE a perdu environ 10 % en sept jours."
+          ]
+        },
+        {
+          "type": "avis",
+          "texte": "une plateforme d'échange gagne sur l'agitation, pas sur la hausse. En novembre, le bitcoin avait déjà perdu 23 %, mais sur un mois entier, et les revenus d'Hyperliquid étaient restés entre 16 et 20 M$ par semaine. C'est ce niveau qui permet de juger la plateforme : le bond à 32,8 M$ tient surtout à trois jours de chute brutale."
+        },
+        {
+          "type": "p",
+          "texte": "Sources : DeFiLlama · documentation d'Hyperliquid"
+        }
+      ]
+    },
+    "jeu": {
+      "cta": "Si Bitcoin adopte de nouvelles adresses, des bitcoins resteront sur les anciennes : clé perdue, ou propriétaire qui n'a pas suivi. Et si une attaque devenait possible, une partie pourrait être volée. Réponds directement à ce mail avec A ou B, et dis-moi pourquoi : je lis tout, et je réponds.",
+      "question": "Que devrait faire Bitcoin des bitcoins restés sur les anciennes adresses ?",
+      "a": "fixer une date limite, puis les bloquer : après cette date, un voleur ne pourrait plus les prendre, mais un propriétaire en retard risquerait de perdre l'accès aux siens",
+      "b": "ne jamais les bloquer : celui qui a la clé pourrait toujours dépenser, mais un voleur capable de la recalculer aussi"
+    },
+    "definitions": [
+      {
+        "terme": "Contrat immuable",
+        "def": "Un smart contract dont personne ne peut modifier le code une fois en ligne, pas même ses créateurs. Personne ne peut donc en changer les règles pour bloquer tes fonds, mais personne ne peut non plus corriger une faille. C'est le cas de Tornado Cash. Voir ON ÉCLAIRE.",
+        "slug": "contrat-immuable"
+      },
+      {
+        "terme": "Signature post-quantique",
+        "def": "Une signature conçue pour résister aussi aux futurs ordinateurs quantiques. Elle se calcule sur un ordinateur ordinaire : « post-quantique » décrit l'attaque à laquelle elle doit résister, pas la machine qui la produit. Elle remplace les courbes elliptiques par d'autres problèmes mathématiques. Sur Bitcoin, aucune n'est encore adoptée. Voir DANS LE FAISCEAU.",
+        "slug": "signature-post-quantique"
+      }
+    ],
+    "protocole": {
+      "nom": "Chainlink SVR",
+      "slug": "chainlink-svr",
+      "bref": "Chainlink SVR (Smart Value Recapture) est un service destiné aux protocoles de prêt comme Aave. Quand un emprunteur est liquidé, il paie un bonus à celui qui le liquide. SVR met aux enchères le droit de liquider juste après une mise à jour du prix, puis partage l'argent de l'enchère entre le protocole et Chainlink. Tu n'as rien à y déposer et il ne te verse aucun rendement, mais il intervient dans les liquidations d'Aave : dans la nuit du 4 au 5 décembre, il y a récupéré 3,99 M$.",
+      "etapes": [],
+      "etapesCorps": [
+        {
+          "type": "st",
+          "texte": "Qui est payé quand un emprunteur est liquidé ?"
+        },
+        {
+          "type": "p",
+          "texte": "Sur Aave, tu déposes une garantie et tu empruntes moins que sa valeur. Si cette garantie baisse trop, ton health factor, qui compare ta garantie à ta dette, passe sous 1 : c'est la liquidation. Un liquidateur, en pratique un robot, rembourse une partie de ta dette à ta place. En échange, il prend dans ta garantie la somme remboursée, plus l'essentiel d'un bonus."
+        },
+        {
+          "type": "def",
+          "terme": "Bonus de liquidation",
+          "slug": "bonus-de-liquidation",
+          "texte": "Le supplément payé par l'emprunteur, sur sa garantie, quand il est liquidé. Avec un bonus de 5 %, 1 000 $ de dette remboursés lui coûtent 1 050 $ de garantie. La plus grande part de ces 50 $ revient au liquidateur, pour le motiver à agir avant que la garantie ne vaille moins que la dette ; Aave en prélève une partie en frais."
+        },
+        {
+          "type": "st",
+          "texte": "Pourquoi faut-il passer le premier ?"
+        },
+        {
+          "type": "p",
+          "texte": "Aave ne connaît pas le prix de l'ETH par lui-même : il le lit dans un oracle, fourni par Chainlink."
+        },
+        {
+          "type": "def",
+          "terme": "Oracle",
+          "slug": "oracle",
+          "texte": "Le mécanisme qui fournit à une blockchain une information extérieure, comme le prix d'un actif. Pour l'ETH et le bitcoin, Chainlink publie un nouveau prix dès que le cours a bougé de 0,5 %."
+        },
+        {
+          "type": "p",
+          "texte": "Pour Aave, une position ne devient donc liquidable qu'au moment où le nouveau prix est publié. Tous les liquidateurs visent alors les mêmes bonus, et pour chaque position, le premier à passer après la mise à jour l'emporte. Pour être ce premier, chacun propose une part de son bonus aux block builders, les acteurs qui choisissent l'ordre des transactions dans un bloc."
+        },
+        {
+          "type": "p",
+          "texte": "Sans SVR, cette part du bonus quitte le protocole : elle va à ceux qui construisent les blocs, alors que la liquidation a lieu sur Aave, grâce à un prix fourni par Chainlink. Cet argent, gagné grâce à l'ordre des transactions dans un bloc, s'appelle la MEV (Maximal Extractable Value)."
+        },
+        {
+          "type": "st",
+          "texte": "Que change SVR ?"
+        },
+        {
+          "type": "p",
+          "texte": "SVR garde la course entre liquidateurs, mais il en fait une enchère dont le produit revient à Aave et à Chainlink :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "1. Le même prix part par deux routes. La route publique alimente l'oracle classique de Chainlink. La route privée alimente l'oracle SVR, celui que lit Aave.",
+            "2. Les liquidateurs enchérissent. Sur la route privée, ils voient arriver le nouveau prix et proposent un paiement pour liquider juste après sa publication. La meilleure offre l'emporte.",
+            "3. Le prix et la liquidation entrent dans le même bloc. Aave lit le nouveau prix, la position devient liquidable, et le gagnant la liquide aussitôt.",
+            "4. Le paiement est partagé. Selon la répartition actuelle, Aave en reçoit 65 % et Chainlink 35 %."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/numeros/14/svr.png",
+          "legende": "Avec SVR, ce que les liquidateurs paient pour passer les premiers revient à Aave et à Chainlink. La route publique ne sert qu'en secours."
+        },
+        {
+          "type": "p",
+          "texte": "Et si l'enchère ne fonctionne pas ? Si personne n'enchérit, le prix peut quand même être publié, sans liquidation associée. Si la route privée tombe en panne, la route publique prend le relais : Aave lit le prix de l'oracle classique après un délai réglable, cinq blocs dans la proposition de lancement de mars 2025, soit environ une minute sur Ethereum."
+        },
+        {
+          "type": "p",
+          "texte": "Reprenons nos 1 000 $ de dette, garantis par de l'ETH, avec un bonus de 5 %, soit 50 $. Aave prélève 20 % de ce bonus en frais, soit 10 $. Il reste 40 $ au liquidateur. Supposons qu'il soit prêt à en céder 10 pour passer le premier :"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "",
+            "Sans SVR",
+            "Avec SVR"
+          ],
+          "lignes": [
+            [
+              "L'emprunteur paie",
+              "50 $",
+              "50 $"
+            ],
+            [
+              "Le liquidateur garde",
+              "30 $",
+              "30 $"
+            ],
+            [
+              "Les block builders reçoivent",
+              "10 $",
+              "0 $"
+            ],
+            [
+              "Aave reçoit",
+              "10 $",
+              "16,50 $ (10 $ de frais + 6,50 $ d'enchère)"
+            ],
+            [
+              "Chainlink reçoit",
+              "0 $",
+              "3,50 $"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Bonus et frais de l'ETH lus sur Aave V3 le 7 décembre. Exemple simplifié : en réalité, SVR ne récupère qu'une partie de cette valeur, et les block builders en gardent un peu."
+        },
+        {
+          "type": "p",
+          "texte": "À bonus égal, l'emprunteur perd 50 $ dans les deux cas. SVR change seulement le destinataire des 10 $ payés pour passer le premier. Il ne réduit pas le bonus, fixé par Aave, et n'évite pas la liquidation, qui dépend toujours du health factor."
+        }
+      ],
+      "rendement": "",
+      "rendementLabel": "Qui gagne quoi",
+      "rendementCorps": [
+        {
+          "type": "p",
+          "texte": "Dans la nuit du 4 au 5 décembre, le bitcoin et l'ETH ont perdu environ 16 % en cinq heures. En douze heures, 399,1 M$ de dette ont été remboursés par des liquidateurs sur Aave, un record pour le protocole, d'après LlamaRisk, le cabinet qui le conseille sur ses risques. Les emprunteurs ont payé 21,9 M$ de bonus, soit environ 5,5 % de la dette remboursée. Voici où est allé cet argent :"
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Qui",
+            "Montant reçu",
+            "Part du bonus"
+          ],
+          "lignes": [
+            [
+              "Les liquidateurs",
+              "environ 14,2 M$",
+              "près des deux tiers"
+            ],
+            [
+              "Aave, par ses frais de liquidation",
+              "3,7 M$",
+              "17 %"
+            ],
+            [
+              "Aave, par SVR",
+              "environ 2,6 M$",
+              "12 %"
+            ],
+            [
+              "Chainlink, par SVR",
+              "environ 1,4 M$",
+              "6 %"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "D'après LlamaRisk, du 4 décembre 18 h au 5 décembre 6 h (UTC). Montants de Chainlink et des liquidateurs : calcul CryptoLuciole."
+        },
+        {
+          "type": "p",
+          "texte": "Aave a donc touché 6,3 M$ sur ces liquidations, dont 2,6 M$ grâce à SVR. Deux précisions pour bien lire ces chiffres :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Les 14,2 M$ des liquidateurs ne sont pas un bénéfice net. Ils représentent environ 3,6 % de la dette remboursée, avant ce qu'ils ont pu verser aux block builders hors de SVR. Il faut encore revendre la garantie saisie : cette nuit-là, elle partait environ 2 % sous le prix de l'oracle auprès d'un teneur de marché, et environ 5 % en dessous sur les DEX. De quoi effacer une bonne partie du gain, voire la totalité.",
+            "SVR n'a pas tout capté. Environ 119 M$ de dette ont été liquidés hors enchère, alors que la garantie était bien suivie par un oracle SVR. C'est possible quand un liquidateur agit dans un bloc suivant : le prix est déjà publié, il n'y a plus d'enchère à payer, et SVR ne récupère rien."
+          ]
+        }
+      ],
+      "risqueNiveau": "faible",
+      "risqueSens": "faible",
+      "risques": "Ce niveau mesure le risque que SVR ajoute à Aave, pas celui d'Aave lui-même. Il concerne surtout ceux qui y prêtent leurs cryptos. Si un prix arrive en retard pendant une chute, la liquidation commence en retard ; si la garantie finit par valoir moins que la dette, la différence devient de la bad debt, une dette que plus aucune garantie ne couvre.",
+      "risquesCorps": [
+        {
+          "type": "p",
+          "texte": "Nous le jugeons faible surtout parce que les seuils d'Aave laissent de la marge pour absorber un retard ; la route de secours, elle, couvre une panne de l'enchère. La nuit du 4 au 5 décembre a été un vrai test : moins de 1 $ de bad debt, alors qu'à un moment, sur le principal marché d'Aave, jusqu'à 272 M$ de dette étaient liquidables sans avoir encore été liquidés. Faible ne veut pas dire nul :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Un prix peut arriver en retard. Il passe désormais par un circuit privé, tenu par des acteurs spécialisés. Cette nuit-là, 78 % des prix passés par SVR ont atteint Aave en un bloc au plus. Mais en pleine chute, une mise à jour du prix de l'ETH a échoué, et Aave a gardé l'ancien prix, avec une mise à jour de retard, pendant environ deux minutes. C'est plus que le délai de secours proposé au lancement ; nous n'avons pas pu vérifier le réglage actuel.",
+            "Les deux routes dépendent de Chainlink. Le secours protège d'une panne de l'enchère, pas d'un prix faux. Cette dépendance existait déjà avant SVR."
+          ]
+        },
+        {
+          "type": "avis",
+          "texte": "SVR est une bonne affaire pour Aave : cette nuit-là, il a ajouté 2,6 M$ aux 3,7 M$ de frais de liquidation, soit 70 % de plus. Mais c'est un partage de revenus, pas une protection. Pour l'emprunteur, seul un bonus plus bas réduirait la facture, au risque d'attirer moins de liquidateurs au moment où Aave en a le plus besoin."
+        }
+      ],
+      "badges": [
+        {
+          "label": "ce que SVR ajoute à Aave",
+          "niveau": "faible",
+          "sens": "faible"
+        }
+      ],
+      "importance": "",
+      "importanceCorps": []
+    }
   }
 ];
 
