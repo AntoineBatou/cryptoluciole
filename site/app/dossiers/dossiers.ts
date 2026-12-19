@@ -895,9 +895,9 @@ Cette immunité a toutefois un angle mort. Ce taux est un **taux de rachat**, pa
   },
   {
     slug: "post-quantique",
-    titre: "Après la panique, le chantier : comment Bitcoin et Ethereum préparent leurs nouvelles signatures",
+    titre: "Bitcoin et Ethereum face à l'IA et au quantique : les plans pour protéger les wallets",
     accroche:
-      "Les courbes elliptiques qui protègent les wallets sont peut-être moins solides qu'on le pensait. Quelles signatures pourraient les remplacer, combien elles coûteront, ce que chaque détenteur devra faire, et ce que deviendront les fonds qui ne bougeront pas.",
+      "Les courbes elliptiques qui protègent les wallets sont peut-être moins solides qu'on le pensait. Ce dossier résume tout ce qui s'est passé depuis l'alerte de début décembre, puis explique les plans de Bitcoin et d'Ethereum : les nouvelles signatures, leur coût, ce que chaque détenteur devra faire, et le sort des fonds qui ne bougeront pas.",
     emoji: "🔐",
     vignette: "/vignettes/post-quantique.png",
     date: "2026-12",

@@ -2,7 +2,7 @@
 // NON ajouté à ALL_ISSUES (le mail de bienvenue doit pointer sur le dernier vrai numéro).
 // Envoi : node scripts/send-newsletter.mjs app/emails/announce-post-quantique.ts --test <email>
 export const announcePostQuantique = {
-  subject: "Bitcoin et Ethereum changent de signature : notre nouveau dossier",
+  subject: "Ton wallet face à l'IA et au quantique : ce qui se prépare",
   html: `<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -32,13 +32,13 @@ Nouvelles signatures, coût, calendrier : ce que Bitcoin et Ethereum préparent
   <!-- ============ TITRE ============ -->
   <tr><td style="padding:28px 36px 0 36px;">
       <p style="margin:0; font-size:12px; font-weight:600; color:#94a3b8; letter-spacing:0.6px;">NOUVEAU DOSSIER</p>
-      <h1 style="margin:6px 0 0 0; font-size:28px; font-weight:800; color:#1A2332; line-height:1.25;">Après la panique, le chantier : comment Bitcoin et Ethereum préparent leurs nouvelles signatures</h1>
+      <h1 style="margin:6px 0 0 0; font-size:28px; font-weight:800; color:#1A2332; line-height:1.25;">Bitcoin et Ethereum face à l'IA et au quantique : les plans pour protéger les wallets</h1>
   </td></tr>
 
   <tr><td style="padding:20px 36px 6px 36px; color:#1A2332;">
       <p style="margin:0 0 16px 0; font-size:16px; line-height:1.65;">Bonjour 👋,</p>
       <p style="margin:0 0 16px 0; font-size:16px; line-height:1.65;">Cette semaine, pas de numéro classique : on publie un <strong>dossier complet</strong> sur le sujet de notre dernier numéro.</p>
-      <p style="margin:0 0 16px 0; font-size:16px; line-height:1.65;">Le 7 décembre, on t'expliquait pourquoi les courbes elliptiques, qui protègent les clés de nos wallets, inquiètent. Depuis, les développeurs de Bitcoin ont publié un plan, l'ont remplacé dix jours plus tard, et Ethereum a fait du sujet sa priorité. Le dossier explique ce qui est prévu, sans prérequis en cryptographie.</p>
+      <p style="margin:0 0 16px 0; font-size:16px; line-height:1.65;">Le 7 décembre, on t'expliquait pourquoi les courbes elliptiques, qui protègent les clés de nos wallets, inquiètent. Depuis, les développeurs de Bitcoin ont publié un plan, l'ont remplacé dix jours plus tard, et Ethereum a fait du sujet sa priorité. <strong>Le dossier résume tout ce qui s'est passé</strong>, puis explique ce qui est prévu, sans prérequis en cryptographie.</p>
   </td></tr>
 
   <tr><td style="padding:0 36px 8px 36px;">

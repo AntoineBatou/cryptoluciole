@@ -5,7 +5,7 @@ import type { DossierPartie } from "./dossiers";
 export const POST_QUANTIQUE_PARTIES: DossierPartie[] = [
   {
     id: "introduction",
-    titre: "Après la panique, le chantier : comment Bitcoin et Ethereum préparent leurs nouvelles signatures",
+    titre: "Bitcoin et Ethereum face à l'IA et au quantique : les plans pour protéger les wallets",
     sections: [
       {
         id: "introduction-chapo",
