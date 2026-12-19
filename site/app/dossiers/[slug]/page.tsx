@@ -279,7 +279,8 @@ function Bloc({ bloc, lead }: { bloc: DossierBloc; lead?: boolean }) {
                 <tr key={i} className="border-b border-[color:var(--color-encre)]/12">
                   {ligne.map((cellule, j) => (
                     <td key={j} className="px-3 py-2 align-top text-[color:var(--color-encre)]/85">
-                      <Inline texte={cellule} />
+                      {/* « • a • b » dans une cellule = une ligne par puce. */}
+                      <Multiligne texte={cellule.replaceAll(" • ", "\n• ")} />
                     </td>
                   ))}
                 </tr>
@@ -433,7 +434,7 @@ export default async function DossierPage({ params }: { params: Promise<{ slug: 
   if (!dossier) notFound();
 
   return (
-    <div className="min-h-screen bg-[color:var(--color-papier)]">
+    <div className={`min-h-screen bg-[color:var(--color-papier)] ${dossier.tableauxCadres ? "tableaux-cadres" : ""}`}>
       <ReadingProgress />
       <Nav />
 

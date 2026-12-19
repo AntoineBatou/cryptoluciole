@@ -57,6 +57,7 @@ export type Dossier = {
   date: string; // première publication
   majDate?: string;
   tempsLecture: string;
+  tableauxCadres?: boolean; // tableaux à cadre complet (sinon : filets fins)
   scope?: string[]; // acteurs/protocoles couverts — affichés en tags sur la couverture
   statut: "en-construction" | "publie";
   pdf?: string; // chemin du PDF téléchargeable (dans public/), ex. "/dossiers/dat.pdf"
@@ -65,6 +66,7 @@ export type Dossier = {
 };
 
 import { METRIC_PARTIES } from "./metric-parties";
+import { POST_QUANTIQUE_PARTIES } from "./post-quantique-parties";
 
 export const DOSSIERS: Dossier[] = [
   {
@@ -890,6 +892,20 @@ Cette immunité a toutefois un angle mort. Ce taux est un **taux de rachat**, pa
     scope: ["Metric", "Uniswap", "Pyth", "Carcosa", "Robinhood Chain", "BNB Chain"],
     statut: "publie",
     parties: METRIC_PARTIES,
+  },
+  {
+    slug: "post-quantique",
+    titre: "Après la panique, le chantier : comment Bitcoin et Ethereum préparent leurs nouvelles signatures",
+    accroche:
+      "Les courbes elliptiques qui protègent les wallets sont peut-être moins solides qu'on le pensait. Quelles signatures pourraient les remplacer, combien elles coûteront, ce que chaque détenteur devra faire, et ce que deviendront les fonds qui ne bougeront pas.",
+    emoji: "🔐",
+    vignette: "/vignettes/post-quantique.png",
+    date: "2026-12",
+    tempsLecture: "40 min",
+    tableauxCadres: true,
+    scope: ["Bitcoin", "Ethereum", "Waystone", "Hashcover", "SHRINCS", "leanSPHINCS"],
+    statut: "publie",
+    parties: POST_QUANTIQUE_PARTIES,
   },
 ];
 

@@ -1,4 +1,5 @@
 import { METRIC_FIGS } from "./metric-figures";
+import { POST_QUANTIQUE_SVGS } from "./post-quantique-figures";
 // Figures du dossier — SVG « planches de guide de terrain », palette CryptoLuciole.
 // Rendu net, filets fins, libellés en mono. Aucune dépendance externe.
 
@@ -516,6 +517,8 @@ const FIGS: Record<number, () => React.JSX.Element> = {
 
 export function DossierFigure({ id, cle, titre, legende }: { id: number; cle?: string; titre: string; legende: string }) {
   const Fig = cle ? METRIC_FIGS[cle] : FIGS[id];
+  // Figures livrées en SVG brut (fichiers du dépôt, générés par convert_figures.py).
+  const svg = cle ? POST_QUANTIQUE_SVGS[cle] : undefined;
   return (
     <figure className="print-avoid-break my-2">
       <div className="rounded-sm border border-[color:var(--color-encre)]/12 bg-white px-4 py-6 sm:px-8">
@@ -527,7 +530,11 @@ export function DossierFigure({ id, cle, titre, legende }: { id: number; cle?: s
         </p>
         {/* Sur mobile, la figure garde une largeur lisible et défile plutôt que de rétrécir. */}
         <div className="overflow-x-auto">
-          <div className="min-w-[440px]">{Fig ? <Fig /> : null}</div>
+          {svg ? (
+            <div className="min-w-[440px]" dangerouslySetInnerHTML={{ __html: svg }} />
+          ) : (
+            <div className="min-w-[440px]">{Fig ? <Fig /> : null}</div>
+          )}
         </div>
       </div>
       <figcaption

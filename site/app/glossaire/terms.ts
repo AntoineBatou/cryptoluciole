@@ -712,6 +712,18 @@ export const TERMES: GlossaireTerme[] = [
       "Une signature conçue pour résister aussi aux futurs ordinateurs quantiques. Elle se calcule sur un ordinateur ordinaire : « post-quantique » décrit l'attaque à laquelle elle doit résister, pas la machine qui la produit. Elle remplace les courbes elliptiques par d'autres problèmes mathématiques.",
     numero: 14,
   },
+  {
+    slug: "soft-fork",
+    terme: "Soft fork",
+    definition:
+      "Une mise à jour qui ajoute une règle à Bitcoin sans invalider les anciennes. Les nœuds qui ne se mettent pas à jour continuent d'accepter les blocs : ils ne vérifient simplement pas la nouvelle règle. À l'inverse, un hard fork assouplit ou change les règles : les nœuds qui ne se mettent pas à jour rejettent les nouveaux blocs et se retrouvent sur une chaîne à part.",
+  },
+  {
+    slug: "arbre-de-merkle",
+    terme: "Arbre de Merkle",
+    definition:
+      "Une façon de résumer une liste de données en une seule empreinte. On hache les données deux par deux, puis les résultats deux par deux, jusqu'à n'en garder qu'une. Les données de départ sont les feuilles de l'arbre, la dernière empreinte est sa racine. Pour prouver qu'une feuille fait partie de l'arbre, il suffit de donner les quelques empreintes qui la relient à la racine : c'est son chemin.",
+  },
 ];
 
 // Retrouver un terme par son slug.

@@ -96,6 +96,15 @@ body {
   }
 }
 
+/* Dossiers à tableaux encadrés (champ `tableauxCadres`) : cadre complet, en-tête
+   nuit, première colonne teintée. */
+.tableaux-cadres article table { background: #fff; border: 2px solid #1a2332; }
+.tableaux-cadres article thead tr { background: #1a2332; }
+.tableaux-cadres article th { color: #fff; border: 1px solid #1a2332; padding: 10px 14px; }
+.tableaux-cadres article th strong { color: #fff; }
+.tableaux-cadres article td { border: 1px solid #aab4c0; padding: 10px 14px; }
+.tableaux-cadres article td:first-child { background: #dcf1eb; font-weight: 600; }
+
 /* Pagination « type livre » — lue par Paged.js (génération du PDF) ET par
    l'impression navigateur. En-tête courant (section + n° page) et pied de
    marque, façon rapport. `string(runhead)` = titre de la section en cours,
