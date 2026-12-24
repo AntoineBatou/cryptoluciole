@@ -7105,46 +7105,46 @@ export const issues: Issue[] = [
       {
         "actif": "BTC",
         "nom": "Bitcoin",
-        "prix": "~49 800 $",
-        "var7j": "▲ +9 %",
+        "prix": "~49 700 $",
+        "var7j": "▲ +8 %",
         "sens": "up"
       },
       {
         "actif": "ETH",
         "nom": "Ether",
         "prix": "~1 580 $",
-        "var7j": "▲ +8 %",
+        "var7j": "▲ +6 %",
         "sens": "up"
       },
       {
         "actif": "SOL",
         "nom": "Solana",
-        "prix": "~62 $",
-        "var7j": "▲ +7 %",
+        "prix": "~61 $",
+        "var7j": "▲ +6 %",
         "sens": "up"
       },
       {
         "actif": "HYPE",
         "nom": "Hyperliquid",
         "prix": "~70 $",
-        "var7j": "▲ +6 %",
+        "var7j": "▲ +5 %",
         "sens": "up"
       },
       {
         "actif": "BNB",
         "nom": "",
-        "prix": "~469 $",
-        "var7j": "▲ +6 %",
+        "prix": "~468 $",
+        "var7j": "▲ +5 %",
         "sens": "up"
       }
     ],
     "cours7jLabel": "7 jours",
-    "coursHeure": "17h49",
+    "coursHeure": "18h11",
     "coursAvisCorps": [
       {
         "type": "liste",
         "items": [
-          "Le bitcoin a gagné plus de 4 000 $ en une semaine, sans cause confirmée. La presse évoque des recherches d'Anthropic jugées rassurantes sur la menace quantique, et le peu d'échanges à Noël, qui amplifie les mouvements.",
+          "Le bitcoin a gagné environ 3 700 $ en une semaine, sans cause confirmée. La presse évoque des recherches d'Anthropic jugées rassurantes sur la menace quantique, et le peu d'échanges à Noël, qui amplifie les mouvements.",
           "D'après les prévisions des marchés, la Fed devrait encore relever son taux le 27 janvier : les marchés y voient environ 85 % de chances. Ce taux est à 4-4,25 % depuis la hausse du 9 décembre.",
           "La raison est l'inflation : 3,4 % sur un an en novembre, hors énergie et alimentation, alors que la Fed vise toujours 2 %. Néanmoins, le pétrole a perdu environ 23 % depuis son plus haut de l'année, fin mars : si cette baisse se poursuit, elle pourrait aider l'inflation à ralentir."
         ]
