@@ -309,6 +309,11 @@ for m in re.finditer(r"^- \*\*(.+?)\*\*\s*—\s*`slug:\s*([\w-]+)`\s*\n((?:  .+\
 jeu_b = {b["k"]: b["t"] for b in parse(fin_md.split("## ✉️")[1].split("## 📌")[0], "À toi de jouer")}
 err = parse(fin_md.split("## 📌")[1], "Erratum") if "## 📌" in fin_md else []
 
+# LE POINT (facultatif, n° 15) : chronologie en tableau, après ÇA BRILLE
+CH = parse(body_of((D / "chronologie.md").read_text()), "LE POINT") if (D / "chronologie.md").exists() else []
+CH_TITRE = next((b["t"] for b in CH if b["k"] == "titre"), "")
+CH = [b for b in CH if b["k"] != "titre"]
+
 # ---------- SITE : objet Issue ----------
 def cb_title(): return next(b["t"] for b in cb if b["k"] == "titre")
 def cb_text(): return next(b["t"] for b in cb if b["k"] == "texte")
@@ -335,6 +340,9 @@ if HAS_SL:
         **({"badges": CFG["risqueBadges"]} if CFG.get("risqueBadges") else {}),
         "importance": to_txt(imp[0]["t"]) if imp else "", "importanceCorps": site_els(imp[1:]),
     }
+if CH:
+    issue["point"] = {"titre": to_txt(CH_TITRE),
+                      "corps": site_els([b for b in CH if b["k"] != "source"]) + [{"type": "p", "texte": "Sources : " + to_txt(b["t"])} for b in CH if b["k"] == "source"]}
 for a in actus:
     bl = a["blocks"]
     av = [b for b in bl if b["k"] == "avis"]
@@ -481,6 +489,14 @@ h.append(f"""  <tr><td style="padding:24px 36px 0 36px;">
     </table>
     <div style="height:18px;"></div>
     {mail_els(after)}
+  </td></tr>
+""" + HR)
+# LE POINT (facultatif)
+if CH:
+    h.append(f"""  <tr><td style="padding:24px 36px 0 36px; color:#1A2332;">
+    {sec_pill('📅 LE POINT')}
+    <p style="margin:14px 0 16px 0; font-size:20px; font-weight:800; color:#1A2332;">{to_html(CH_TITRE)}</p>
+    {mail_els(CH)}
   </td></tr>
 """ + HR)
 # DÉFINITIONS

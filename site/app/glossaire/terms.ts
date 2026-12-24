@@ -724,6 +724,27 @@ export const TERMES: GlossaireTerme[] = [
     definition:
       "Une façon de résumer une liste de données en une seule empreinte. On hache les données deux par deux, puis les résultats deux par deux, jusqu'à n'en garder qu'une. Les données de départ sont les feuilles de l'arbre, la dernière empreinte est sa racine. Pour prouver qu'une feuille fait partie de l'arbre, il suffit de donner les quelques empreintes qui la relient à la racine : c'est son chemin.",
   },
+  {
+    slug: "curateur",
+    terme: "Curateur",
+    definition:
+      "Celui qui décide dans quels marchés un vault peut prêter, et jusqu'à quel montant pour chacun. Dans ces limites, un allocateur déplace l'argent d'un marché à l'autre. En déposant dans un vault, tu ne choisis plus les marchés toi-même : c'est au curateur que tu fais confiance.",
+    numero: 15,
+  },
+  {
+    slug: "timelock",
+    terme: "Timelock",
+    definition:
+      "Un délai imposé par le smart contract entre le moment où un changement est inscrit sur la blockchain et celui où il s'applique. Il laisse le temps de retirer son argent, à condition qu'il en reste assez de disponible dans le pool.",
+    numero: 15,
+  },
+  {
+    slug: "nonce",
+    terme: "Nonce (signature)",
+    definition:
+      "Un nombre secret, tiré au hasard et utilisé une seule fois, qui protège la clé privée à chaque signature. S'il est en partie prévisible, chaque signature laisse échapper un peu d'information sur la clé. À ne pas confondre avec le nonce d'un compte Ethereum, qui compte simplement ses transactions.",
+    numero: 15,
+  },
 ];
 
 // Retrouver un terme par son slug.

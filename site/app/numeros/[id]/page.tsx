@@ -445,6 +445,15 @@ export default async function NumeroPage({
           </section>
         )}
 
+        {/* LE POINT (optionnel) */}
+        {n.point && (
+          <section className="mb-12">
+            <Pill tone="teal">📅 Le point</Pill>
+            <h2 className="mb-4 mt-4 text-xl font-extrabold text-nuit">{n.point.titre}</h2>
+            <CorpsBlocks corps={n.point.corps} />
+          </section>
+        )}
+
         {/* DÉFINITIONS */}
         <section className="mb-12">
           <Pill tone="or">📖 Définitions</Pill>

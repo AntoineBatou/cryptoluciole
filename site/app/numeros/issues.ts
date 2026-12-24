@@ -55,6 +55,8 @@ export type Issue = {
     risquesCorps?: NotionEl[];
     importanceCorps?: NotionEl[];
   };
+  // point (#15+) : « LE POINT », un état des lieux en tableau après ÇA BRILLE, optionnel.
+  point?: { titre: string; corps: NotionEl[] };
   // varRef / sensRef : 2e colonne de variation, optionnelle — utilisée quand l'écart
   // entre deux numéros dépasse ~2 semaines (ex. #4 : « depuis le #3 »). Libellé = coursRefLabel.
   cours: { actif: string; nom?: string; prix: string; var7j: string; sens: "up" | "down" | "flat"; varRef?: string; sensRef?: "up" | "down" | "flat" }[];
@@ -6837,6 +6839,515 @@ export const issues: Issue[] = [
           "label": "ce que SVR ajoute à Aave",
           "niveau": "faible",
           "sens": "faible"
+        }
+      ],
+      "importance": "",
+      "importanceCorps": []
+    }
+  },
+  // ===== Numéro 15 (généré par drafts/build_issue.py depuis drafts/issue-15/) =====
+
+  {
+    "id": "15",
+    "numero": 15,
+    "vignette": "/vignettes/morpho.jpg",
+    "date": "Jeudi 24 décembre 2026",
+    "titre": "Un avis de la SEC sur les pools de lending",
+    "excerpt": "Ce que dit la SEC sur les pools de lending, et pourquoi ni Aave ni Morpho ne remplissent sa condition ; la faille Ledger et ce qu'il faut faire ; les paris sur la guerre et la mort ; quatre innovations DeFi de 2026 ; l'USDS et ses deux gros détenteurs.",
+    "notion": {
+      "titre": "Un avis de la SEC sur les pools de lending",
+      "corps": [
+        {
+          "type": "p",
+          "texte": "Le 16 décembre, la SEC, le régulateur américain des marchés financiers, a publié un avis sur les pools de lending. La question : y déposer des actifs, est-ce une vente de titres financiers ? Si oui, l'opération devrait être enregistrée auprès de la SEC."
+        },
+        {
+          "type": "p",
+          "texte": "L'avis répond que non pour les pools ouverts à tous, à une condition : personne ne doit pouvoir peser de façon importante sur le rendement. Il n'y a alors rien à enregistrer, ni pour ceux qui proposent ou administrent le pool, ni pour les déposants, ni pour les emprunteurs."
+        },
+        {
+          "type": "p",
+          "texte": "L'avis n'a pas de force juridique et ne porte que sur le droit américain. Il ne cite aucun protocole, mais si on applique son critère à la lettre, ni Aave ni Morpho, deux des principaux protocoles de lending, ne remplissent la condition."
+        },
+        {
+          "type": "st",
+          "texte": "Avant tout, rappelons comment est déterminé le rendement sur ce type de pool (Aave, Morpho, etc.)"
+        },
+        {
+          "type": "p",
+          "texte": "Dans un pool de lending, ton rendement vient des intérêts que paient les emprunteurs. Il dépend donc directement de la quantité empruntée. Plus les fonds déposés sont empruntés, plus le taux augmente : cela décourage les nouveaux emprunts et encourage les remboursements. Sur Aave et Morpho, l'objectif est d'environ 90 % de fonds empruntés pour l'USDC : les 10 % restants sont disponibles pour les retraits et pour de nouveaux emprunts."
+        },
+        {
+          "type": "p",
+          "texte": "Prenons l'USDC sur Aave (V3, Ethereum). Voici ce que paient les emprunteurs, au 24/12 :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Jusqu'à 90 % empruntés : taux = 1 % + 3,7 % × (part empruntée ÷ 90 %). À 45 % empruntés, cela donne 2,85 %, et 4,7 % à 90 %.",
+            "Au-delà de 90 % : le taux prend 1 point de plus à chaque point emprunté. À 95 % empruntés, il atteint 9,7 %."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/numeros/15/taux-aave-usdc.png",
+          "legende": "Taux payé par les emprunteurs d'USDC sur Aave V3 (Ethereum), selon la part des fonds empruntée. Réglages lus dans le contrat le 24/12."
+        },
+        {
+          "type": "p",
+          "texte": "Cette formule fait partie des règles écrites dans le code du protocole, avec des réglages propres à chaque pool. D'autres fixent les garanties acceptées, le montant qu'on peut emprunter avec chacune, et les frais, c'est-à-dire la part des intérêts que le pool garde. Selon le pool, ces règles peuvent être figées, ou quelqu'un peut les modifier après ton dépôt. C'est ce pouvoir que la SEC examine."
+        },
+        {
+          "type": "st",
+          "texte": "Que veut dire « peser de façon importante sur le rendement » ?"
+        },
+        {
+          "type": "p",
+          "texte": "L'avis ne donne pas de définition, mais il cite cinq exemples de pouvoirs. Si quelqu'un peut en exercer un, directement ou indirectement, le pool ne remplit pas la condition, même si ce pouvoir ne sert jamais :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Régler le taux. Quelqu'un peut modifier la formule : les emprunteurs paient alors plus ou moins, et ton rendement change avec.",
+            "Choisir les actifs acceptés. Quelqu'un peut modifier la liste des garanties acceptées.",
+            "Changer le LTV. Quelqu'un peut le modifier.",
+            "Modifier les frais. Quelqu'un peut les augmenter ou les réduire (reserve factor sur Aave). Plus les frais montent, moins tu gagnes.",
+            "Déplacer les fonds vers un autre pool. Quelqu'un peut prêter ton argent ailleurs, à un autre taux et avec un autre risque."
+          ]
+        },
+        {
+          "type": "def",
+          "terme": "LTV (loan-to-value)",
+          "slug": "ltv",
+          "texte": "La dette rapportée à la valeur de la garantie : emprunter 60 $ contre 100 $ de garantie donne un LTV de 60 %. Au-delà d'un seuil fixé pour chaque garantie, celle-ci peut être vendue pour rembourser la dette."
+        },
+        {
+          "type": "p",
+          "texte": "Prenons les frais. Tu déposes 10 000 USDC dans un pool où 90 % des dépôts sont empruntés, à 5 % par an, et sans frais. Sur un an, tu touches 450 $ (10 000 × 90 % × 5 %). Si les responsables du pool fixent les frais à 20 % des intérêts, il te reste 360 $ (450 − 90). Les emprunteurs paient toujours autant."
+        },
+        {
+          "type": "p",
+          "texte": "Ton rendement peut aussi baisser sans que personne ne décide rien. Des emprunteurs remboursent, ou de nouveaux déposants ajoutent des fonds : la part empruntée passe de 90 à 80 %, et le taux suit la formule, de 5 à 4,5 % par exemple. Tu touches là aussi 360 $ (10 000 × 80 % × 4,5 %)."
+        },
+        {
+          "type": "p",
+          "texte": "Tu perds 90 $ dans les deux cas, mais le critère de l'avis ne concerne que le premier : quelqu'un a le pouvoir de changer ton rendement."
+        },
+        {
+          "type": "p",
+          "texte": "L'avis semble poser plus de questions qu'il ne donne de réponses :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "À partir de quel effet est-ce « important » ? L'avis ne fixe aucun seuil : un petit changement de frais compte-t-il autant qu'un gros ?",
+            "Et si c'est une DAO qui a le pouvoir de décider d'une modification ? L'avis vise ceux qui proposent ou administrent le pool, et « toute autre personne ». Il ne dit pas si un vote de gouvernance, réparti entre de nombreux votants, compte aussi, et les avocats qui l'ont commenté ne sont pas d'accord entre eux.",
+            "Que devient un pool où quelqu'un a un de ces pouvoirs ? L'avis ne donne aucune conséquence.",
+            "Et les titres financiers tokenisés, sont-ils soumis à d'autres règles ? Les pools qui en prêtent, ou qui les acceptent en garantie, sont exclus de l'avis."
+          ]
+        },
+        {
+          "type": "st",
+          "texte": "Qui détient ces pouvoirs sur Aave et Morpho ?"
+        },
+        {
+          "type": "p",
+          "texte": "Voici ce que donnent ces cinq exemples sur Aave et Morpho. Ce rapprochement est le nôtre, pas celui de la SEC."
+        },
+        {
+          "type": "p",
+          "texte": "Sur Aave, les réglages d'un pool peuvent changer après ton dépôt. La DAO, c'est-à-dire la gouvernance du protocole, les modifie par un vote. Des comités restreints peuvent aussi en changer certains sans vote."
+        },
+        {
+          "type": "p",
+          "texte": "Sur Morpho, tu peux prêter de deux façons :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Dans un marché : tu prêtes un seul actif, contre une seule garantie. Les règles sont figées à la création, sauf les frais, que la gouvernance de Morpho peut activer.",
+            "Dans un vault : ton dépôt est réparti entre plusieurs de ces marchés, sélectionnés par un curateur."
+          ]
+        },
+        {
+          "type": "def",
+          "terme": "Curateur",
+          "slug": "curateur",
+          "texte": "Celui qui décide dans quels marchés un vault peut prêter, et jusqu'à quel montant pour chacun. Dans ces limites, un allocateur (allocator) déplace l'argent d'un marché à l'autre."
+        },
+        {
+          "type": "tableau",
+          "entetes": [
+            "Pouvoir",
+            "Aave",
+            "Marché Morpho",
+            "Vault Morpho"
+          ],
+          "lignes": [
+            [
+              "Régler le taux",
+              "La DAO ou un comité",
+              "Personne : la formule est figée",
+              "Personne directement, mais l'allocateur peut changer de marché"
+            ],
+            [
+              "Choisir les actifs acceptés",
+              "La DAO, ou un comité (V4)",
+              "Personne",
+              "Le curateur, en choisissant les marchés"
+            ],
+            [
+              "Changer le LTV",
+              "La DAO ou un comité",
+              "Personne",
+              "Le curateur, en choisissant les marchés"
+            ],
+            [
+              "Modifier les frais",
+              "La DAO, ou un comité (V4)",
+              "La gouvernance de Morpho : 0 % aujourd'hui, 25 % au maximum",
+              "Le curateur ou le propriétaire du vault"
+            ],
+            [
+              "Déplacer les fonds",
+              "Personne aujourd'hui, mais la DAO, ou un comité (V4), peut l'autoriser",
+              "Personne",
+              "L'allocateur"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "Aave : USDC sur Ethereum, au 22/12. V4 est la version la plus récente d'Aave."
+        },
+        {
+          "type": "p",
+          "texte": "À la lettre, aucun des trois ne remplit la condition, car un seul de ces pouvoirs suffit pour en sortir. Sur Aave, la DAO ou un comité peut modifier presque tous les réglages. Dans un vault Morpho, le curateur choisit les marchés. Un marché Morpho s'en rapproche le plus, puisque tout y est figé sauf les frais, mais la gouvernance peut les activer."
+        },
+        {
+          "type": "p",
+          "texte": "Même constat sur Fluid, où la gouvernance garde la main sur les réglages, et sur Euler, sauf pour les vaults dont le créateur a renoncé à ses pouvoirs."
+        },
+        {
+          "type": "p",
+          "texte": "Les réactions les plus enthousiastes viennent de ceux qui y ont intérêt. Le fonds a16z parle d'une « immense victoire » pour la crypto, et Morpho d'un « pas de géant » pour le lending aux États-Unis. Or Morpho a tout à gagner à être vu comme conforme, et a16z est l'un de ses investisseurs. À l'inverse, l'avocat Yuriy Brisov estime que peu de pools existants remplissent la condition."
+        },
+        {
+          "type": "avis",
+          "texte": "cet avis ressemble à une exemption, mais à la lettre, ni Aave ni Morpho n'en profitent tels quels. Il faudrait un pool que personne ne peut modifier, donc que personne ne peut non plus adapter si une garantie s'effondre. Pour tous les autres, la SEC ne dit pas ce qu'ils risquent. L'avis a tout de même une utilité : il montre aux développeurs comment construire un pool qui échappe aux règles des titres financiers. Mais sans force juridique, c'est un signal, pas une protection."
+        }
+      ]
+    },
+    "actus": [
+      {
+        "titre": "Faille Ledger : si tu es concerné, la mise à jour ne suffit pas",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Le 11 décembre, Ledger a alerté ses utilisateurs sur une faille qui touche surtout les adresses Bitcoin Taproot, celles qui commencent par bc1p. Pour chaque signature, le Ledger tire un nombre secret au hasard, qui protège ta clé privée. Or ce tirage était en partie prévisible. Avec une cinquantaine de signatures faites depuis la même adresse, un attaquant peut retrouver la clé privée, sans jamais toucher à ton Ledger."
+          },
+          {
+            "type": "p",
+            "texte": "Galaxy Research a repéré 25 retraits suspects, pour un total de 5,67 BTC (environ 280 000 $)."
+          },
+          {
+            "type": "st",
+            "texte": "Es-tu concerné ?"
+          },
+          {
+            "type": "liste",
+            "items": [
+              "Oui, si tu as envoyé des bitcoins depuis une adresse bc1p avec une application Bitcoin antérieure à la version 2.6.0 (2.2.10 sur Nano S).",
+              "Oui aussi, si tu utilises l'application Ledger de Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi ou Solar.",
+              "Non pour tes bitcoins, si tu n'utilises que des adresses bc1q ou, d'après Bitcoin News, si ton adresse bc1p a seulement reçu des bitcoins."
+            ]
+          },
+          {
+            "type": "st",
+            "texte": "Que faire ?"
+          },
+          {
+            "type": "liste",
+            "items": [
+              "Mets à jour ton Ledger et l'application concernée.",
+              "Puis déplace tes fonds dès aujourd'hui. Ledger recommande de créer une nouvelle phrase de 24 mots ou, pour le bitcoin, d'utiliser au minimum un autre compte ou une adresse bc1q. L'adresse suivante du même compte Taproot ne suffit pas.",
+              "Si tu as des Ordinals ou des Runes, transfère-les en premier, avec un wallet qui les prend en charge."
+            ]
+          }
+        ],
+        "avis": "un hardware wallet garde ta clé hors ligne, mais les signatures qu'il produit restent publiques pour toujours. La mise à jour protège les prochaines, pas celles qui sont déjà sur la blockchain.",
+        "source": "Ledger · Galaxy Research, via Bitcoin News et BigGo"
+      },
+      {
+        "titre": "Le Congrès américain vote l'interdiction des paris sur la guerre et la mort",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Le 21 décembre, la Chambre des représentants a adopté le DEATH BETS Act, un mois après le Sénat. Il ne manque plus que la signature de Donald Trump. Les marchés de prédiction enregistrés auprès de la CFTC, le régulateur américain des produits dérivés, ne pourraient plus proposer :"
+          },
+          {
+            "type": "liste",
+            "items": [
+              "un pari qui mentionne la guerre, le terrorisme, un assassinat ou une opération de l'armée américaine ;",
+              "un pari dont l'issue dépend surtout de la mort d'une personne."
+            ]
+          },
+          {
+            "type": "p",
+            "texte": "Une règle de la CFTC écartait déjà les paris sur la guerre, le terrorisme et l'assassinat. Mais début décembre, le régulateur a adopté une version plus souple, pas encore en vigueur, pour pouvoir décider au cas par cas. La loi lui retire ce choix."
+          }
+        ],
+        "avis": "cette loi risque surtout de déplacer ces paris. Kalshi, enregistré aux États-Unis, la soutient, mais ça ne lui coûte pas grand-chose : la plateforme affirme déjà les interdire. La version internationale de Polymarket, elle, n'est pas enregistrée auprès de la CFTC : elle n'est donc pas visée, et propose encore des paris sur des conflits.",
+        "source": "Texte de la loi (S. 4035) · StockAnalysis · Cointelegraph · Engadget"
+      }
+    ],
+    "cours": [
+      {
+        "actif": "BTC",
+        "nom": "Bitcoin",
+        "prix": "~49 800 $",
+        "var7j": "▲ +9 %",
+        "sens": "up"
+      },
+      {
+        "actif": "ETH",
+        "nom": "Ether",
+        "prix": "~1 580 $",
+        "var7j": "▲ +8 %",
+        "sens": "up"
+      },
+      {
+        "actif": "SOL",
+        "nom": "Solana",
+        "prix": "~62 $",
+        "var7j": "▲ +7 %",
+        "sens": "up"
+      },
+      {
+        "actif": "HYPE",
+        "nom": "Hyperliquid",
+        "prix": "~70 $",
+        "var7j": "▲ +6 %",
+        "sens": "up"
+      },
+      {
+        "actif": "BNB",
+        "nom": "",
+        "prix": "~469 $",
+        "var7j": "▲ +6 %",
+        "sens": "up"
+      }
+    ],
+    "cours7jLabel": "7 jours",
+    "coursHeure": "17h49",
+    "coursAvisCorps": [
+      {
+        "type": "liste",
+        "items": [
+          "Le bitcoin a gagné plus de 4 000 $ en une semaine, sans cause confirmée. La presse évoque des recherches d'Anthropic jugées rassurantes sur la menace quantique, et le peu d'échanges à Noël, qui amplifie les mouvements.",
+          "D'après les prévisions des marchés, la Fed devrait encore relever son taux le 27 janvier : les marchés y voient environ 85 % de chances. Ce taux est à 4-4,25 % depuis la hausse du 9 décembre.",
+          "La raison est l'inflation : 3,4 % sur un an en novembre, hors énergie et alimentation, alors que la Fed vise toujours 2 %. Néanmoins, le pétrole a perdu environ 23 % depuis son plus haut de l'année, fin mars : si cette baisse se poursuit, elle pourrait aider l'inflation à ralentir."
+        ]
+      },
+      {
+        "type": "avis",
+        "texte": "la hausse des taux de janvier est déjà en grande partie dans les prix. C'est la suite qui comptera : Goldman Sachs n'attend plus de hausse après janvier, UBS en prévoit une autre en mars."
+      }
+    ],
+    "data": {
+      "titre": "Le nombre d'USDS en circulation remonte, mais deux portefeuilles en détiennent plus d'un quart",
+      "texte": "Notre numéro 13 revenait sur l'USDS, le stablecoin de Sky : son prix était resté proche de 1 $, mais la quantité en circulation était passée de 6,9 à 3,1 Md$ entre la mi-octobre et fin novembre. Elle est remontée à 4,5 Md$. Sur ces 1,4 Md$ de hausse, l'équivalent de 1,2 Md$ vient de deux portefeuilles, dont on ne connaît pas les propriétaires. Ils détiennent ensemble 27 % des USDS.",
+      "corps": [
+        {
+          "type": "image",
+          "src": "/numeros/15/usds-remontee.png",
+          "legende": "USDS en circulation depuis le 1er octobre, d'après DeFiLlama. En doré, les échanges des deux portefeuilles."
+        },
+        {
+          "type": "avis",
+          "texte": "cette remontée ne prouve pas que la confiance est revenue, seulement que deux gros détenteurs sont arrivés. S'ils repartent, la quantité d'USDS en circulation peut rechuter aussi vite."
+        },
+        {
+          "type": "p",
+          "texte": "Sources : DeFiLlama · lecture de la blockchain Ethereum (24/12)"
+        }
+      ]
+    },
+    "jeu": {
+      "cta": "À la lettre, ni Aave ni Morpho ne remplissent la condition de la SEC, car certaines règles peuvent encore changer. Réponds directement à ce mail avec A ou B, et dis-moi pourquoi : je lis tout, et je réponds.",
+      "question": "Pour prêter tes USDC, tu préfères :",
+      "a": "un pool que personne ne peut modifier, même si une garantie s'effondre",
+      "b": "un pool que quelqu'un peut adapter en cas de problème, mais dont il peut aussi changer les règles"
+    },
+    "definitions": [
+      {
+        "terme": "Curateur",
+        "def": "Celui qui décide dans quels marchés un vault peut prêter, et jusqu'à quel montant pour chacun. Quand tu déposes dans ce vault, c'est donc à lui que tu fais confiance. Voir ON ÉCLAIRE.",
+        "slug": "curateur"
+      },
+      {
+        "terme": "Nonce (signature)",
+        "def": "Un nombre secret, tiré au hasard et utilisé une seule fois, qui protège la clé privée à chaque signature. S'il est en partie prévisible, chaque signature révèle un peu d'information sur la clé. C'est la cause de la faille Ledger. Voir DANS LE FAISCEAU.",
+        "slug": "nonce"
+      }
+    ],
+    "protocole": {
+      "nom": "4 innovations DeFi",
+      "slug": "",
+      "bref": "Quatre protocoles ont changé cette année une chose précise dans la DeFi : la façon de séparer les risques, de fixer un taux, d'utiliser ses cryptos en garantie et de calculer un prix.",
+      "etapes": [],
+      "etapesCorps": [
+        {
+          "type": "st",
+          "texte": "Aave V4 : séparer les risques sans séparer l'argent"
+        },
+        {
+          "type": "p",
+          "texte": "Sur Aave V3, toutes les garanties d'un marché partagent le même grand pool. Ajouter un actif risqué augmente donc le risque de tous les déposants, et tous les emprunteurs paient le même taux, que leur garantie soit solide ou non. Aave pouvait ouvrir un marché à part, mais il fallait alors y attirer de nouveaux dépôts."
+        },
+        {
+          "type": "p",
+          "texte": "Aave V4, lancé en mars, garde une réserve d'argent commune, le Hub, mais crée des marchés séparés, les Spokes, chacun avec ses garanties, ses règles et un plafond d'emprunt. Tu déposes et tu empruntes dans un Spoke, mais l'argent est conservé dans le Hub."
+        },
+        {
+          "type": "p",
+          "texte": "Imagine un Hub de 100 M$ d'USDC : un Spoke prudent pourrait en emprunter jusqu'à 80 M$, un nouveau Spoke plus risqué seulement 10 M$."
+        },
+        {
+          "type": "image",
+          "src": "/numeros/15/loupe-aave-v4.png",
+          "legende": "Exemple avec trois Spokes : plus un marché est risqué, plus son plafond est bas."
+        },
+        {
+          "type": "p",
+          "texte": "Deux choses changent :"
+        },
+        {
+          "type": "liste",
+          "items": [
+            "Un nouveau marché ne part plus de zéro. Il peut prêter l'argent de la réserve dès son ouverture, dans la limite de son plafond. Aave peut donc accepter une nouvelle garantie sans y exposer toute la réserve.",
+            "Chacun paie selon sa garantie. Par exemple, si le taux de base est de 5 %, tu paies 5 % avec de l'ETH en garantie, mais 6,5 % avec un actif plus risqué. Avant, celui qui apportait une bonne garantie payait aussi pour le risque des autres."
+          ]
+        },
+        {
+          "type": "p",
+          "texte": "La limite : le plafond limite la perte possible, il ne l'annule pas. Si un marché risqué laisse une dette impayée, elle peut encore retomber sur les déposants de la réserve commune. Et comme tout l'argent passe par cette réserve, une faille à cet endroit toucherait tout le monde, rappelle Sherlock, qui a audité le code."
+        },
+        {
+          "type": "st",
+          "texte": "Morpho Midnight : prêter et emprunter à taux fixe"
+        },
+        {
+          "type": "p",
+          "texte": "Sur Aave ou Morpho Blue, une formule fait varier le taux en permanence. Midnight, lancé en juillet, permet de prêter ou d'emprunter à un taux fixe, jusqu'à une date connue d'avance. Ici, pas de formule : prêteurs et emprunteurs publient des offres, et le taux est fixé quand ils se mettent d'accord."
+        },
+        {
+          "type": "image",
+          "src": "/numeros/15/loupe-midnight.png",
+          "legende": "Tu prêtes 98 USDC, tu en reçois 100 six mois plus tard : environ 4,1 % par an"
+        },
+        {
+          "type": "p",
+          "texte": "L'autre nouveauté se voit moins : une offre ne bloque pas l'argent. Sur d'anciens protocoles à taux fixe, comme Notional, l'argent attendait un emprunteur sans rien rapporter, et les prêteurs sont partis, selon l'analyste aixbt. Ici, un vault Morpho peut proposer les mêmes fonds sur des centaines de marchés à la fois. En attendant, ils continuent de rapporter le taux variable. Cette possibilité est toute récente : elle date de la mi-décembre."
+        },
+        {
+          "type": "p",
+          "texte": "La limite : pour récupérer ton argent avant la date prévue, tu dois trouver quelqu'un qui rachète ton prêt, parfois moins cher. Au bout de trois mois, si les taux sont montés à 6 %, tes 98 USDC prêtés se revendent environ 98,50 USDC, contre 99 si les taux n'avaient pas bougé. Et si la garantie d'un emprunteur s'effondre, les prêteurs peuvent perdre une partie de leur argent. On détaille tout dans notre numéro 10."
+        },
+        {
+          "type": "st",
+          "texte": "Hyperliquid : tout ton compte sert de garantie"
+        },
+        {
+          "type": "p",
+          "texte": "Avant, pour trader en dollars sans vendre tes bitcoins, tu devais les déposer dans un protocole de lending, emprunter des USDC, puis les envoyer sur Hyperliquid. Avec le portfolio margin, tes cryptos garantissent directement tes trades, dans un seul compte : si tu manques d'USDC pour trader, le compte les emprunte automatiquement."
+        },
+        {
+          "type": "image",
+          "src": "/numeros/15/loupe-hyperliquid.png",
+          "legende": "Le lending est intégré à la plateforme : les USDC viennent d'autres utilisateurs, qui touchent des intérêts."
+        },
+        {
+          "type": "p",
+          "texte": "Avec 20 000 $ de BTC, tu peux emprunter jusqu'à 10 000 USDC (50 %) sans rien vendre. Pour un emprunt simple, sans trade ouvert, une partie de ta garantie est vendue si ta dette dépasse 75 % de sa valeur : ici, si tes BTC ne valent plus que 13 300 $ environ, soit une baisse d'un tiers. Et les USDC que tu n'utilises pas rapportent des intérêts."
+        },
+        {
+          "type": "p",
+          "texte": "Surtout, les gains d'un côté compensent les pertes de l'autre. Imagine que tu détiens 1 BTC et que tu ouvres un pari à la baisse sur 1 BTC. Si le bitcoin prend 5 000 $, ton pari perd 5 000 $, mais ton bitcoin les gagne : ton compte n'a presque pas bougé. Avant, le pari était garanti à part, en USDC, et pouvait être liquidé alors que tu n'avais rien perdu au total. Des traders utilisent cette combinaison pour toucher le funding, les intérêts que les parieurs à la hausse versent souvent aux parieurs à la baisse."
+        },
+        {
+          "type": "p",
+          "texte": "La limite : le BTC déposé est en fait de l'UBTC, un jeton émis par le pont Unit, dont tu dépends aussi. Et si tes bitcoins baissent pendant que tes trades perdent, c'est tout le compte qui risque la liquidation. Il faut aussi avoir plus de 10 000 $ sur son compte ou un gros volume d'échanges."
+        },
+        {
+          "type": "st",
+          "texte": "Metric : un pool qui suit le prix du marché"
+        },
+        {
+          "type": "p",
+          "texte": "Un pool classique, comme ceux d'Uniswap, calcule son prix à partir de ses réserves. Quand l'ETH monte ailleurs, il le vend encore à l'ancien prix : des arbitragistes en profitent, et ce sont les déposants qui perdent. Un pool Metric ne calcule pas son prix : il reçoit celui du marché par un oracle, puis ajoute une petite marge qui rémunère les déposants."
+        },
+        {
+          "type": "image",
+          "src": "/numeros/15/loupe-metric.png",
+          "legende": "Exemple avec 1 ETH, qui vient de passer de 1 500 à 1 530 $."
+        },
+        {
+          "type": "p",
+          "texte": "Pour le déposant, c'est aussi plus simple. Sur Uniswap V3, tu choisis une fourchette de prix, et si le marché en sort, ton argent ne rapporte plus rien tant que tu ne l'as pas déplacé. Sur Metric, les dépôts suivent le prix tout seuls."
+        },
+        {
+          "type": "p",
+          "texte": "Tout l'argent déposé sert près du prix actuel, il en faut donc peu : 2,2 Md$ échangés en sept jours avec 36 M$ déposés."
+        },
+        {
+          "type": "p",
+          "texte": "La limite : tout dépend de la qualité de ce prix. S'il est un peu en retard, des traders plus rapides en profitent encore, comme on l'a vu dans notre dossier sur Metric : sur une semaine fin octobre, les 22 plus grands pools avaient reperdu environ 60 % de la marge gagnée. Et le protocole reste concentré : fin octobre, deux gestionnaires de pools faisaient environ 90 % des échanges, d'après Castle Labs."
+        }
+      ],
+      "rendement": "",
+      "rendementLabel": "Qui te paie",
+      "rendementCorps": [
+        {
+          "type": "tableau",
+          "entetes": [
+            "Innovation",
+            "Qui te paie si tu déposes"
+          ],
+          "lignes": [
+            [
+              "Aave V4",
+              "Les emprunteurs, à taux variable"
+            ],
+            [
+              "Midnight",
+              "Un emprunteur, à taux fixe"
+            ],
+            [
+              "Hyperliquid",
+              "Les traders qui empruntent tes USDC (environ 3 % par an au 24 décembre)"
+            ],
+            [
+              "Metric",
+              "Les traders, par la marge ajoutée au prix"
+            ]
+          ]
+        }
+      ],
+      "risqueNiveau": "moyen",
+      "risqueSens": "moyen",
+      "risques": "Ces quatre innovations sont jeunes, leur code a donc été peu éprouvé. Nous classons Metric en risque élevé : c'est la plus récente, et son prix dépend entièrement d'un oracle.",
+      "risquesCorps": [],
+      "badges": [
+        {
+          "label": "Aave V4, Midnight, Hyperliquid",
+          "niveau": "moyen",
+          "sens": "moyen"
+        },
+        {
+          "label": "Metric",
+          "niveau": "élevé",
+          "sens": "eleve"
         }
       ],
       "importance": "",

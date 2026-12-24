@@ -1,0 +1,41 @@
+{
+ "date": "Jeudi 24 décembre 2026",
+ "titre": "Un avis de la SEC sur les pools de lending",
+ "subject": "CryptoLuciole #15 — Un avis de la SEC sur les pools de lending",
+ "vignette": "/vignettes/morpho.jpg",
+ "excerpt": "Ce que dit la SEC sur les pools de lending, et pourquoi ni Aave ni Morpho ne remplissent sa condition ; la faille Ledger et ce qu'il faut faire ; les paris sur la guerre et la mort ; quatre innovations DeFi de 2026 ; l'USDS et ses deux gros détenteurs.",
+ "intro": "La SEC vient de publier un avis sur les pools de lending : on regarde ce qu'il change vraiment pour Aave et Morpho. Et pour finir l'année, on revient sur quatre innovations DeFi qui nous ont marqués. Joyeux Noël et bonnes fêtes à toutes et à tous !",
+ "menu": [
+  "🔦 **On éclaire** — l'avis de la SEC sur les pools de lending",
+  "✨ **Dans le faisceau** — la faille Ledger, et les paris sur la guerre et la mort",
+  "🔍 **Sous la loupe** — quatre innovations DeFi qui nous ont marqués en 2026",
+  "📊 **Les repères** — le bitcoin remonte, la Fed devrait encore relever ses taux",
+  "💡 **Ça brille** — l'offre d'USDS remonte grâce à deux portefeuilles",
+  "✉️ **À toi de jouer** — un pool figé ou un pool qu'on peut adapter ?"
+ ],
+ "notionTitreTexte": "Un avis de la SEC sur les pools de lending",
+ "notionTitreHtml": "Un avis de la SEC sur les <em style=\"color:#28B092; font-style:normal;\">pools de lending</em>",
+ "onEclaireAvis": "dernier",
+ "loupeNom": "4 innovations DeFi",
+ "loupeSlug": "",
+ "loupeSousTitre": "qui nous ont marqués en 2026",
+ "rendementLabel": "Qui te paie",
+ "risqueNiveau": "moyen",
+ "risqueSens": "moyen",
+ "risqueBadges": [
+  {
+   "label": "Aave V4, Midnight, Hyperliquid",
+   "niveau": "moyen",
+   "sens": "moyen"
+  },
+  {
+   "label": "Metric",
+   "niveau": "élevé",
+   "sens": "eleve"
+  }
+ ],
+ "cours7jLabel": "7 jours",
+ "coursHeure": "17h49",
+ "reperesDate": "au 24 décembre 2026",
+ "coursNote": "Cours au 24 décembre, 17h49 ; variations sur 7 jours. Source : DeFiLlama."
+}
